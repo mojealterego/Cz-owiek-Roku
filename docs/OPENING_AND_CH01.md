@@ -1,10 +1,11 @@
-# Reżyseria otwarcia i CH01 — wersja wykonawcza koncepcji
+# The Better Narative — reżyseria otwarcia i CH01
 
 **Pierwszeństwo: instrukcja autora, następnie książka (strony PDF 3 i 17–20).**
 
-## SEQ-000 — TITLES / PL+EN
+## SEQ-000 — THE BETTER NARATIVE / PL+EN
 - Pełna czerń, brak HUD.
-- Po ciszy dźwięk mechanicznej migawki fotograficznej; centralny napis `CZŁOWIEK ROKU`; wariant `MAN OF THE YEAR` zgodny z lokalizacją.
+- Po ciszy dźwięk mechanicznej migawki fotograficznej; centralny napis `THE BETTER NARATIVE`.
+- Po tytule osobny ekran wyboru kampanii: `ANDRZEJ — CZŁOWIEK ROKU` albo `WERONIKA — OCZAMI ALIENATORKI`. Wybór uruchamia odrębny prolog, stan narracji i zapis postępu.
 - Minimalna typografia w kości słoniowej. Nie używaj UI Quantic Dream ani ich muzyki.
 
 ## SEQ-001 — PROLOG / „SŁOWO OD CZŁOWIEKA ROKU”
@@ -37,6 +38,26 @@ Obie decyzje muszą mieć odrębne animacje, dźwięk, wpis `choice_ledger` i di
 ### Scena 04: nieuchronna konwergencja
 Andrzej wychodzi na scenę, otrzymuje wyróżnienie. Światła chwilowo prześwietlają kadr. Potem krótka cisza i przejście do CH02. Przy przejściu system zapisuje `CH01_COMPLETED`, `CH01-CHOICE-01`, ewentualny wpis do galerii oraz checkpoint.
 
+## Kampania Weroniki — WER-CH01 / AKT I — PRÓBA GENERALNA
+
+Źródło: *Oczami Alienatorki*, PDF, strony 20–28. Rozdział rozpoczyna się w Cieszynie w grudniu 2023 r., w Teatrze im. Adama Mickiewicza.
+
+### Sekwencje źródłowe
+1. Weronika przychodzi do teatru z Zuzią przed galą.
+2. W foyer zatrzymuje się przy szybie i obserwuje reakcje otoczenia.
+3. Zuzia chce zobaczyć ojca i pomachać mu ze swojego miejsca.
+4. Obie zajmują miejsca w pierwszym rzędzie; perspektywa skupia się na spojrzeniu Weroniki i radości dziecka.
+5. Prowadzący zapowiada Andrzeja i jego wcześniejsze wyróżnienia.
+6. Andrzej odbiera nagrodę i dedykuje ją Weronice oraz Zuzi.
+7. Po gali Zuzia biegnie do ojca w foyer.
+
+### Interakcje WER-CH01
+- `THEATER_GLASS`: oględziny szyby w foyer i wizerunku, który Weronika chce pokazać.
+- `ZUZI_SEAT`: obserwacja miejsca Zuzi i jej oczekiwania na ojca.
+- `STAGE_GALA`: obserwacja sceny, gali i reakcji widowni.
+- `WER-CH01-CHOICE-01`: `OBSERVE_STAGE` albo `FOCUS_ON_ZUZIA`. Wybór zmienia zapis perspektywy i komentarz narratora; gala, wręczenie nagrody oraz dedykacja pozostają kanoniczne (`canonical_outcome_locked`). Jest to `PROPOSED_ADAPTATION`, nie cytat ani nowe zdarzenie z książki.
+
+WER-CH01 ma osobny identyfikator i zapis kampanii. Indeks rozdziałów Weroniki obejmuje 70 rozdziałów głównych oraz trzy dodatkowe rozdziały Aktu Łaski. Pełny tekst PDF i prywatne nagrania nie trafiają do publicznego repozytorium.
 ## Kryteria odbioru pierwszego poziomu
 - Prolog bez grywalności i prawidłowe otwieranie kurtyny; epigraf osobno.
 - PL i EN, kontrast i czytelność tekstu na ekranach 16:9 do 22:9.

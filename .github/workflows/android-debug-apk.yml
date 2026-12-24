@@ -30,7 +30,7 @@ jobs:
         run: |
           mkdir -p "$HOME/.android" "$HOME/.config/godot" godot/build
           if [ ! -f "$HOME/.android/debug.keystore" ]; then
-            keytool -genkeypair -v -keystore "$HOME/.android/debug.keystore" -storepass android -keypass android -alias androiddebugkey -dname "CN=Android Debug,O=Man of the Year,C=PL" -keyalg RSA -keysize 2048 -validity 3650
+            keytool -genkeypair -v -keystore "$HOME/.android/debug.keystore" -storepass android -keypass android -alias androiddebugkey -dname "CN=Android Debug,O=The Better Narative,C=PL" -keyalg RSA -keysize 2048 -validity 3650
           fi
           cat > "$HOME/.config/godot/editor_settings-4.5.tres" <<EOF
           [gd_resource type="EditorSettings" format=3]
@@ -61,16 +61,16 @@ jobs:
       - name: Confirm actual Godot project config before export
         run: godot --headless --path godot --script res://tests/print_config.gd
       - name: Export debug APK ARM64
-        run: godot --verbose --headless --path godot --export-debug Android "$GITHUB_WORKSPACE/godot/build/man-of-the-year-debug.apk"
+        run: godot --verbose --headless --path godot --export-debug Android "$GITHUB_WORKSPACE/godot/build/the-better-narative-debug.apk"
       - name: Verify APK archive
         run: |
-          test -s godot/build/man-of-the-year-debug.apk
-          unzip -tq godot/build/man-of-the-year-debug.apk | tail -1
-          sha256sum godot/build/man-of-the-year-debug.apk
-          ls -lh godot/build/man-of-the-year-debug.apk
+          test -s godot/build/the-better-narative-debug.apk
+          unzip -tq godot/build/the-better-narative-debug.apk | tail -1
+          sha256sum godot/build/the-better-narative-debug.apk
+          ls -lh godot/build/the-better-narative-debug.apk
       - uses: actions/upload-artifact@v4
         with:
-          name: man-of-the-year-android-debug
-          path: godot/build/man-of-the-year-debug.apk
+          name: the-better-narative-android-debug
+          path: godot/build/the-better-narative-debug.apk
           if-no-files-found: error
           retention-days: 7

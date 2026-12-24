@@ -38,6 +38,6 @@ Zalecany kandydat: **Unreal Engine 5**, z natywnym targetem Android, C++ w syste
 ```
 
 ## Gate odbioru
-`G0` repo/dokumentacja i testy offline → `G1` kompilowalny projekt Android z otwarciem → `G2` vertical slice CH01 na urządzeniu z profilem frametime → `G3` certyfikacja modeli/assetów i mediów → `G4` produkcja 70 rozdziałów → `G5` QA/funkcjonalne DLC i tłumaczenia → `G6` signed package Android, instalacja, pomiary i akceptacja.
+`G0` repo/dokumentacja i testy offline → `G1` kompilowalny projekt Android z otwarciem → `G2` vertical slice CH01 na urządzeniu z profilem frametime → `G3` certyfikacja modeli/assetów i mediów → `G4` produkcja 70 rozdziałów Andrzeja i 73 pozycji kampanii Weroniki (70 głównych + Akt Łaski) → `G5` QA/funkcjonalne DLC i tłumaczenia → `G6` signed package Android, instalacja, pomiary i akceptacja.
 
 **Aktualny gate: G0 w toku.** Referencyjne testy w Pythonie nie dowodzą przejścia G1/G2.

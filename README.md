@@ -86,9 +86,9 @@ Książka (409 stron) jest kanonem. Najnowsze decyzje autora mają pierwszeństw
 
 ## Pobierz i uruchom APK Android
 
-- [GitHub Actions — poprawny build APK i zapis artefaktu](https://github.com/mojealterego/Cz-owiek-Roku/actions/runs/39525476347). Otwórz `Artifacts → man-of-the-year-android-debug`, pobierz ZIP, rozpakuj `man-of-the-year-debug.apk`.
+- Poprzedni artefakt `man-of-the-year-android-debug` pochodzi sprzed zmiany nazwy i nie zawiera tej rewizji. Bieżący workflow generuje `the-better-narative-android-debug` z plikiem `the-better-narative-debug.apk`.
 - Format: Android ARM64, kompilacja debug, 27 733 460 B.
-- SHA-256 pliku APK: `6385ea1e993b5bcbc131e75745b985cd4f5af220505b1dfd4ddddc42abd5e17d`.
+- SHA-256 powyżej nie jest sumą nowego APK; nowa suma musi zostać zapisana po zbudowaniu artefaktu z tej rewizji.
 - Zainstaluj debug APK na urządzeniu obsługującym ARM64 i OpenGL ES 3.0. Jest to eksperymentalny build do odbioru, a nie wersja produkcyjna. Jeśli poprzedni debug APK ma inny klucz podpisu, konieczne może być odinstalowanie poprzedniej wersji (co usuwa jej lokalne dane).
 
 ## Natywny prototyp: zawartość
@@ -105,7 +105,7 @@ Dodatkowo: `godot --headless --path godot --editor --import --quit` oraz `godot 
 
 ## E2E acceptance — aktualny stan (2026-10-21)
 
-Uruchamiana automatycznie [bramka przyjęcia produktu](release/e2e_gate.py) tworzy raport JSON i wymaga dowodów dla: 70 zaakceptowanych produkcyjnych rozdziałów, historycznych miast 1:1, praw do tekstu i nagrań, modeli, lokalizacji PL/EN, trzech DLC, testów fizycznego Androida, stabilnego FPS/RAM i podpisu produkcyjnego APK. Istnienie 70 identyfikatorów w planie ani poprawne debug APK **nie oznaczają** zakończenia E2E.
+Uruchamiana automatycznie [bramka przyjęcia produktu](release/e2e_gate.py) tworzy raport JSON i wymaga dowodów dla: 143 zaakceptowane pozycje produkcyjne: 70 Andrzeja i 73 Weroniki, historycznych miast 1:1, praw do tekstu i nagrań, modeli, lokalizacji PL/EN, trzech DLC, testów fizycznego Androida, stabilnego FPS/RAM i podpisu produkcyjnego APK. Istnienie 70 identyfikatorów w planie ani poprawne debug APK **nie oznaczają** zakończenia E2E.
 
 - [GitHub Actions — E2E acceptance gate (PASS, ale projekt NOT_READY)](https://github.com/mojealterego/Cz-owiek-Roku/actions/runs/39593418298): w raporcie `chapter_3d_greybox_count=1`, `chapter_production_approved_count=0`, `blocked_gate_count=12`, `status=NOT_READY`. Zielony CI oznacza tylko poprawność **oceny**, a nie gotowość do wydania.
 - [Godot PL/EN CH01 smoke E2E + telemetry regression](https://github.com/mojealterego/Cz-owiek-Roku/actions/runs/39592458464): CH01 menu → prolog → interakcja → wybór → save/continue. Wykrywanie uszkodzonego zapisu; pomiar FPS, p95, statycznej pamięci, aktywnych sektorów. **To test headless, nie symulacja fizycznego dotyku Android.**

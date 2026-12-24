@@ -1,9 +1,12 @@
-# Człowiek Roku — cinematic production pipeline
+# The Better Narative — dual-campaign cinematic production pipeline
 
-Source: author-provided 554-page ebook. Canon: 70 chapters / four acts / fixed ending.
+Sources: *Człowiek Roku* for Andrzej and *Oczami Alienatorki* for Weronika. Canon: Andrzej — 70 chapters; Weronika — 70 core chapters plus the three-chapter Akt Łaski. Each campaign has its own story manifest, approval evidence and production queue.
 
-## CH01
+## Andrzej — CH01
 Eight planned shots from the December 2023 Cieszyn gala. The storyboard and the generated job queue are tracked separately. Each shot requires image, video, Polish voice and English voice deliverables.
+
+## Weronika — WER-CH01
+First source-backed scene: The Dress Rehearsal, Cieszyn, December 2023, Adam Mickiewicz Theatre. The opening sequence covers Weronika's arrival with Zuzia, the foyer, first-row perspective, Andrzej's award and the family reunion after the ceremony. Keep the canonical award and dedication fixed; choices alter focal memory, not those events.
 
 ## Production gates
 1. Source extraction and adaptation review.
