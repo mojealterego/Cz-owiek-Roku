@@ -1,6 +1,6 @@
 # Android — architektura i warunki techniczne
 
-**Docelowy produkt:** jakościowy, filmowy dramat 3D TPP z systemem scen i portretami postaci (PL/EN).
+**Docelowy produkt:** wielojęzyczny, filmowy dramat 3D TPP na Androida z dwiema kampaniami narracyjnymi: Andrzejem (*Człowiek Roku*) i Weroniką (*Oczami Alienatorki*). Bazowe lokalizacje: PL/EN; kolejne locale dodawane przez tabele lokalizacyjne.
 
 ## Wybór silnika: decyzja robocza
 Zalecany kandydat: **Unreal Engine 5**, z natywnym targetem Android, C++ w systemach stanu i dopasowanym rendererem mobilnym. Decyzja o wersji silnika i rendererze musi zostać potwierdzona *na sprzęcie docelowym*, po sprawdzeniu bieżącego wsparcia urządzeń i warunków licencji. Lumen i Nanite **nie są domyślną podstawą mobilnej wersji**; projektuj osobne lightmaps/probes, LOD/HLOD, prostsze materiały i mobilną ścieżkę cieni. Porównanie Unity/URP oraz UE5 i wyniki benchmarków mają być zapisane w ADR, a nie deklarowane na podstawie screenshotów z PC.
@@ -13,15 +13,17 @@ Zalecany kandydat: **Unreal Engine 5**, z natywnym targetem Android, C++ w syste
 - Offline-first; zapisy atomowe z wersjonowaniem schematu i kopią ratunkową, idempotentne zaliczanie kampanii.
 
 ## Moduły
-1. `NarrativeGraph`: deterministyczne przejścia i inwariant zakończenia.
-2. `ChoiceLedger`: decyzje, konsekwencje, ścieżki NG+.
-3. `SceneDirector`: Sequencer, rig kamer, timed choices, przejście po konwergencji.
-4. `CameraEvidence`: kadrowanie, zapis fotografii, identyfikacja dowodów przez tagi aktorów i walidację widoczności.
-5. `Gallery`: fotografia istniejąca lub wykonana → odblokowanie portretu i tekstu z zatwierdzonego źródła.
-6. `MediaLock`: transkrypt CH14/CH60 i media dzieci chronione przed edycją; checksums.
-7. `Localization`: String Tables PL/EN, dwukierunkowa synchronizacja napisów i kwestii.
-8. `Progression`: 70 rozdziałów, CH59 bezwarunkowy, DLC po pełnych przejściach.
-9. `AndroidInput`: sterowanie dotykowe i gamepad, pomijanie cinematic przy powtórkach.
+1. `CampaignRouter`: wybór kampanii, odrębne katalogi rozdziałów i routing do wejściowych scen.
+2. `NarrativeGraph`: deterministyczne przejścia i inwarianty zakończeń w ramach kampanii.
+3. `ChoiceLedger`: decyzje, konsekwencje, ścieżki NG+ z partycjonowaniem per kampania.
+4. `CampaignSaveStore`: osobne, wersjonowane, atomowe zapisy offline dla Andrzeja i Weroniki; migracja historycznego zapisu Andrzeja.
+5. `SceneDirector`: Sequencer, rig kamer, timed choices, przejście po konwergencji.
+6. `CameraEvidence`: kadrowanie, zapis fotografii, identyfikacja dowodów przez tagi aktorów i walidację widoczności.
+7. `Gallery`: fotografia istniejąca lub wykonana → odblokowanie portretu i tekstu z zatwierdzonego źródła.
+8. `MediaLock`: transkrypt CH14/CH60 i media dzieci chronione przed edycją; checksums.
+9. `Localization`: String Tables PL/EN, dwukierunkowa synchronizacja napisów i kwestii.
+10. `Progression`: oddzielne indeksy rozdziałów i checkpointy obu kampanii.
+11. `AndroidInput`: sterowanie dotykowe i gamepad, pomijanie cinematic przy powtórkach.
 
 ## Model zdarzenia
 ```json

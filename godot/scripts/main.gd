@@ -11,6 +11,32 @@ const MOVE_SPEED := 3.4
 
 const TEXT := {
 	"pl": {
+		"title": "THE BETTER NARATIVE",
+		"campaign_title": "WYBIERZ PERSPEKTYWĘ",
+		"campaign_note": "Dwie niezależne kampanie. Każda pokazuje wydarzenia z perspektywy innego bohatera.",
+		"campaign_andrzej": "ANDRZEJ — CZŁOWIEK ROKU",
+		"campaign_weronika": "WERONIKA — OCZAMI ALIENATORKI",
+		"continue_andrzej": "KONTYNUUJ — ANDRZEJ",
+		"continue_weronika": "KONTYNUUJ — WERONIKA",
+		"prologue_weronika": "SŁOWO OD WERONIKI",
+		"prologue_note_weronika": "Akt I — Próba generalna. Cieszyn, grudzień 2023. Weronika przychodzi do Teatru im. Adama Mickiewicza z Zuzią na galę, podczas której Andrzej odbiera wyróżnienie. To osobna perspektywa oparta na pierwszym rozdziale książki.",
+		"movement_weronika": "Perspektywa Weroniki: foyer i widownia. Zbadaj szybę, miejsce Zuzi lub scenę.",
+		"theater_glass": "W szybie foyer Weronika sprawdza wygląd przed wejściem na salę. Widownia staje się kolejną sceną społeczną.",
+		"zuzi_seat": "Zuzia chce zająć miejsce, z którego będzie mogła pomachać tacie. Jej radość wyznacza inny punkt widzenia niż towarzyskie spojrzenia.",
+		"stage_gala": "Na scenie trwa gala. Andrzej odbiera kolejne wyróżnienie, a Weronika obserwuje reakcje sali i własną rodzinę.",
+		"act_weronika": "AKT I — PRÓBA GENERALNA",
+		"act_quote_weronika": "Światła, spojrzenia i role. W tym teatrze nawet widownia gra.",
+		"chapter_weronika": "ROZDZIAŁ 1 — PRÓBA GENERALNA",
+		"chapter_quote_weronika": "Publiczność wierzy w role, nie w ludzi.",
+		"chapter_note_weronika": "Grudzień 2023 • Cieszyn • Teatr im. Adama Mickiewicza",
+		"enter_weronika": "WEJDŹ DO FOYER",
+		"choose_header_weronika": "NA CZYM SKUPISZ UWAGĘ?",
+		"choice_weronika_a": "OBSERWUJ SCENĘ I WIDOWNIĘ",
+		"choice_weronika_b": "SKUP SIĘ NA ZUZI",
+		"choice_result_weronika_a": "Weronika zapamiętuje gesty, światła i społeczną grę na widowni.",
+		"choice_result_weronika_b": "Weronika skupia uwagę na Zuzi, która chce, by ojciec ją zauważył.",
+		"checkpoint_weronika": "ZAPISANO. WER-CH01: PRÓBA GENERALNA",
+		"prototype_end_weronika": "Koniec greyboxu WER-CH01. Rozdziały 02–70 oraz Akt Łaski (71–73) nie są jeszcze implementacją 3D.",
 		"start": "ROZPOCZNIJ", "continue": "KONTYNUUJ ZAPIS", "resume": "KONTYNUUJ",
 		"prologue": "SŁOWO OD CZŁOWIEKA ROKU",
 		"prologue_note": "Prolog filmowy. Pełny odczyt autorskiego tekstu i nagranie lektora muszą zostać dołączone jako zatwierdzony, chroniony zasób. Ta wersja zawiera oryginalną inscenizację bez zastępczej imitacji nagrania.",
@@ -35,6 +61,32 @@ const TEXT := {
 		"previous_photo": "POPRZEDNIE", "next_photo": "NASTĘPNE", "photo_missing": "Nie można otworzyć tej fotografii.",
 	},
 	"en": {
+		"title": "THE BETTER NARATIVE",
+		"campaign_title": "CHOOSE A PERSPECTIVE",
+		"campaign_note": "Two independent campaigns. Each presents events from a different protagonist's point of view.",
+		"campaign_andrzej": "ANDRZEJ — MAN OF THE YEAR",
+		"campaign_weronika": "WERONIKA — THROUGH THE ALIENATOR'S EYES",
+		"continue_andrzej": "CONTINUE — ANDRZEJ",
+		"continue_weronika": "CONTINUE — WERONIKA",
+		"prologue_weronika": "A WORD FROM WERONIKA",
+		"prologue_note_weronika": "Act I — The Dress Rehearsal. Cieszyn, December 2023. Weronika arrives at the Adam Mickiewicz Theatre with Zuzia for the gala where Andrzej receives an award. This is a separate perspective based on the book's first chapter.",
+		"movement_weronika": "Weronika's perspective: foyer and auditorium. Inspect the glass, Zuzia's seat or the stage.",
+		"theater_glass": "In the foyer glass, Weronika checks her appearance before entering the auditorium. The audience becomes another social stage.",
+		"zuzi_seat": "Zuzia wants a seat from which she can wave to her dad. Her excitement creates a different point of view from the audience's social glances.",
+		"stage_gala": "The gala is under way. Andrzej receives another award while Weronika watches the room and her family.",
+		"act_weronika": "ACT I — THE DRESS REHEARSAL",
+		"act_quote_weronika": "Lights, glances and roles. In this theatre, even the audience performs.",
+		"chapter_weronika": "CHAPTER 1 — THE DRESS REHEARSAL",
+		"chapter_quote_weronika": "The audience believes in roles, not people.",
+		"chapter_note_weronika": "December 2023 • Cieszyn • Adam Mickiewicz Theatre",
+		"enter_weronika": "ENTER THE FOYER",
+		"choose_header_weronika": "WHAT WILL YOU FOCUS ON?",
+		"choice_weronika_a": "WATCH THE STAGE AND AUDIENCE",
+		"choice_weronika_b": "FOCUS ON ZUZIA",
+		"choice_result_weronika_a": "Weronika remembers the gestures, lights and social performance in the auditorium.",
+		"choice_result_weronika_b": "Weronika focuses on Zuzia, who wants her father to notice her.",
+		"checkpoint_weronika": "SAVED. WER-CH01: THE DRESS REHEARSAL",
+		"prototype_end_weronika": "End of the WER-CH01 greybox. Chapters 02–70 and Akt Łaski (71–73) are not yet implemented in 3D.",
 		"start": "BEGIN", "continue": "CONTINUE SAVE", "resume": "CONTINUE",
 		"prologue": "A WORD FROM THE MAN OF THE YEAR",
 		"prologue_note": "Film prologue. The complete author-approved reading and narrator recording must be provided as an approved, protected asset. This build uses an original staged opening without fabricating a replacement recording.",
@@ -74,6 +126,11 @@ var inspect_locations: Dictionary = {
 	"CAMERA": Vector3(-3, 0, 0),
 	"GALA_PROGRAM": Vector3(0, 0, -2.0),
 	"FAMILY_PHOTO": Vector3(3, 0, 0),
+}
+var weronika_inspect_locations: Dictionary = {
+	"THEATER_GLASS": Vector3(-3, 0, 0),
+	"ZUZI_SEAT": Vector3(0, 0, 4.5),
+	"STAGE_GALA": Vector3(3, 0, -2.0),
 }
 var pad: Dictionary = {"left": false, "right": false, "up": false, "down": false}
 var shot_in_progress: bool = false
@@ -125,6 +182,10 @@ func _build_environment() -> void:
 	for i in range(3):
 		_box(inspect_locations[subjects[i]] + Vector3(0, 0.55, 0), Vector3(0.8, 1.1, 0.55), prop_colors[i])
 		_box(inspect_locations[subjects[i]] + Vector3(0, 1.16, 0), Vector3(0.55, 0.07, 0.52), IVORY)
+	# Greybox props for Weronika's foyer and first-row perspective.
+	_box(Vector3(-3, 1.25, 0), Vector3(1.15, 2.5, 0.08), Color(0.27, 0.34, 0.38, 0.62), 0.25)
+	_box(Vector3(0, 0.55, 4.5), Vector3(0.48, 1.0, 0.42), Color(0.72, 0.34, 0.38))
+	_box(Vector3(3, 0.9, -2.0), Vector3(0.65, 1.8, 0.4), GOLD)
 	hero = Node3D.new()
 	add_child(hero)
 	hero.position = Vector3(0, 0, 3.0)
@@ -231,28 +292,46 @@ func _modal(title: String, body: String) -> VBoxContainer:
 
 func _show_menu() -> void:
 	phase = "TITLE"
-	var container := _modal("CZŁOWIEK ROKU / MAN OF THE YEAR", "ANDROID • CINEMATIC DRAMA • CH01 GREYBOX")
+	var container := _modal(t("title"), "ANDROID • MULTILINGUAL • CINEMATIC INTERACTIVE DRAMA")
 	_button(t("start"), container, _new_game)
-	var old = State.read_save()
-	if old != null:
-		_button(t("continue"), container, _continue_game)
+	if State.has_save("andrzej"):
+		_button(t("continue_andrzej"), container, func() -> void: _continue_game("andrzej"))
+	if State.has_save("weronika"):
+		_button(t("continue_weronika"), container, func() -> void: _continue_game("weronika"))
 	_button("POLSKI / ENGLISH", container, _toggle_language)
 	_button(t("gallery"), container, _show_gallery)
 	_button(t("geodata"), container, _open_world_reference)
+
+func _show_campaign_select() -> void:
+	phase = "CAMPAIGN_SELECT"
+	var panel := _modal(t("campaign_title"), t("campaign_note"))
+	_button(t("campaign_andrzej"), panel, func() -> void: _select_campaign("andrzej"))
+	_button(t("campaign_weronika"), panel, func() -> void: _select_campaign("weronika"))
+	_button(t("restart"), panel, _show_menu)
+
+func _select_campaign(campaign_id: String) -> void:
+	var lang: String = state.language
+	state = State.new()
+	state.language = lang
+	if not state.set_campaign(campaign_id):
+		_show_campaign_select()
+		return
+	hero.position = Vector3(0, 0, 3.0) if campaign_id == "andrzej" else Vector3(0, 0, 4.5)
+	var figure := hero.get_child(0) as MeshInstance3D
+	if figure != null and figure.mesh is CapsuleMesh:
+		var actor_mesh := figure.mesh as CapsuleMesh
+		actor_mesh.material = _make_material(Color(0.065, 0.14, 0.27) if campaign_id == "andrzej" else Color(0.52, 0.16, 0.28))
+	_show_prologue()
 
 func _toggle_language() -> void:
 	state.language = "en" if state.language == "pl" else "pl"
 	_show_menu()
 
 func _new_game() -> void:
-	var lang: String = state.language
-	state = State.new()
-	state.language = lang
-	hero.position = Vector3(0, 0, 3)
-	_show_prologue()
+	_show_campaign_select()
 
-func _continue_game() -> void:
-	var loaded = State.read_save()
+func _continue_game(campaign_id: String = "andrzej") -> void:
+	var loaded = State.read_save(campaign_id)
 	if loaded == null:
 		_show_menu()
 		return
@@ -264,12 +343,16 @@ func _continue_game() -> void:
 
 func _show_prologue() -> void:
 	phase = "PROLOGUE"
-	var panel := _modal(t("prologue"), t("prologue_note"))
+	var title_key: String = "prologue_weronika" if state.campaign == "weronika" else "prologue"
+	var note_key: String = "prologue_note_weronika" if state.campaign == "weronika" else "prologue_note"
+	var panel := _modal(t(title_key), t(note_key))
 	_button(t("prologue_skip"), panel, _show_curtain)
 
 func _show_curtain() -> void:
 	phase = "ACT"
-	var content := _modal(t("act"), t("act_quote"))
+	var act_title_key: String = "act_weronika" if state.campaign == "weronika" else "act"
+	var act_quote_key: String = "act_quote_weronika" if state.campaign == "weronika" else "act_quote"
+	var content := _modal(t(act_title_key), t(act_quote_key))
 	_button(t("resume"), content, _open_curtain)
 
 func _open_curtain() -> void:
@@ -295,15 +378,23 @@ func _open_curtain() -> void:
 
 func _show_chapter_card() -> void:
 	phase = "CHAPTER_CARD"
-	var panel := _modal(t("chapter"), t("chapter_quote") + "\n" + t("chapter_note"))
-	_button(t("enter"), panel, _enter_world)
+	var chapter_title_key: String = "chapter_weronika" if state.campaign == "weronika" else "chapter"
+	var chapter_quote_key: String = "chapter_quote_weronika" if state.campaign == "weronika" else "chapter_quote"
+	var chapter_note_key: String = "chapter_note_weronika" if state.campaign == "weronika" else "chapter_note"
+	var enter_key: String = "enter_weronika" if state.campaign == "weronika" else "enter"
+	var panel := _modal(t(chapter_title_key), t(chapter_quote_key) + "\n" + t(chapter_note_key))
+	_button(t(enter_key), panel, _enter_world)
+
+func _active_inspect_locations() -> Dictionary:
+	return weronika_inspect_locations if state.campaign == "weronika" else inspect_locations
 
 func _enter_world() -> void:
 	if overlay == null or not is_instance_valid(overlay):
 		_build_interface()
 	phase = "EXPLORATION"
 	_clear_overlay()
-	status_label = _label(t("movement"), 18)
+	var movement_key: String = "movement_weronika" if state.campaign == "weronika" else "movement"
+	status_label = _label(t(movement_key), 18)
 	status_label.anchor_right = 1.0
 	status_label.offset_top = 10
 	status_label.offset_bottom = 68
@@ -344,8 +435,8 @@ func _physics_process(delta: float) -> void:
 	_sync_camera()
 	nearest = ""
 	var nearest_distance: float = 2.1
-	for key in inspect_locations:
-		var distance: float = hero.position.distance_to(inspect_locations[key])
+	for key in _active_inspect_locations():
+		var distance: float = hero.position.distance_to(_active_inspect_locations()[key])
 		if distance < nearest_distance:
 			nearest_distance = distance
 			nearest = key
@@ -362,7 +453,10 @@ func _inspect_nearest() -> void:
 	var descriptions := {
 		"CAMERA": "camera",
 		"GALA_PROGRAM": "gala",
-		"FAMILY_PHOTO": "family"
+		"FAMILY_PHOTO": "family",
+		"THEATER_GLASS": "theater_glass",
+		"ZUZI_SEAT": "zuzi_seat",
+		"STAGE_GALA": "stage_gala",
 	}
 	phase = "INSPECTED"
 	var panel := _modal(t("inspect"), t(descriptions[nearest]))
@@ -373,9 +467,14 @@ func _inspect_nearest() -> void:
 
 func _show_choice() -> void:
 	phase = "CHOICE"
-	var panel := _modal(t("choose_header"), t("chapter"))
-	_button(t("choice_a"), panel, func() -> void: _commit_choice("PHOTO_AUDIENCE"))
-	_button(t("choice_b"), panel, func() -> void: _commit_choice("LISTEN_AUDIENCE"))
+	if state.campaign == "weronika":
+		var panel := _modal(t("choose_header_weronika"), t("chapter_weronika"))
+		_button(t("choice_weronika_a"), panel, func() -> void: _commit_choice("OBSERVE_STAGE"))
+		_button(t("choice_weronika_b"), panel, func() -> void: _commit_choice("FOCUS_ON_ZUZIA"))
+	else:
+		var panel := _modal(t("choose_header"), t("chapter"))
+		_button(t("choice_a"), panel, func() -> void: _commit_choice("PHOTO_AUDIENCE"))
+		_button(t("choice_b"), panel, func() -> void: _commit_choice("LISTEN_AUDIENCE"))
 
 func _commit_choice(value: String) -> void:
 	if not state.choose(value) or not state.complete():
@@ -386,8 +485,16 @@ func _commit_choice(value: String) -> void:
 
 func _show_end() -> void:
 	phase = "CH01_COMPLETED"
-	var response := t("choice_result_a") if state.choice == "PHOTO_AUDIENCE" else t("choice_result_b")
-	var panel := _modal(t("checkpoint"), response + "\n\n" + t("prototype_end"))
+	var response_key: String = ""
+	var title_key: String = "checkpoint"
+	var ending_key: String = "prototype_end"
+	if state.campaign == "weronika":
+		response_key = "choice_result_weronika_a" if state.choice == "OBSERVE_STAGE" else "choice_result_weronika_b"
+		title_key = "checkpoint_weronika"
+		ending_key = "prototype_end_weronika"
+	else:
+		response_key = "choice_result_a" if state.choice == "PHOTO_AUDIENCE" else "choice_result_b"
+	var panel := _modal(t(title_key), t(response_key) + "\n\n" + t(ending_key))
 	_button(t("gallery"), panel, _show_gallery)
 	_button(t("restart"), panel, _show_menu)
 

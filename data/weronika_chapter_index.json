@@ -1,0 +1,603 @@
+{
+  "schema_version": 1,
+  "campaign_id": "weronika",
+  "protagonist": "Weronika",
+  "source_book": "Oczami Alienatorki",
+  "core_chapters": 70,
+  "supplemental_act": {
+    "title": "Akt Łaski",
+    "chapters": [
+      71,
+      72,
+      73
+    ],
+    "counts_toward_core_chapters": false
+  },
+  "note": "Book-page references come from the supplied book's table of contents. This is an index, not an implemented or copied screenplay.",
+  "chapters": [
+    {
+      "id": "WER-CH01",
+      "number": 1,
+      "act": "I",
+      "book_page": 2,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "GREYBOX_SLICE_PENDING_RUNTIME_TEST"
+    },
+    {
+      "id": "WER-CH02",
+      "number": 2,
+      "act": "I",
+      "book_page": 13,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH03",
+      "number": 3,
+      "act": "I",
+      "book_page": 25,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH04",
+      "number": 4,
+      "act": "I",
+      "book_page": 34,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH05",
+      "number": 5,
+      "act": "I",
+      "book_page": 42,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH06",
+      "number": 6,
+      "act": "I",
+      "book_page": 52,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH07",
+      "number": 7,
+      "act": "I",
+      "book_page": 59,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH08",
+      "number": 8,
+      "act": "I",
+      "book_page": 67,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH09",
+      "number": 9,
+      "act": "I",
+      "book_page": 74,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH10",
+      "number": 10,
+      "act": "I",
+      "book_page": 81,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH11",
+      "number": 11,
+      "act": "I",
+      "book_page": 87,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH12",
+      "number": 12,
+      "act": "I",
+      "book_page": 94,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH13",
+      "number": 13,
+      "act": "I",
+      "book_page": 100,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH14",
+      "number": 14,
+      "act": "I",
+      "book_page": 110,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH15",
+      "number": 15,
+      "act": "II",
+      "book_page": 126,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH16",
+      "number": 16,
+      "act": "II",
+      "book_page": 136,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH17",
+      "number": 17,
+      "act": "II",
+      "book_page": 146,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH18",
+      "number": 18,
+      "act": "II",
+      "book_page": 155,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH19",
+      "number": 19,
+      "act": "II",
+      "book_page": 165,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH20",
+      "number": 20,
+      "act": "II",
+      "book_page": 175,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH21",
+      "number": 21,
+      "act": "II",
+      "book_page": 186,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH22",
+      "number": 22,
+      "act": "II",
+      "book_page": 196,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH23",
+      "number": 23,
+      "act": "II",
+      "book_page": 207,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH24",
+      "number": 24,
+      "act": "II",
+      "book_page": 219,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH25",
+      "number": 25,
+      "act": "II",
+      "book_page": 230,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH26",
+      "number": 26,
+      "act": "II",
+      "book_page": 241,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH27",
+      "number": 27,
+      "act": "II",
+      "book_page": 253,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH28",
+      "number": 28,
+      "act": "II",
+      "book_page": 264,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH29",
+      "number": 29,
+      "act": "II",
+      "book_page": 274,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH30",
+      "number": 30,
+      "act": "II",
+      "book_page": 285,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH31",
+      "number": 31,
+      "act": "II",
+      "book_page": 296,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH32",
+      "number": 32,
+      "act": "II",
+      "book_page": 307,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH33",
+      "number": 33,
+      "act": "II",
+      "book_page": 319,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH34",
+      "number": 34,
+      "act": "II",
+      "book_page": 330,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH35",
+      "number": 35,
+      "act": "II",
+      "book_page": 341,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH36",
+      "number": 36,
+      "act": "II",
+      "book_page": 354,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH37",
+      "number": 37,
+      "act": "II",
+      "book_page": 367,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH38",
+      "number": 38,
+      "act": "II",
+      "book_page": 380,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH39",
+      "number": 39,
+      "act": "II",
+      "book_page": 394,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH40",
+      "number": 40,
+      "act": "II",
+      "book_page": 407,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH41",
+      "number": 41,
+      "act": "II",
+      "book_page": 421,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH42",
+      "number": 42,
+      "act": "III",
+      "book_page": 438,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH43",
+      "number": 43,
+      "act": "III",
+      "book_page": 451,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH44",
+      "number": 44,
+      "act": "III",
+      "book_page": 462,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH45",
+      "number": 45,
+      "act": "III",
+      "book_page": 475,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH46",
+      "number": 46,
+      "act": "III",
+      "book_page": 484,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH47",
+      "number": 47,
+      "act": "III",
+      "book_page": 496,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH48",
+      "number": 48,
+      "act": "III",
+      "book_page": 508,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH49",
+      "number": 49,
+      "act": "III",
+      "book_page": 516,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH50",
+      "number": 50,
+      "act": "III",
+      "book_page": 522,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH51",
+      "number": 51,
+      "act": "III",
+      "book_page": 528,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH52",
+      "number": 52,
+      "act": "III",
+      "book_page": 534,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH53",
+      "number": 53,
+      "act": "III",
+      "book_page": 541,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH54",
+      "number": 54,
+      "act": "III",
+      "book_page": 548,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH55",
+      "number": 55,
+      "act": "III",
+      "book_page": 555,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH56",
+      "number": 56,
+      "act": "III",
+      "book_page": 561,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH57",
+      "number": 57,
+      "act": "III",
+      "book_page": 567,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH58",
+      "number": 58,
+      "act": "III",
+      "book_page": 574,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH59",
+      "number": 59,
+      "act": "III",
+      "book_page": 581,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH60",
+      "number": 60,
+      "act": "III",
+      "book_page": 588,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH61",
+      "number": 61,
+      "act": "III",
+      "book_page": 611,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH62",
+      "number": 62,
+      "act": "III",
+      "book_page": 616,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH63",
+      "number": 63,
+      "act": "IV",
+      "book_page": 623,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH64",
+      "number": 64,
+      "act": "IV",
+      "book_page": 629,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH65",
+      "number": 65,
+      "act": "IV",
+      "book_page": 636,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH66",
+      "number": 66,
+      "act": "IV",
+      "book_page": 642,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH67",
+      "number": 67,
+      "act": "IV",
+      "book_page": 650,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH68",
+      "number": 68,
+      "act": "IV",
+      "book_page": 656,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH69",
+      "number": 69,
+      "act": "IV",
+      "book_page": 663,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH70",
+      "number": 70,
+      "act": "IV",
+      "book_page": 669,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH71",
+      "number": 71,
+      "act": "AKT ŁASKI",
+      "book_page": 677,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH72",
+      "number": 72,
+      "act": "AKT ŁASKI",
+      "book_page": 681,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "WER-CH73",
+      "number": 73,
+      "act": "AKT ŁASKI",
+      "book_page": 686,
+      "source_status": "SOURCE_INDEXED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    }
+  ]
+}

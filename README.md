@@ -1,11 +1,17 @@
-# CZŁOWIEK ROKU / MAN OF THE YEAR
+# THE BETTER NARATIVE
 
-**Android-first cinematic interactive drama · PL/EN · 4 akty · 70 rozdziałów**
+**Wielojęzyczny dramat interaktywny na Androida · 3D TPP · dwie niezależne kampanie**
 
-Repozytorium produkcyjne adaptacji książki Andrzeja Mikulskiego. Przewidywany styl: interaktywny dramat TPP, decyzje i konsekwencje, fotografia jako mechanika śledcza, filmowe sceny oraz niezmienny kanoniczny finał. Inspiracje jakościowe: *Heavy Rain* i *Detroit: Become Human*. Bez kopiowania cudzego kodu, scen lub assetów.
+Repozytorium produkcyjne gry opartej na dwóch książkach Andrzeja Mikulskiego. Gracz wybiera Andrzeja — kampanię opartą na *Człowieku Roku* — albo Weronikę — kampanię opartą na *Oczami Alienatorki*. Obie perspektywy mają oddzielny stan, decyzje, checkpointy i zapis postępu. Kierunek reżyserski: realistyczny, filmowy dramat TPP, eksploracja, dialogi, fotografia jako mechanika śledcza, QTE i konsekwencje wyborów. Inspiracje jakościowe: *Heavy Rain* i *Detroit: Become Human*, bez kopiowania ich kodu, scen, UI, postaci ani assetów. Aktualna lokalizacja bazowa: PL/EN; architektura ma umożliwiać dodawanie kolejnych języków.
 
-> **STATUS: GRYWALNY GREYBOX CH01 / ANDROID DEBUG BUILD.** Projekt Godot 4.5.2 uruchamia się w headless CI, a pakiet APK ARM64 powstał i został zweryfikowany jako poprawne archiwum. **Nie przeprowadzono testu na fizycznym Androidzie.** Nie istnieją jeszcze fotorealistyczne modele, animacje aktorskie ani pozostałe 69 rozdziałów w postaci gry.
+> **STATUS: GRYWALNY GREYBOX CH01 ANDRZEJA / ANDROID DEBUG BUILD; PERSPEKTYWA WERONIKI — PIERWSZY SZKIC KAMPANII.** Projekt Godot 4.5.2 uruchamia się w headless CI, a pakiet APK ARM64 powstał i został zweryfikowany jako poprawne archiwum. **Nie przeprowadzono testu na fizycznym Androidzie.** Nie istnieją jeszcze fotorealistyczne modele, animacje aktorskie ani pozostałe 69 rozdziałów w postaci gry.
 
+## Dwie kampanie narracyjne
+
+- **ANDRZEJ** — adaptacja książki *Człowiek Roku*. Istniejący grywalny CH01 pozostaje punktem wyjścia tej kampanii.
+- **WERONIKA** — adaptacja książki *Oczami Alienatorki*. Książka zawiera 70 rozdziałów w czterech aktach oraz dodatkowy Akt Łaski (rozdziały 71–73). Otwarcie kampanii to „Próba generalna”, Cieszyn, grudzień 2023, Teatr im. Adama Mickiewicza. Indeks rozdziałów znajduje się w [data/weronika_chapter_index.json](data/weronika_chapter_index.json); opis pierwszego pionowego wycinka w [data/weronika_ch01.json](data/weronika_ch01.json).
+- Zapisy kampanii są rozdzielone (`moty.andrzej.save.json` i `moty.weronika.save.json`). Starszy zapis `moty.save.json` jest odczytywany jako zapis Andrzeja i migruje do nowego formatu przy następnym zapisie.
+- **Nie oznacza to ukończenia obu kampanii.** Obecna implementacja pozostaje greyboxem rozdziału 1; dalsze rozdziały i pełne assety produkcyjne wymagają osobnej realizacji i odbioru.
 ## Bezwzględny wymóg: WORLD 1:1
 
 Miasta i miejsca fabuły muszą być **geograficznie odwzorowane w rzeczywistej skali metrycznej 1:1**, z zgodnością architektury oraz dat 2023–2025. Obecna scena gali to **techniczna makieta**, nie rekonstrukcja żadnego miasta. **[Specyfikacja WORLD 1:1](docs/WORLD_1_TO_1_SPECIFICATION.md)**, [manifest lokalizacji](data/world/city_reconstruction_manifest.json) i [testy przestrzenne](reference/test_world_grid.py) definiują obowiązkowy etap produkcji i bramkę odbioru. Bez rzeczywistych danych przestrzennych, pozwoleń, foto-referencji i testów nie wolno oznaczyć świata jako ukończonego.
@@ -58,7 +64,7 @@ Potwierdzone przypadki testowe: brak wczytywania bez pozycji kamery; limit liczb
 
 **Uwaga:** zaimportowano wyłącznie częściowe, współczesne obrysy budynków i linie dróg OSM (bez wysokości i terenu). Nie istnieją gotowe historyczne cyfrowe bliźniaki obu miast.
 
-## Zakres źródłowy
+## Zakres źródłowy — kampania Andrzeja
 
 | Akt | Nazwa | Rozdziały |
 | --- | --- | --- |

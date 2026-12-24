@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "campaign_id": "weronika",
+  "chapter_id": "WER-CH01",
+  "chapter_number": 1,
+  "act": "I",
+  "act_title": "Próba generalna",
+  "setting": {
+    "city": "Cieszyn",
+    "date": "December 2023",
+    "venue": "Teatr im. Adama Mickiewicza"
+  },
+  "source": {
+    "book": "Oczami Alienatorki",
+    "pdf_pages": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "status": "SOURCE_VERIFIED"
+  },
+  "adaptation_status": "GREYBOX_SLICE",
+  "canonical_beats": [
+    {
+      "id": "WER-CH01-B01",
+      "summary": "Weronika arrives at the theatre with Zuzia before the award gala.",
+      "source_pdf_page": 21
+    },
+    {
+      "id": "WER-CH01-B02",
+      "summary": "In the foyer, Weronika checks her appearance and notices the attention of other guests.",
+      "source_pdf_page": 21
+    },
+    {
+      "id": "WER-CH01-B03",
+      "summary": "Zuzia is excited about seeing her father and wants to wave to him from the auditorium.",
+      "source_pdf_page": 22
+    },
+    {
+      "id": "WER-CH01-B04",
+      "summary": "Weronika and Zuzia take seats in the first row; the child focuses on the stage.",
+      "source_pdf_page": 23
+    },
+    {
+      "id": "WER-CH01-B05",
+      "summary": "The gala host announces Andrzej and recalls his earlier awards.",
+      "source_pdf_page": 25
+    },
+    {
+      "id": "WER-CH01-B06",
+      "summary": "Andrzej receives the award and dedicates it to Weronika and Zuzia.",
+      "source_pdf_page": 26
+    },
+    {
+      "id": "WER-CH01-B07",
+      "summary": "After the ceremony, Zuzia runs to her father in the foyer.",
+      "source_pdf_page": 28
+    }
+  ],
+  "interactive_focuses": [
+    {
+      "id": "THEATER_GLASS",
+      "summary": "Inspect the foyer glass and the public image Weronika presents.",
+      "source_pdf_page": 21
+    },
+    {
+      "id": "ZUZI_SEAT",
+      "summary": "Observe Zuzia's excitement and wish to be seen by her father.",
+      "source_pdf_page": 22
+    },
+    {
+      "id": "STAGE_GALA",
+      "summary": "Observe the award presentation and the audience's reactions.",
+      "source_pdf_page": 26
+    }
+  ],
+  "choice": {
+    "id": "WER-CH01-CHOICE-01",
+    "options": [
+      "OBSERVE_STAGE",
+      "FOCUS_ON_ZUZIA"
+    ],
+    "convergence": "WER-CH01-B06",
+    "canonical_outcome_locked": true,
+    "status": "PROPOSED_ADAPTATION",
+    "note": "The player changes the focal memory and narrator emphasis; the award and family dedication remain canonical."
+  },
+  "protected_source_policy": "Do not copy the full book text or private recordings into this public repository."
+}

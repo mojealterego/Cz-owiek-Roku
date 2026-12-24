@@ -1,9 +1,9 @@
 ; Engine configuration file.
-; Man of the Year — Android-first playable greybox, not production art.
+; The Better Narative — Android-first playable greybox, not production art.
 config_version=5
 
 [application]
-config/name="Człowiek Roku / Man of the Year"
+config/name="The Better Narative"
 run/main_scene="res://scenes/main.tscn"
 config/features=PackedStringArray("4.5", "GL Compatibility")
 
