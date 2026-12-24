@@ -1,6 +1,6 @@
-# MAN OF THE YEAR — CHARACTER ART BIBLE v1
+# THE BETTER NARATIVE — CHARACTER ART BIBLE v2 / TWO CAMPAIGNS
 
-**Status:** `USER_DIRECTED`. To kontrakty artystyczne postaci do procesu `character concept → sculpt → topology → rig → materials → LOD → facial/animation → acceptance`, a nie dowód wyprodukowania ich modeli 3D.
+**Status:** `DRAFT / USER_DIRECTED`. To kontrakty artystyczne postaci do procesu `character concept → sculpt → topology → rig → materials → LOD → facial/animation → acceptance`, a nie dowód wyprodukowania ich modeli 3D. Projekt ma dwie odrębne perspektywy: kampanię Andrzeja (*Człowiek Roku*) i kampanię Weroniki (*Oczami Alienatorki*).
 
 ## Wiek rzeczywisty a referencja wizualna
 Dwa niezależne pola: `story_age` (kanon) oraz `visual_age_target` (instrukcja look-dev). Model 3D nie może losowo postarzać postaci przez zastosowanie nadmiernych zmarszczek, zapadniętych policzków ani przesadnej faktury skóry.
@@ -16,6 +16,14 @@ Dwa niezależne pola: `story_age` (kanon) oraz `visual_age_target` (instrukcja l
 - `story_age=40`, `visual_age_target≈30`.
 - Atrakcyjna blondynka, różowe pasemka; elegancka, realistyczna twarz; kontrolowane chłodne mikroekspresje i język ciała.
 - Negatywna ocena zachowania należy do **perspektywy narratora**; model, opisy i reklama gry nie powinny stawiać diagnozy psychiatrycznej rozpoznawalnej osobie.
+
+#### WERONIKA — ŹRÓDŁOWE USTALENIA DLA WER-CH01
+- Referencja: *Oczami Alienatorki*, PDF, strony 21–24 (Cieszyn, grudzień 2023, gala w Teatrze im. Adama Mickiewicza).
+- W tej scenie: blond włosy z różowymi pasemkami, brylancik w uchu, wieczorowy strój galowy. Te trzy elementy muszą pozostać spójne między foyer, pierwszym rzędem i sceną gali.
+- Tekst nie określa koloru, marki ani precyzyjnego kroju sukienki. Nie wpisuj takich parametrów do kanonu bez osobnej decyzji autora i referencji wizualnej.
+- Istniejąca biblia określa `story_age=40`, `visual_age_target≈30`; narracja rozdziału mówi „prawie czterdzieści lat” i opisuje twarz jako młodszą o dekadę. Zachowaj oba zapisy jako źródło + dotychczasowe pole produkcyjne; nie zmieniaj wieku automatycznie.
+- Mimika i język ciała wynikają z perspektywy narracyjnej, nie stanowią diagnozy klinicznej ani etykiety medycznej.
+- Zatwierdzenie wyglądu postaci pozostaje osobną bramką; ten zapis to source-backed costume/appearance lock dla pierwszego rozdziału, nie gotowy model 3D.
 
 ### PAULINA
 - `story_age=29`, `visual_age_target=29`.
