@@ -17,9 +17,10 @@ class E2EAcceptanceTests(unittest.TestCase):
 
     def test_live_repository_does_not_claim_70_completed_chapters(self):
         report = inspect(ROOT)
-        self.assertEqual(report["chapter_count_required"], 70)
+        self.assertEqual(report["chapter_count_required"], 143)
+        self.assertEqual(report["chapter_count_required_by_campaign"], {"andrzej": 70, "weronika": 73})
         self.assertGreaterEqual(report["chapter_3d_greybox_count"], 1)
-        self.assertLessEqual(report["chapter_production_approved_count"], 70)
+        self.assertLessEqual(report["chapter_production_approved_count"], 143)
         self.assertEqual(report["ready_for_production"], report["blocked_gate_count"] == 0)
         self.assertEqual(report["blocked_gate_count"], len(report["blocked_gates"]))
         if report["chapter_production_approved_count"] < 70:
@@ -33,6 +34,32 @@ class E2EAcceptanceTests(unittest.TestCase):
             self.assertEqual(report["chapter_production_approved_count"], 0)
             self.assertEqual(set(report["blocked_gates"]), set(MANDATORY))
             self.assertFalse(report["ready_for_production"])
+
+
+    def test_complete_andrzej_campaign_alone_cannot_pass_chapter_gate(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "data").mkdir()
+            (root / "data" / "chapter_index.json").write_text(
+                (ROOT / "data" / "chapter_index.json").read_text(encoding="utf-8"), encoding="utf-8")
+            (root / "data" / "weronika_chapter_index.json").write_text(
+                (ROOT / "data" / "weronika_chapter_index.json").read_text(encoding="utf-8"), encoding="utf-8")
+            for number in range(1, 71):
+                scene = root / "godot" / "scenes" / "chapters" / f"ch_{number:02d}.tscn"
+                evidence = root / "release" / "evidence" / "chapters" / f"CH{number:02d}.json"
+                scene.parent.mkdir(parents=True, exist_ok=True)
+                evidence.parent.mkdir(parents=True, exist_ok=True)
+                scene.write_text("[gd_scene format=3]\n", encoding="utf-8")
+                evidence.write_text(json.dumps({
+                    "gate": f"chapter_{number:02d}", "status": "APPROVED",
+                    "reviewer": "QA Reviewer", "evidence_url": "https://example.org/review/approved",
+                    "verified_utc": "2026-12-24T05:00:00Z"
+                }), encoding="utf-8")
+            report = inspect(root)
+            self.assertEqual(report["chapter_production_approved_count_by_campaign"]["andrzej"], 70)
+            self.assertEqual(report["chapter_production_approved_count_by_campaign"]["weronika"], 0)
+            self.assertFalse(report["gates"]["chapters"]["technical_evidence_present"])
+            self.assertIn("chapters", report["blocked_gates"])
 
     def test_unsubstantiated_boolean_is_not_an_approval(self):
         self.assertFalse(_manually_accepted({"gate": "chapters", "status": "APPROVED"}, "chapters"))
