@@ -29,9 +29,14 @@ jobs:
           import json
           from pathlib import Path
           report=json.loads(Path('/tmp/moty-e2e-status.json').read_text())
-          assert report['schema_version']==1
-          assert report['chapter_count_required']==70
-          assert 0 <= report['chapter_production_approved_count'] <= 70
+          assert report['schema_version']==2
+          assert report['project']=='THE_BETTER_NARATIVE'
+          assert report['chapter_count_required']==143
+          assert report['chapter_count_required_by_campaign']=={'andrzej':70,'weronika':73}
+          assert 0 <= report['chapter_production_approved_count'] <= 143
+          assert report['chapter_production_approved_count_by_campaign']['andrzej'] <= 70
+          assert report['chapter_production_approved_count_by_campaign']['weronika'] <= 73
+          assert set(report['campaign_index_validity']) == {'andrzej','weronika'}
           assert report['blocked_gate_count'] == len(report['blocked_gates'])
           assert report['ready_for_production'] == (report['blocked_gate_count'] == 0)
           expected = 'READY_FOR_HUMAN_RELEASE_REVIEW' if report['ready_for_production'] else 'NOT_READY'

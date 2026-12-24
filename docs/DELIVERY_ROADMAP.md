@@ -6,7 +6,9 @@
 | G0.2 | Manifest 4 aktów / 70 identyfikatorów | DONE (indeks) | 70 wpisów, bez oznaczenia jako gotowe poziomy |
 | G0.3 | Referencyjny model Pauliny / CH59 / DLC | DONE (Python) | 8 testów + 16 ścieżek |
 | G0.4 | Dokument reżyserii otwarcia CH01 | DRAFT | źródłowa rewizja reżyserska i akceptacja autora |
-| G0.5 | Character Art Bible | DRAFT | komplet QA i zatwierdzone visual refs |
+| G0.5 | Character Art Bible dla obu perspektyw | DRAFT | komplet QA i zatwierdzone visual refs |
+| G0.6 | Routing dwóch kampanii, niezależne zapisy i migracja zapisu CH01 | CODE COMMITTED; RUNTIME TEST UNVERIFIED | wybór bohatera, izolacja stanów, PL/EN, restart i wznowienie obu kampanii |
+| G0.7 | Indeks Weroniki i źródłowy WER-CH01 | SOURCE INDEXED; GREYBOX SLICE IN CODE | 70 rozdziałów + Akt Łaski 71–73; 7 beatów WER-CH01; odbiór runtime nadal wymagany |
 | G1 | Godot 4.5.2: projekt Android, ruch TPP, kamera, zapisy | CI VERIFIED, DEVICE UNTESTED | źródła Godot + runtime smoke + profilowanie na telefonie |
 | G2 | Prolog/kurtyna/CH01 jako mobile greybox | IMPLEMENTED; APK EXPORTED | interakcje i start potwierdzić na urządzeniu; prolog audio nieobecny |
 | WORLD.01 | WORLD 1:1 — specyfikacja i manifest geograficzny | SPECIFICATION WRITTEN | kontrakt, 8 rejestrów lokacji, walidacja |
@@ -25,16 +27,23 @@
 | WORLD.06 | Debugowy podgląd metrycznych 2 ratuszy i 13 kafli OSM PL/CZ na Android | BUILD VERIFIED; DEVICE UNTESTED | strict Godot runtime run 39525476547; APK run 39525476347 |
 | E2E.01 | Kontrakt testów CH01 PL/EN: menu, zapis, wybór, wznowienie | HEADLESS CI VERIFIED, DEVICE UNTESTED | run 39592458464 |
 | E2E.02 | Lokalna telemetria Godot: FPS/p95/statyczna pamięć/sektory | IMPLEMENTED, SYNTHETIC QA VERIFIED | telemetry tests run 39592458464; urządzenie nierozstrzygnięte |
-| E2E.03 | Bramka produkcyjna 70 rozdziałów i 12 kryteriów | EVIDENCE-GATE CI VERIFIED; STATUS NOT_READY | 1 greybox, 0/70 production-approved, 12 blocked; run 39593418298 |
+| E2E.03 | Bramka produkcyjna dwóch kampanii i 12 kryteriów | DUAL-CAMPAIGN GATE IMPLEMENTED; RUNTIME CI UNVERIFIED; STATUS NOT_READY | 70 rozdziałów Andrzeja + 73 pozycje Weroniki; osobne sceny i dowody akceptacji; 12 blokad do odbioru |
 | G3 | Modele 3D, facial rig, animacje, tatuaże | NOT STARTED | zatwierdzone modele z wydajnością LOD |
-| G4 | 70 pełnych grywalnych rozdziałów | NOT STARTED | scenariusze, sceny, decyzje, aktorstwo, testy |
-| G5 | Galeria, 3 DLC, PL/EN, audio source-lock | NOT STARTED | pozytywne testy i zatwierdzenia mediów |
-| G6 | Eksport APK, testy urządzeń, podpis produkcyjny | DEBUG APK VERIFIED; RELEASE NOT STARTED | artifact 12313131063; run 39525476347; urządzenia i release pending |
+| G4 | Pełne kampanie: 70 rozdziałów Andrzeja + 70 rozdziałów i 3 rozdziały Aktu Łaski Weroniki | NOT STARTED | scenariusze, 143 sceny, decyzje, aktorstwo, testy i oddzielny odbiór obu kampanii |
+| G5 | Galeria, 3 DLC, lokalizacje PL/EN i kolejne pakiety językowe, audio source-lock | NOT STARTED | komplet treści w obu kampaniach, pozytywne testy i zatwierdzenia mediów |
+| G6 | Eksport The Better Narative APK, testy urządzeń, podpis produkcyjny | PREVIOUS DEBUG APK VERIFIED; RENAMED APK BUILD PENDING; RELEASE NOT STARTED | aktualny build ARM64, instalacja aktualizacyjna z zachowaniem applicationId, test dotyku/FPS/RAM i podpis release |
 
+## Zakres gry po zmianie nazwy
+
+- Nazwa produktu: **The Better Narative**. Android applicationId pozostaje niezmieniony w celu zachowania zgodności aktualizacji i lokalnych zapisów.
+- Kampania **Andrzej**: adaptacja *Człowieka Roku*, 70 rozdziałów. Dotychczasowy CH01 i jego mechaniki pozostają punktem wyjścia.
+- Kampania **Weronika**: adaptacja *Oczami Alienatorki*, 70 rozdziałów głównych oraz 3 rozdziały Aktu Łaski. WER-CH01 ma manifest źródłowy oparty na PDF, strony 20–28.
+- Kampanie mają oddzielne zapisy, stany decyzji i punkty wznowienia. Wersje bazowe interfejsu: PL/EN; architektura dopuszcza kolejne pakiety językowe, które nie są jeszcze dostarczone.
+- Stan implementacji po commitach `cd263224`, `d5907523`, `b033edbf`: routing i stan obu kampanii zapisane w kodzie; WER-CH01 jest slice'em greybox; nie oznacza to ukończenia 143 produkcyjnych scen.
 ## Reguła statusów
 `DONE` tylko dla faktycznie zapisanych i sprawdzonych artefaktów. `DRAFT` nie oznacza akceptacji. `NOT STARTED` nie jest równoznaczne z niemożliwością. Godot CI uruchomił scenę i wyeksportował debug APK. Nie jest to benchmark telefonu, test dotyku, ani dowód osiągnięcia jakości AAA.
 
-**Nowy dowód WORLD.03h:** Ciąg pobieranie ČÚZK → kontrola GeoTIFF → metryczny ETL → 4 prawdziwe siatki 3D w Godot został ukończony w CI (run 39574730353). Dane pozostają prywatne, w APK nie ma jeszcze rzeczywistego NMT. Pobranie PL NMT wymaga powtórnej próby GUGiK lub importu oficjalnego arkusza plikowego z jawnym pionowym datum. Nie wolno zgadywać transformacji KRON86 ↔ Bpv.
+**Nowy dowód zmiany zakresu:** routing i niezależne zapisy obu postaci są w kodzie; indeks Weroniki zawiera 73 wpisy (70 głównych + Akt Łaski), a WER-CH01 ma siedem beatów źródłowych z PDF stron 20–28. Nie traktować tego jako gotowych poziomów produkcyjnych ani jako potwierdzenia działania Godot runtime. **Nowy dowód WORLD.03h:** Ciąg pobieranie ČÚZK → kontrola GeoTIFF → metryczny ETL → 4 prawdziwe siatki 3D w Godot został ukończony w CI (run 39574730353). Dane pozostają prywatne, w APK nie ma jeszcze rzeczywistego NMT. Pobranie PL NMT wymaga powtórnej próby GUGiK lub importu oficjalnego arkusza plikowego z jawnym pionowym datum. Nie wolno zgadywać transformacji KRON86 ↔ Bpv.
 
 ## Następny etap
 Priorytet: etap WORLD.02 — mapowanie scen książki na konkretne miejsca i daty, a następnie WORLD.03 — pozyskanie rzeczywistych warstw dróg, obrysów budynków, NMT i rekonstrukcji historycznych z GUGiK/ČÚZK. Działający ETL pozyskał dwa bieżące wycinki OSM (397 obrysów budynków, 145 dróg) i sprawdził znaczniki wysokości: 0 height w metrach, 225 budynków z liczbą kondygnacji. Powstał testowany importer oficjalnego CityGML LoD1 2024; rzeczywista paczka powiatowa GUGiK, LiDAR, NMT i historyczne warianty nadal nie zostały zaimportowane. Demo Godot renderuje obrysy bez zmyślonych kondygnacji. Równolegle: rzeczywisty test istniejącego APK na telefonie (instalacja, klatki, interfejs, zapis, zdjęcia i powrót do gry). Potem wymiana scenografii testowej na modele produkcyjne. Równolegle odseparować chronione zasoby, skorygować scenariusz na podstawie wersji książki zatwierdzonej do ekranizacji i ukończyć pipeline modeli.
