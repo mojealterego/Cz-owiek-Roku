@@ -6,6 +6,10 @@ Repozytorium produkcyjne gry opartej na dwóch książkach Andrzeja Mikulskiego.
 
 > **STATUS: GRYWALNY GREYBOX CH01 ANDRZEJA / ANDROID DEBUG BUILD; PERSPEKTYWA WERONIKI — PIERWSZY SZKIC KAMPANII.** Projekt Godot 4.5.2 uruchamia się w headless CI, a pakiet APK ARM64 powstał i został zweryfikowany jako poprawne archiwum. **Nie przeprowadzono testu na fizycznym Androidzie.** Nie istnieją jeszcze fotorealistyczne modele, animacje aktorskie ani pozostałe 69 rozdziałów w postaci gry.
 
+## Roadmapa realizacji
+
+Kompletna, nadrzędna roadmapa projektu, rejestr wszystkich 143 pozycji rozdziałowych, dodatków, testów, zależności i kryteriów 100% odbioru znajduje się w [ROADMAP.md](ROADMAP.md). Realizacja wyłącznie na main, punkt po punkcie, bez przeskakiwania.
+
 ## Dwie kampanie narracyjne
 
 - **ANDRZEJ** — adaptacja książki *Człowiek Roku*. Istniejący grywalny CH01 pozostaje punktem wyjścia tej kampanii.
