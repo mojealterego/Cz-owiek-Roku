@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source": "Czlowiek_roku_ebook Ultrarozszerzona.pdf",
+  "source": "Czlowiek_roku_ebook 14Final.pdf",
   "chapters": [
     {
       "id": "CH01",
@@ -356,5 +356,5 @@
   "text_source": "Czlowiek_roku_ebook 14Final.pdf",
   "visual_reference": "Czlowiek_roku_ebook Ultrarozszerzona.pdf",
   "visual_reference_role": "OPTIONAL_GRAPHICS_REFERENCE_NOT_REQUIRED",
-  "source_role_note": "The legacy source field is retained for backward compatibility. text_source is the only authoritative narrative source. The Ultrarozszerzona graphics-expanded file is optional and is not required, fetched, hashed, or used as a production dependency."
+  "source_role_note": "The legacy `source` field and the explicit `text_source` field both resolve to the author-confirmed canonical text edition for backward compatibility. The graphics-expanded edition is optional only and is never the narrative text authority."
 }
