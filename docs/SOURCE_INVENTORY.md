@@ -47,7 +47,7 @@ Ponownie dostarczony plik `OCZAMI ALIENATORKI SZACH MAT.pdf` jest binarnie ident
 - Wykryto 28 unikalnych osadzonych obrazów rastrowych na 29 stronach. Liczba nie obejmuje wektorów ani elementów rysowanych bezpośrednio w PDF.
 - Materiały końcowe używają kilku systemów numeracji wewnętrznej. Stabilną współrzędną dla inwentarza i produkcji pozostaje fizyczny numer strony PDF.
 
-**Status kanoniczności:** <u>autor jawnie zatwierdził ten egzemplarz jako kanoniczne tekstowe wydanie kampanii Weroniki (2026-12-25)</u>. SHA-256 i rozmiar potwierdzają tożsamość konkretnego pliku. PDF nie zawiera bibliotecznego identyfikatora wersji ani dat utworzenia/modyfikacji; nie blokuje to kanoniczności, ponieważ decyzja autora jest jednoznaczna.
+**Status kanoniczności:** **Autor jawnie zatwierdził ten egzemplarz jako kanoniczne tekstowe wydanie kampanii Weroniki (2026-12-25).**. SHA-256 i rozmiar potwierdzają tożsamość konkretnego pliku. PDF nie zawiera bibliotecznego identyfikatora wersji ani dat utworzenia/modyfikacji; nie blokuje to kanoniczności, ponieważ decyzja autora jest jednoznaczna.
 
 ### Materiał pomocniczy — scenariusz „Człowiek Roku”
 
@@ -57,7 +57,7 @@ Klasyfikacja: materiał scenariuszowy pomocniczy, nie kanoniczna powieść. Nie 
 
 ## Decyzja SRC-001
 
-<badge>DONE</badge> **Punkt zamknięty 2026-12-25.**
+**DONE — punkt zamknięty 2026-12-25.**
 
 - „Człowiek Roku”: `Czlowiek_roku_ebook 14Final.pdf` jest kanonem tekstowym. Autor potwierdził, że `Ultrarozszerzona` dodaje wyłącznie grafiki, a następnie jednoznacznie stwierdził, że ten wariant nie jest potrzebny. Nie pozyskujemy go i nie wykonujemy jego inwentaryzacji; brak pliku nie jest blokadą.
 - „Oczami Alienatorki”: autor jawnie zatwierdził `OCZAMI ALIENATORKI SZACH MAT.pdf` z kartą tytułową Katowice 2026 jako kanoniczne wydanie tekstowe kampanii Weroniki. Egzemplarz ma 905 stron, 34 791 605 B i SHA-256 `bee7d7b33a51751e77c4425de4fbd916db25702c75828cca00e3c88dd27fcf2e`.
