@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "project": "The Better Narative",
+  "repository": "mojealterego/Cz-owiek-Roku",
+  "execution_branch": "main",
+  "task_id": "SRC-001",
+  "completion_status": "ACTIVE",
+  "gate_status": "BLOCKED_INPUT",
+  "inventory_date": "2026-12-25",
+  "policy": {
+    "canonical_texts_are_not_stored_in_public_repository": true,
+    "source_pdfs_remain_in_controlled_library_or_private_storage": true,
+    "hashes_are_for_identity_and_integrity_only": true,
+    "supplementary_material_does_not_automatically_enter_campaign_canon": true,
+    "screenplay_is_not_authoritative_over_novel_without_explicit_author_approval": true
+  },
+  "canonical_targets": {
+    "andrzej": {
+      "campaign_id": "andrzej",
+      "book_title": "Człowiek Roku",
+      "manifest_expected_filename": "Czlowiek_roku_ebook Ultrarozszerzona.pdf",
+      "manifest_path": "moty_pipeline/chapters_manifest.json",
+      "chapter_index_path": "data/chapter_index.json",
+      "observed_candidates": [
+        {
+          "source_id": "AND-PDF-14FINAL",
+          "filename": "Czlowiek_roku_ebook 14Final.pdf",
+          "duplicate_filename": "Czlowiek_roku_ebook 14Final(1).pdf",
+          "library_version": "1",
+          "file_size_bytes": 6136480,
+          "sha256": "a166e24b3cb5e7ef39d9688fe6a449394628d27d90229635ed4ed0b7e5ddc2f6",
+          "pdf_pages": 409,
+          "blank_pdf_pages": [
+            1,
+            15,
+            409
+          ],
+          "first_title_page_pdf": 2,
+          "contents_pages_pdf": [
+            4,
+            14
+          ],
+          "main_campaign_opening_page_pdf": 16,
+          "chapter_01_body_page_pdf": 17,
+          "last_nonblank_page_pdf": 408,
+          "title_page_identity": "CZŁOWIEK ROKU — Andrzej Mikulski — Cieszyn 2025",
+          "pdf_metadata": {
+            "author": "python-docx",
+            "creator": "Microsoft Word dla Microsoft 365",
+            "producer": "Microsoft Word dla Microsoft 365",
+            "creation_date": "2025-11-09T17:23:58Z",
+            "modification_date": "2025-11-09T17:23:58Z",
+            "page_size": "A5 (419.76 x 595.44 pt)",
+            "encrypted": false
+          },
+          "observed_structure": {
+            "acts": 4,
+            "main_chapters": 70,
+            "supplementary_sections_listed_in_contents": 6,
+            "supplementary_section_titles": [
+              "Akt oskarżenia",
+              "Trucizna czyli słowo o alienacji",
+              "Układ zamknięty, czyli jak działa Cieszyn",
+              "Wyrok to oni",
+              "Bo to jest farsa",
+              "Ten który to pisał"
+            ]
+          },
+          "printed_page_numbering": "No stable printed page numbers were detected in the inspected contents/body pages. Use physical PDF page numbers only until the approved print-pagination source is identified.",
+          "identity_status": "CANDIDATE_ONLY_NOT_CONFIRMED_AS_ULTRAROSZERZONA"
+        }
+      ],
+      "duplicate_check": {
+        "filenames": [
+          "Czlowiek_roku_ebook 14Final.pdf",
+          "Czlowiek_roku_ebook 14Final(1).pdf"
+        ],
+        "byte_identical": true,
+        "sha256": "a166e24b3cb5e7ef39d9688fe6a449394628d27d90229635ed4ed0b7e5ddc2f6"
+      },
+      "unresolved": [
+        "Manifest wskazuje wydanie Ultrarozszerzona, ale dostępny egzemplarz nosi nazwę 14Final i nie zawiera jednoznacznego oznaczenia Ultrarozszerzona.",
+        "Nie znaleziono pliku o dokładnej nazwie manifestu w aktualnie przeszukanej Bibliotece i materiałach rozmowy.",
+        "Brak zatwierdzonego potwierdzenia autora, że 14Final jest kanonicznym wydaniem docelowym."
+      ]
+    },
+    "weronika": {
+      "campaign_id": "weronika",
+      "book_title": "Oczami Alienatorki",
+      "chapter_index_path": "data/weronika_chapter_index.json",
+      "observed_candidates": [
+        {
+          "source_id": "WER-PDF-KATOWICE-2026",
+          "filename": "OCZAMI ALIENATORKI SZACH MAT.pdf",
+          "source_surface": "conversation_attachment",
+          "source_version": "unspecified",
+          "file_size_bytes": 34791605,
+          "sha256": "bee7d7b33a51751e77c4425de4fbd916db25702c75828cca00e3c88dd27fcf2e",
+          "pdf_pages": 905,
+          "blank_pdf_pages": [
+            1,
+            4,
+            19,
+            905
+          ],
+          "title_page_pdf": 2,
+          "contents_pages_pdf": [
+            5,
+            18
+          ],
+          "main_story_start_pdf": 20,
+          "main_story_start_printed": 1,
+          "main_story_end_pdf": 700,
+          "main_story_end_printed": 681,
+          "verified_page_mapping_samples": [
+            {
+              "pdf_page": 21,
+              "printed_page": 2
+            },
+            {
+              "pdf_page": 600,
+              "printed_page": 581
+            },
+            {
+              "pdf_page": 700,
+              "printed_page": 681
+            }
+          ],
+          "page_mapping_rule_for_main_story": "pdf_page = printed_page + 19",
+          "title_page_identity": "ANDRZEJ MIKULSKI — OCZAMI ALIENATORKI — KATOWICE · 2026",
+          "pdf_metadata": {
+            "creator": "PDFium",
+            "producer": "PDFium",
+            "creation_date": "not supplied",
+            "modification_date": "not supplied",
+            "encrypted": false,
+            "page_geometry": "mixed page dimensions; physical page count independently verified as 905"
+          },
+          "observed_structure": {
+            "core_chapters": 70,
+            "supplemental_act_chapters": 3,
+            "supplemental_act_title": "Akt Łaski",
+            "portrait_records": 55,
+            "author_chapter_headings_observed": 9,
+            "open_letter": "one continuous List Otwarty with continuation pages interleaved with the nine author-chapter units",
+            "additional_distinct_work_material_detected": [
+              "Nie wolno mu czuć — Baśń o Pornlandii",
+              "Światło, które zostało",
+              "Czas jest kulą",
+              "Bóg umarł w Cieszynie",
+              "inne opisy i materiały promocyjne wymienione w spisie treści"
+            ]
+          },
+          "printed_page_numbering": "Main narrative printed pages 1–681; PDF physical pages 20–700. Supplementary indexes and materials begin after the main narrative; keep printed and PDF page coordinates as separate fields.",
+          "identity_status": "OBSERVED_2026_CANDIDATE_REQUIRES_AUTHOR_CANON_CONFIRMATION",
+          "integrity_notes": [
+            "PDF jest czytelny tekstowo; strony tytułowe i spis treści zostały wyrenderowane i sprawdzone.",
+            "PDF zawiera 151 adnotacji według pdfinfo; inny parser nie udostępnił ich jako obiektów adnotacji. Wymaga to osobnej inspekcji, zanim plik zostanie uznany za czysty wzorzec produkcyjny."
+          ]
+        }
+      ],
+      "unresolved": [
+        "Nazwa pliku zawiera dopisek SZACH MAT, ale strona tytułowa podaje tytuł Oczami Alienatorki; nie utożsamiać nazwy pliku z tytułem wydania.",
+        "Wersja źródłowa nie ma dostępnego identyfikatora wersji bibliotecznej ani metadanych daty utworzenia PDF.",
+        "Spis treści i rzeczywista struktura dodatków wymagają zatwierdzenia klasyfikacji: dziewięć rozdziałów autorskich oraz ciągły List Otwarty, a nie automatycznie 18 i 9 niezależnych rozdziałów.",
+        "Dodatkowe tytuły książek i materiały promocyjne w tym samym PDF nie są automatycznie częścią kampanii Weroniki ani DLC."
+      ]
+    }
+  },
+  "supplementary_sources": [
+    {
+      "source_id": "AND-SCENARIO-136",
+      "filename": "Człowiek Roku Scenariusz.PDF",
+      "source_surface": "personal_library",
+      "library_version": "1",
+      "file_size_bytes": 1570666,
+      "sha256": "b038eee799cbec23a949313567bac826945344fed3f7d0f695841d7700a632db",
+      "pdf_pages": 136,
+      "blank_pdf_pages": [],
+      "title_page_pdf": 1,
+      "pdf_metadata": {
+        "title": "Człowiek Roku Scenariusz.docx",
+        "producer": "Skia/PDF m143 Google Docs Renderer",
+        "encrypted": false,
+        "page_size": "A4 (595 x 841 pt)"
+      },
+      "classification": "SUPPLEMENTARY_SCREENPLAY_NOT_CANONICAL_NOVEL",
+      "rule": "Materiał pomocniczy do porównania; nie nadpisuje treści, chronologii ani kanonu powieści bez jawnej dyrektywy autora."
+    }
+  ],
+  "blocking_findings": [
+    "Nie potwierdzono, że plik 14Final jest wydaniem Ultrarozszerzona wymaganym przez manifest.",
+    "Nie ma jednoznacznego zatwierdzenia kanonicznej wersji PDF Oczami Alienatorki; znana kopia ma nieustaloną wersję źródłową.",
+    "Występuje rozbieżność między liczbami dodatków w roadmapie a obserwowaną strukturą spisu treści Oczami Alienatorki.",
+    "Scenariusz 136-stronicowy pozostaje materiałem pomocniczym, nie źródłem nadrzędnym."
+  ],
+  "next_required_input": "Potwierdzenie, czy Czlowiek_roku_ebook 14Final.pdf jest kanonicznym wydaniem dla kampanii Andrzeja, czy istnieje osobny plik Ultrarozszerzona; oraz potwierdzenie, że kopia Oczami Alienatorki z tytułem Katowice 2026 jest docelowym wydaniem kanonicznym."
+}
