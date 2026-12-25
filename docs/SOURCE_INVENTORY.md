@@ -3,7 +3,7 @@
 **Projekt:** The Better Narative  
 **Repozytorium:** `mojealterego/Cz-owiek-Roku`  
 **Gałąź:** `main`  
-**Stan:** ACTIVE — gate pozostaje BLOCKED_INPUT  
+**Stan:** DONE — SRC-001 zamknięty na podstawie jawnych decyzji autora  
 **Data inspekcji:** 2026-12-25
 
 ## Cel
@@ -25,7 +25,7 @@ Znaleziono dwie kopie pliku `Czlowiek_roku_ebook 14Final.pdf` (jedna nazwana `14
 - Wyrenderowany spis treści nie daje stabilnej numeracji stron drukowanych. Do czasu potwierdzenia wydania należy posługiwać się fizycznymi numerami stron PDF.
 - Spis treści wskazuje również sześć sekcji dodatkowych; nie wolno automatycznie traktować ich jako rozdziałów kampanii.
 
-**Rozstrzygnięcie autora (2026-12-25):** wersja `Ultrarozszerzona` jest rozszerzona wyłącznie o grafiki. W konsekwencji `Czlowiek_roku_ebook 14Final.pdf` jest kanonicznym źródłem tekstu, a `Czlowiek_roku_ebook Ultrarozszerzona.pdf` pełni rolę rozszerzonego źródła wizualnego. Nie są to dwa konkurencyjne teksty. Plik Ultrarozszerzona nie został jeszcze odnaleziony ani zahashowany, więc jego zasoby graficzne wymagają osobnej inwentaryzacji. To nie blokuje ustalenia tekstowego kanonu Andrzeja.
+**Rozstrzygnięcie autora (2026-12-25):** wersja `Ultrarozszerzona` jest rozszerzona wyłącznie o grafiki. W konsekwencji `Czlowiek_roku_ebook 14Final.pdf` jest kanonicznym źródłem tekstu, a `Czlowiek_roku_ebook Ultrarozszerzona.pdf` pełni rolę rozszerzonego źródła wizualnego. Nie są to dwa konkurencyjne teksty. Wariant Ultrarozszerzona nie jest wymagany do realizacji projektu — autor wyraźnie potwierdził, że nie trzeba go pozyskiwać ani inwentaryzować. Pozostaje wyłącznie opcjonalną informacją o wariancie graficznym.
 
 ### Kampania Weroniki — „Oczami Alienatorki”
 
@@ -47,7 +47,7 @@ Ponownie dostarczony plik `OCZAMI ALIENATORKI SZACH MAT.pdf` jest binarnie ident
 - Wykryto 28 unikalnych osadzonych obrazów rastrowych na 29 stronach. Liczba nie obejmuje wektorów ani elementów rysowanych bezpośrednio w PDF.
 - Materiały końcowe używają kilku systemów numeracji wewnętrznej. Stabilną współrzędną dla inwentarza i produkcji pozostaje fizyczny numer strony PDF.
 
-**Status kanoniczności:** autor ponownie dostarczył ten sam egzemplarz, co potwierdza jego tożsamość i integralność. Sam upload nie jest jednak zapisywany jako jawna decyzja, że jest to kanoniczne tekstowe wydanie kampanii. Metadane PDF nie zawierają identyfikatora wersji bibliotecznej ani dat utworzenia/modyfikacji.
+**Status kanoniczności:** <u>autor jawnie zatwierdził ten egzemplarz jako kanoniczne tekstowe wydanie kampanii Weroniki (2026-12-25)</u>. SHA-256 i rozmiar potwierdzają tożsamość konkretnego pliku. PDF nie zawiera bibliotecznego identyfikatora wersji ani dat utworzenia/modyfikacji; nie blokuje to kanoniczności, ponieważ decyzja autora jest jednoznaczna.
 
 ### Materiał pomocniczy — scenariusz „Człowiek Roku”
 
@@ -57,10 +57,11 @@ Klasyfikacja: materiał scenariuszowy pomocniczy, nie kanoniczna powieść. Nie 
 
 ## Decyzja SRC-001
 
-**SRC-001 pozostaje ACTIVE.** Kanon tekstowy „Człowieka Roku” jest rozstrzygnięty: `14Final` to tekst, a `Ultrarozszerzona` jest wariantem graficznym. W „Oczami Alienatorki” zidentyfikowano i ponownie zweryfikowano dokładny egzemplarz Katowice 2026; upload ma ten sam hash co wcześniejszy kandydat. Potwierdzono 70 rozdziałów + 3 rozdziały Aktu Łaski, 55 profili postaci, 18 rozdziałów „Ten, który to pisał”, 12-stronicowy „List do Zuzi” i 9 ponumerowanych części „Listu Otwartego”. Poprzednia rozbieżność 18/9 wynikała z błędnego przypisania dziewięciu nagłówków do innej sekcji. Materiały o pozostałych tytułach sklasyfikowano jako paratekst/promocję, nie kampanię ani DLC.
+<badge>DONE</badge> **Punkt zamknięty 2026-12-25.**
 
-Pozostają dwa niezależne wejścia:
-1. Jawne potwierdzenie autora, że `OCZAMI ALIENATORKI SZACH MAT.pdf` (karta tytułowa Katowice 2026, SHA-256 `bee7d7...`) jest kanonicznym tekstowym wydaniem kampanii Weroniki.
-2. Plik `Czlowiek_roku_ebook Ultrarozszerzona.pdf` do oddzielnej inwentaryzacji grafik. Jego brak nie zmienia ani nie blokuje tekstowego kanonu `14Final`.
+- „Człowiek Roku”: `Czlowiek_roku_ebook 14Final.pdf` jest kanonem tekstowym. Autor potwierdził, że `Ultrarozszerzona` dodaje wyłącznie grafiki, a następnie jednoznacznie stwierdził, że ten wariant nie jest potrzebny. Nie pozyskujemy go i nie wykonujemy jego inwentaryzacji; brak pliku nie jest blokadą.
+- „Oczami Alienatorki”: autor jawnie zatwierdził `OCZAMI ALIENATORKI SZACH MAT.pdf` z kartą tytułową Katowice 2026 jako kanoniczne wydanie tekstowe kampanii Weroniki. Egzemplarz ma 905 stron, 34 791 605 B i SHA-256 `bee7d7b33a51751e77c4425de4fbd916db25702c75828cca00e3c88dd27fcf2e`.
+- Integralność, fizyczna liczba stron, numeracja głównej narracji, dodatki i odnośniki spisu treści zostały zweryfikowane i zapisane w manifeście.
+- Scenariusz „Człowieka Roku” pozostaje materiałem pomocniczym, nie źródłem nadrzędnym.
 
-Nie uruchamiam SRC-002 ani etapu produkcyjnego przed jawnym rozstrzygnięciem kanoniczności wydania Weroniki.
+Nie ma otwartych blokad SRC-001. Następny punkt roadmapy: **SRC-002 — kompletna tabela rozdziałów obu kampanii**.

@@ -4,8 +4,8 @@
   "repository": "mojealterego/Cz-owiek-Roku",
   "execution_branch": "main",
   "task_id": "SRC-001",
-  "completion_status": "ACTIVE",
-  "gate_status": "BLOCKED_INPUT",
+  "completion_status": "DONE",
+  "gate_status": "PASS",
   "inventory_date": "2026-12-25",
   "policy": {
     "canonical_texts_are_not_stored_in_public_repository": true,
@@ -78,20 +78,19 @@
         "byte_identical": true,
         "sha256": "a166e24b3cb5e7ef39d9688fe6a449394628d27d90229635ed4ed0b7e5ddc2f6"
       },
-      "unresolved": [
-        "Nie znaleziono pliku o dokładnej nazwie manifestu w aktualnie przeszukanej Bibliotece i materiałach rozmowy.",
-        "Plik graficznie rozszerzonego wariantu Ultrarozszerzona nie został odnaleziony w dostępnych materiałach; przed użyciem ilustracji w produkcji trzeba pozyskać ten egzemplarz i sprawdzić jego hash."
-      ],
+      "unresolved": [],
       "text_canonical_source_id": "AND-PDF-14FINAL",
       "text_canonical_filename": "Czlowiek_roku_ebook 14Final.pdf",
       "visual_reference_source": {
         "source_id": "AND-PDF-ULTRAROSZERZONA",
         "filename": "Czlowiek_roku_ebook Ultrarozszerzona.pdf",
-        "role": "GRAPHICS_EXPANDED_REFERENCE_ONLY",
-        "author_confirmation": "User clarified on 2026-12-25 that the Ultrarozszerzona version is expanded only with graphics.",
+        "role": "OPTIONAL_GRAPHICS_REFERENCE_NOT_REQUIRED",
+        "author_confirmation": "User confirmed on 2026-12-25 that this variant adds only graphics and is not needed for this project.",
         "text_authority": "The 14Final text edition remains the textual canon; the graphics-expanded edition is not a separate text canon.",
         "file_located_and_hashed": false,
-        "hash_status": "NOT_VERIFIED_FILE_NOT_AVAILABLE"
+        "hash_status": "NOT_VERIFIED_FILE_NOT_AVAILABLE",
+        "required_for_text_canon": false,
+        "required_for_production_baseline": false
       }
     },
     "weronika": {
@@ -294,7 +293,7 @@
             "structural_reconciliation": "The PDF confirms the roadmap's 18 author chapters in 'Ten, który to pisał' and 9 numbered author sections in 'List Otwarty'. A separate 12-page 'List do Zuzi' also appears. The earlier apparent mismatch resulted from attributing the nine 'ROZDZIAŁ AUTORSKI 01 / 09' headings to the wrong section."
           },
           "printed_page_numbering": "Main narrative printed pages 1–681 map to PDF physical pages 20–700 (pdf_page = printed_page + 19). The profile and author-letter sections also have printed/contents coordinates, but the end-matter promotional inserts contain their own internal pagination. Do not apply a single offset to every page in the 905-page PDF; use physical PDF page numbers as the stable coordinate.",
-          "identity_status": "AUTHOR_REUPLOADED_BYTE_IDENTICAL_CANDIDATE; EXPLICIT_CANON_DECISION_PENDING",
+          "identity_status": "CANONICAL_TEXT_EDITION_CONFIRMED_BY_AUTHOR",
           "integrity_notes": [
             "The 2026-12-25 re-upload is byte-identical to the previously inspected candidate: 34,791,605 bytes and SHA-256 bee7d7b33a51751e77c4425de4fbd916db25702c75828cca00e3c88dd27fcf2e. It is not a new binary edition.",
             "The PDF has 905 physical pages. The viewer extraction preview reports 904, but pdfinfo, PyMuPDF and pypdf independently confirm 905; physical PDF page 905 is the back cover.",
@@ -308,7 +307,7 @@
             "byte_identical_to_previously_inspected_candidate": true,
             "file_size_bytes": 34791605,
             "sha256": "bee7d7b33a51751e77c4425de4fbd916db25702c75828cca00e3c88dd27fcf2e",
-            "effect": "Confirms file identity and integrity; upload alone is not recorded as an explicit author decision that this edition is the canonical text edition."
+            "effect": "Confirms file identity and integrity; canonical text-edition status was separately and explicitly confirmed by the author on 2026-12-25."
           },
           "text_extraction_empty_pages": [
             1,
@@ -369,7 +368,10 @@
             "producer": "PDFium",
             "creation_date": null,
             "modification_date": null
-          }
+          },
+          "unresolved": [
+            "PDF nie ma bibliotecznego identyfikatora wersji ani dat utworzenia/modyfikacji w metadanych. Egzemplarz jest jednak jednoznacznie identyfikowany przez SHA-256 i został jawnie zatwierdzony przez autora jako kanon tekstowy."
+          ]
         }
       ],
       "unresolved": [
@@ -400,11 +402,8 @@
       "rule": "Materiał pomocniczy do porównania; nie nadpisuje treści, chronologii ani kanonu powieści bez jawnej dyrektywy autora."
     }
   ],
-  "blocking_findings": [
-    "Nie ma jeszcze jawnego potwierdzenia autora, że egzemplarz Oczami Alienatorki Katowice 2026 jest kanonicznym tekstowym wydaniem kampanii Weroniki.",
-    "Brak pliku graficznie rozszerzonego wariantu Czlowiek_roku_ebook Ultrarozszerzona.pdf uniemożliwia osobną inwentaryzację jego grafik; nie blokuje identyfikacji kanonicznego tekstu 14Final."
-  ],
-  "next_required_input": "Jawne potwierdzenie, czy dostarczony ponownie egzemplarz OCZAMI ALIENATORKI SZACH MAT.pdf (Katowice 2026, SHA-256 bee7d7...) jest kanonicznym tekstowym wydaniem kampanii Weroniki. Osobno: pozyskanie Czlowiek_roku_ebook Ultrarozszerzona.pdf do inwentaryzacji grafik, bez zmiany kanonu tekstowego 14Final.",
+  "blocking_findings": [],
+  "next_required_input": "Brak dalszych wejść wymaganych do zamknięcia SRC-001. Następny punkt roadmapy: SRC-002 — kompletna tabela rozdziałów obu kampanii.",
   "author_clarifications": [
     {
       "date": "2026-12-25",
@@ -419,6 +418,20 @@
       "statement": "Użytkownik ponownie dostarczył plik OCZAMI ALIENATORKI SZACH MAT.pdf podczas kontynuacji SRC-001.",
       "resulting_rule": "The uploaded binary is byte-identical to the previously inspected candidate. This confirms file identity/integrity but is not silently interpreted as an explicit canonical-edition approval.",
       "source": "conversation upload; SHA-256 independently verified"
+    },
+    {
+      "date": "2026-12-25",
+      "subject": "Kanon tekstowy kampanii Weroniki",
+      "statement": "Użytkownik jednoznacznie potwierdził, że OCZAMI ALIENATORKI SZACH MAT.pdf (Katowice 2026, SHA-256 bee7d7...) jest kanonicznym tekstowym wydaniem kampanii Weroniki.",
+      "resulting_rule": "WER-PDF-KATOWICE-2026 is the canonical text edition for the Weronika campaign.",
+      "source": "explicit user confirmation in project conversation"
+    },
+    {
+      "date": "2026-12-25",
+      "subject": "Wariant graficzny Ultrarozszerzona nie jest wymagany",
+      "statement": "Użytkownik potwierdził, że wariant Ultrarozszerzona nie jest potrzebny do realizacji projektu.",
+      "resulting_rule": "The 14Final PDF remains the canonical text source for Andrzej. The graphics-expanded Ultrarozszerzona file is optional and is not a dependency, blocker, or required production reference.",
+      "source": "explicit user confirmation in project conversation"
     }
   ]
 }

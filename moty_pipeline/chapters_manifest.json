@@ -355,6 +355,6 @@
   ],
   "text_source": "Czlowiek_roku_ebook 14Final.pdf",
   "visual_reference": "Czlowiek_roku_ebook Ultrarozszerzona.pdf",
-  "visual_reference_role": "GRAPHICS_EXPANDED_ONLY; NOT A DISTINCT TEXT CANON",
-  "source_role_note": "The source field is retained for backward compatibility with existing pipeline consumers. It names the graphics-expanded reference. Use text_source as the authoritative source for narrative text and visual_reference for expanded graphics only."
+  "visual_reference_role": "OPTIONAL_GRAPHICS_REFERENCE_NOT_REQUIRED",
+  "source_role_note": "The legacy source field is retained for backward compatibility. text_source is the only authoritative narrative source. The Ultrarozszerzona graphics-expanded file is optional and is not required, fetched, hashed, or used as a production dependency."
 }

@@ -6,7 +6,7 @@
 **Gałąź wykonawcza:** main — jedyna dozwolona  
 **Źródło prawdy:** ten plik.  
 **Stan planu:** BASELINE USTALONY; PRODUKT NIEUKOŃCZONY.  
-**Aktualny punkt:** SRC-001 — inwentaryzacja i zamrożenie źródeł kanonicznych obu książek.
+**Aktualny punkt:** SRC-002 — kompletna tabela rozdziałów obu kampanii.
 
 ---
 
@@ -174,12 +174,12 @@ Punkt lub rozdział można zamknąć tylko, jeśli spełnia wszystkie właściwe
 
 ### P01 — Pełna inwentaryzacja źródeł i kanonu
 
-**To jest bieżąca faza. Tylko SRC-001 ma status ACTIVE.** Nie rozpoczynać projektowania scen, masowej produkcji ani migracji silnika przed zamknięciem P01.
+SRC-001 został zamknięty po jawnych decyzjach autora. P01 nadal trwa; tylko pierwszy nieukończony punkt ma status ACTIVE. Nie rozpoczynać projektowania scen, masowej produkcji ani migracji silnika przed zamknięciem całej P01.
 
 | ID | Zadanie | Status | Kryterium zamknięcia |
 |---|---|---|---|
-| SRC-001 | Zidentyfikować tekstowe wydania kanoniczne obu książek, kompletność, wersje, SHA-256 i numerację stron; odróżnić tekst kanoniczny od wariantów graficznych. Autor potwierdził: 14Final jest tekstowym kanonem Człowieka Roku, a Ultrarozszerzona rozszerza wyłącznie grafikę. Egzemplarz Oczami Alienatorki Katowice 2026 ponownie dostarczono i potwierdzono jego identyczność binarną z wcześniejszym kandydatem; struktura dodatków jest już rozdzielona na 55 profili postaci, 18 rozdziałów „Ten, który to pisał”, „List do Zuzi” (12 stron), 9 części „Listu Otwartego” i paratekst innych tytułów. Pozostaje jawne zatwierdzenie kanoniczności wydania Weroniki oraz inwentaryzacja pliku Ultrarozszerzona po jego pozyskaniu. | **ACTIVE** | manifest źródeł z identyfikatorami, rolami tekst/obraz, hashami, fizyczną liczbą stron PDF i rozdzieloną numeracją; bez kopiowania książek do publicznego repo |
-| SRC-002 | Odtworzyć kompletną tabelę rozdziałów obu kampanii: tytuł, akt, numer, strona drukowana, zakres stron PDF, streszczenie, postacie, data, miejsce, status źródła | NOT_STARTED | 70/70 Andrzeja i 73/73 Weroniki posiada komplet wymaganych pól |
+| SRC-001 | Zidentyfikować tekstowe wydania kanoniczne obu książek, kompletność, wersje, SHA-256 i numerację stron; odróżnić tekst kanoniczny od wariantów graficznych. Autor zatwierdził `14Final` jako tekstowy kanon Człowieka Roku i potwierdził, że wariant Ultrarozszerzona nie jest potrzebny. Autor jawnie zatwierdził `OCZAMI ALIENATORKI SZACH MAT.pdf` (Katowice 2026, SHA-256 bee7d7...) jako kanoniczne wydanie tekstowe kampanii Weroniki; zweryfikowano integralność, 905 stron, numerację głównej narracji i klasyfikację dodatków. | **DONE** | manifest źródeł z identyfikatorami, rolami tekst/obraz, hashami, liczbą stron i rozdzieloną numeracją; obie decyzje kanoniczne zapisane; brak blokad wejściowych |
+| SRC-002 | Odtworzyć kompletną tabelę rozdziałów obu kampanii: tytuł, akt, numer, strona drukowana, zakres stron PDF, streszczenie, postacie, data, miejsce, status źródła | **ACTIVE** | 70/70 Andrzeja i 73/73 Weroniki posiada komplet wymaganych pól |
 | SRC-003 | Zbudować dwugłosową oś czasu wydarzeń i rejestr scen wspólnych/rozbieżnych | NOT_STARTED | każde zdarzenie ma własną perspektywę, źródło, datę i regułę kanoniczną; konflikty nie są automatycznie rozstrzygane |
 | SRC-004 | Sporządzić atlas lokacji dla obu książek: adres/obszar, współrzędne, data, pora dnia, ujęcie i zakres geometryczny wymagany w scenie | NOT_STARTED | każda scena z lokacją ma wpis; brak lokacji nie jest zgadywany |
 | SRC-005 | Sporządzić rejestr postaci, pseudonimów, aliasów, wieku kanonicznego, relacji i wyglądu | NOT_STARTED | wszystkie postacie obu książek i 55 profili postaci mają stabilne ID; aliasy nie łączą różnych osób automatycznie |
@@ -662,7 +662,7 @@ Zakres tego punktu:
 4. wskazać wszystkie treści główne i dodatkowe;
 5. odnotować konflikty/rozbieżności zamiast rozstrzygać je domysłem.
 
-**Nie rozpoczynać SRC-002, ARCH-001 ani żadnego punktu aplikacyjnego przed zaliczeniem SRC-001.**
+**SRC-001 jest zamknięty. Bieżący punkt to SRC-002; ARCH-001 i punkty aplikacyjne pozostają zablokowane do zamknięcia P01.**
 
 ## 8. Historia aktualizacji
 
