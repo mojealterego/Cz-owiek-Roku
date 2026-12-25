@@ -77,7 +77,8 @@ Materiały te wchodzą do pełnego inwentarza gry, ale **nie są dodatkowymi roz
 |---|---:|---|---|
 | Pionki na szachownicy | 55 jednostronicowych profili postaci | galeria / atlas postaci / odblokowania | osobne ID każdego profilu; nie traktować ich automatycznie jako 55 plików graficznych |
 | Ten, który to pisał | 18 rozdziałów autorskich | osobna sekcja bonusowa / czytelnia narracyjna | nie mieszać z głosem Weroniki |
-| List do Zuzi | osobny list, 12 stron | osobna czytelnia/list autorski | materiał uzupełniający poza 143 rozdziałami kampanii |\n| List Otwarty | 9 ponumerowanych części autorskich | osobne archiwum / sekcja bonusowa | zachować autorstwo i odrębny kontekst; nie łączyć z Listem do Zuzi |\n| Materiały końcowe innych tytułów | grafiki, opisy i porównania literackie | katalog paratekstu/promocji | nie włączać automatycznie do kampanii ani DLC |
+| List do Zuzi | osobny list, 12 stron | osobna czytelnia/list autorski | materiał uzupełniający poza 143 rozdziałami kampanii |
+| List Otwarty | 9 ponumerowanych części autorskich | osobne archiwum / sekcja bonusowa | zachować autorstwo i odrębny kontekst; nie łączyć z Listem do Zuzi |\n| Materiały końcowe innych tytułów | grafiki, opisy i porównania literackie | katalog paratekstu/promocji | nie włączać automatycznie do kampanii ani DLC |
 | Akt Łaski | rozdziały 71–73 | część kampanii Weroniki | uwzględniony w 143 pozycjach rozdziałowych |
 | DLC | 3 pakiety | odrębne dodatki | zakres i reguły odblokowania trzeba ustalić ze źródeł; nie wymyślać zawartości |
 
