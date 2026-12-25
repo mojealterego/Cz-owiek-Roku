@@ -67,7 +67,7 @@
             ]
           },
           "printed_page_numbering": "No stable printed page numbers were detected in the inspected contents/body pages. Use physical PDF page numbers only until the approved print-pagination source is identified.",
-          "identity_status": "CANDIDATE_ONLY_NOT_CONFIRMED_AS_ULTRAROSZERZONA"
+          "identity_status": "CANONICAL_TEXT_EDITION_CONFIRMED_BY_AUTHOR; GRAPHICS_EXPANDED_VARIANT_IS_VISUAL_REFERENCE_ONLY"
         }
       ],
       "duplicate_check": {
@@ -79,10 +79,20 @@
         "sha256": "a166e24b3cb5e7ef39d9688fe6a449394628d27d90229635ed4ed0b7e5ddc2f6"
       },
       "unresolved": [
-        "Manifest wskazuje wydanie Ultrarozszerzona, ale dostępny egzemplarz nosi nazwę 14Final i nie zawiera jednoznacznego oznaczenia Ultrarozszerzona.",
         "Nie znaleziono pliku o dokładnej nazwie manifestu w aktualnie przeszukanej Bibliotece i materiałach rozmowy.",
-        "Brak zatwierdzonego potwierdzenia autora, że 14Final jest kanonicznym wydaniem docelowym."
-      ]
+        "Plik graficznie rozszerzonego wariantu Ultrarozszerzona nie został odnaleziony w dostępnych materiałach; przed użyciem ilustracji w produkcji trzeba pozyskać ten egzemplarz i sprawdzić jego hash."
+      ],
+      "text_canonical_source_id": "AND-PDF-14FINAL",
+      "text_canonical_filename": "Czlowiek_roku_ebook 14Final.pdf",
+      "visual_reference_source": {
+        "source_id": "AND-PDF-ULTRAROSZERZONA",
+        "filename": "Czlowiek_roku_ebook Ultrarozszerzona.pdf",
+        "role": "GRAPHICS_EXPANDED_REFERENCE_ONLY",
+        "author_confirmation": "User clarified on 2026-12-25 that the Ultrarozszerzona version is expanded only with graphics.",
+        "text_authority": "The 14Final text edition remains the textual canon; the graphics-expanded edition is not a separate text canon.",
+        "file_located_and_hashed": false,
+        "hash_status": "NOT_VERIFIED_FILE_NOT_AVAILABLE"
+      }
     },
     "weronika": {
       "campaign_id": "weronika",
@@ -189,10 +199,19 @@
     }
   ],
   "blocking_findings": [
-    "Nie potwierdzono, że plik 14Final jest wydaniem Ultrarozszerzona wymaganym przez manifest.",
     "Nie ma jednoznacznego zatwierdzenia kanonicznej wersji PDF Oczami Alienatorki; znana kopia ma nieustaloną wersję źródłową.",
     "Występuje rozbieżność między liczbami dodatków w roadmapie a obserwowaną strukturą spisu treści Oczami Alienatorki.",
-    "Scenariusz 136-stronicowy pozostaje materiałem pomocniczym, nie źródłem nadrzędnym."
+    "Scenariusz 136-stronicowy pozostaje materiałem pomocniczym, nie źródłem nadrzędnym.",
+    "Brak pliku graficznie rozszerzonego wariantu Ultrarozszerzona uniemożliwia inwentaryzację jego zasobów graficznych; nie blokuje identyfikacji kanonicznego tekstu 14Final."
   ],
-  "next_required_input": "Potwierdzenie, czy Czlowiek_roku_ebook 14Final.pdf jest kanonicznym wydaniem dla kampanii Andrzeja, czy istnieje osobny plik Ultrarozszerzona; oraz potwierdzenie, że kopia Oczami Alienatorki z tytułem Katowice 2026 jest docelowym wydaniem kanonicznym."
+  "next_required_input": "Potwierdzenie kanonicznego wydania Oczami Alienatorki Katowice 2026 oraz rozstrzygnięcie klasyfikacji materiałów autorskich i Listu Otwartego. Pozyskanie PDF Ultrarozszerzona jest wymagane do osobnej inwentaryzacji grafik, nie do ustalenia tekstowego kanonu Człowieka Roku.",
+  "author_clarifications": [
+    {
+      "date": "2026-12-25",
+      "subject": "Człowiek Roku — relacja wydań 14Final i Ultrarozszerzona",
+      "statement": "Ultrarozszerzona wersja jest rozszerzona wyłącznie o grafiki.",
+      "resulting_rule": "14Final is the canonical text edition. Ultrarozszerzona is a graphics-expanded visual reference, not a separate textual edition.",
+      "source": "explicit user clarification in project conversation"
+    }
+  ]
 }

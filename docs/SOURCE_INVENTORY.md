@@ -25,7 +25,7 @@ Znaleziono dwie kopie pliku `Czlowiek_roku_ebook 14Final.pdf` (jedna nazwana `14
 - Wyrenderowany spis treści nie daje stabilnej numeracji stron drukowanych. Do czasu potwierdzenia wydania należy posługiwać się fizycznymi numerami stron PDF.
 - Spis treści wskazuje również sześć sekcji dodatkowych; nie wolno automatycznie traktować ich jako rozdziałów kampanii.
 
-**Blokada:** manifest `moty_pipeline/chapters_manifest.json` wskazuje `Czlowiek_roku_ebook Ultrarozszerzona.pdf`. Dostępny plik `14Final` nie potwierdza, że jest to to samo wydanie. Nie znaleziono pliku o nazwie z manifestu. Do potwierdzenia autora `14Final` pozostaje kandydatem, nie zamrożonym kanonem.
+**Rozstrzygnięcie autora (2026-12-25):** wersja `Ultrarozszerzona` jest rozszerzona wyłącznie o grafiki. W konsekwencji `Czlowiek_roku_ebook 14Final.pdf` jest kanonicznym źródłem tekstu, a `Czlowiek_roku_ebook Ultrarozszerzona.pdf` pełni rolę rozszerzonego źródła wizualnego. Nie są to dwa konkurencyjne teksty. Plik Ultrarozszerzona nie został jeszcze odnaleziony ani zahashowany, więc jego zasoby graficzne wymagają osobnej inwentaryzacji. To nie blokuje ustalenia tekstowego kanonu Andrzeja.
 
 ### Kampania Weroniki — „Oczami Alienatorki”
 
@@ -50,11 +50,11 @@ Klasyfikacja: materiał scenariuszowy pomocniczy, nie kanoniczna powieść. Nie 
 
 ## Decyzja SRC-001
 
-**Nie zamykam SRC-001.** Integralność trzech znalezionych plików została sprawdzona, ale nie można zamrozić kanonu przy nierozstrzygniętej różnicy `14Final` vs `Ultrarozszerzona`, niepotwierdzonym egzemplarzu Weroniki i nieuzgodnionej klasyfikacji dodatków.
+**Nie zamykam jeszcze SRC-001.** Rozbieżność `14Final` vs `Ultrarozszerzona` została rozstrzygnięta przez autora: pierwszy plik jest tekstowym kanonem, drugi referencją graficzną. Pozostaje potwierdzić egzemplarz kanoniczny Weroniki oraz uzgodnić strukturę dodatków. Osobna inwentaryzacja grafik Ultrarozszerzona wymaga pozyskania tego pliku.
 
 Wymagane potwierdzenie:
-1. Czy `Czlowiek_roku_ebook 14Final.pdf` jest docelowym wydaniem, czy istnieje osobny plik `Ultrarozszerzona`?
-2. Czy `OCZAMI ALIENATORKI SZACH MAT.pdf` z kartą tytułową Katowice 2026 jest kanonicznym wydaniem kampanii Weroniki?
-3. Czy wliczać dziewięć rozdziałów autorskich i ciągły „List Otwarty” jako osobne jednostki dodatków, czy obowiązuje inny podział?
+1. Czy `OCZAMI ALIENATORKI SZACH MAT.pdf` z kartą tytułową Katowice 2026 jest kanonicznym wydaniem kampanii Weroniki?
+2. Czy wliczać dziewięć rozdziałów autorskich i ciągły „List Otwarty” jako osobne jednostki dodatków, czy obowiązuje inny podział?
+3. Dostarczyć plik `Czlowiek_roku_ebook Ultrarozszerzona.pdf` do osobnej inwentaryzacji zasobów graficznych (nie jest potrzebny do ustalenia tekstowego kanonu).
 
 Do czasu rozstrzygnięcia nie uruchamiam SRC-002 ani żadnego etapu produkcyjnego.
