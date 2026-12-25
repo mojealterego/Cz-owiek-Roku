@@ -402,8 +402,7 @@
   ],
   "blocking_findings": [
     "Nie ma jeszcze jawnego potwierdzenia autora, że egzemplarz Oczami Alienatorki Katowice 2026 jest kanonicznym tekstowym wydaniem kampanii Weroniki.",
-    "Brak pliku graficznie rozszerzonego wariantu Czlowiek_roku_ebook Ultrarozszerzona.pdf uniemożliwia osobną inwentaryzację jego grafik; nie blokuje identyfikacji kanonicznego tekstu 14Final.",
-    "Scenariusz Człowieka Roku pozostaje materiałem pomocniczym, nie źródłem nadrzędnym."
+    "Brak pliku graficznie rozszerzonego wariantu Czlowiek_roku_ebook Ultrarozszerzona.pdf uniemożliwia osobną inwentaryzację jego grafik; nie blokuje identyfikacji kanonicznego tekstu 14Final."
   ],
   "next_required_input": "Jawne potwierdzenie, czy dostarczony ponownie egzemplarz OCZAMI ALIENATORKI SZACH MAT.pdf (Katowice 2026, SHA-256 bee7d7...) jest kanonicznym tekstowym wydaniem kampanii Weroniki. Osobno: pozyskanie Czlowiek_roku_ebook Ultrarozszerzona.pdf do inwentaryzacji grafik, bez zmiany kanonu tekstowego 14Final.",
   "author_clarifications": [
