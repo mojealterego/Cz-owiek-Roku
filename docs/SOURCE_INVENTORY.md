@@ -29,18 +29,25 @@ Znaleziono dwie kopie pliku `Czlowiek_roku_ebook 14Final.pdf` (jedna nazwana `14
 
 ### Kampania Weroniki — „Oczami Alienatorki”
 
-Znaleziono plik `OCZAMI ALIENATORKI SZACH MAT.pdf`.
+Ponownie dostarczony plik `OCZAMI ALIENATORKI SZACH MAT.pdf` jest binarnie identyczny z wcześniej zbadanym kandydatem.
 
-- 34 791 605 B; 905 stron PDF; SHA-256: `bee7d7b33a51751e77c4425de4fbd916db25702c75828cca00e3c88dd27fcf2e`.
-- Strona tytułowa: „ANDRZEJ MIKULSKI — OCZAMI ALIENATORKI — KATOWICE · 2026”.
-- Spis treści wskazuje 70 rozdziałów głównych oraz dodatkowy Akt Łaski, rozdziały 71–73.
-- Główna narracja: strony drukowane 1–681 odpowiadają fizycznym stronom PDF 20–700. Zweryfikowane punkty kontrolne: PDF 21 = druk 2; PDF 600 = druk 581; PDF 700 = druk 681. Reguła dla tego zakresu: `pdf_page = printed_page + 19`.
-- Puste strony PDF: 1, 4, 19 i 905.
-- Spis treści wykazuje 55 portretów. W części autorskiej wykryto dziewięć nagłówków „ROZDZIAŁ AUTORSKI”; „List Otwarty” jest prezentowany jako ciągły tekst z kolejnymi stronami kontynuacji. To wymaga uzgodnienia z obecną roadmapą, która opisuje 18 rozdziałów autorskich i 9 rozdziałów listu.
-- W tym samym pliku występują również materiały dotyczące innych tytułów. Nie są automatycznie częścią kampanii ani DLC.
-- `pdfinfo` zgłasza 151 adnotacji, których drugi parser nie udostępnił jako standardowych obiektów adnotacji. Wymaga to osobnej inspekcji przed uznaniem pliku za czysty wzorzec produkcyjny.
+- 34 791 605 B; **905 fizycznych stron PDF**; SHA-256: `bee7d7b33a51751e77c4425de4fbd916db25702c75828cca00e3c88dd27fcf2e`.
+- Strona 1: okładka graficzna; strona 2: karta tytułowa „ANDRZEJ MIKULSKI — OCZAMI ALIENATORKI — KATOWICE · 2026”; strona 4: znak wydawniczy; strona 19: wizualnie pusta; strona 905: tylna okładka.
+- Sprawdzono liczbę stron trzema narzędziami: `pdfinfo`, PyMuPDF i pypdf — wszystkie zwracają 905. Podgląd tekstowy narzędzia plików pokazywał 904, ale strona fizyczna 905 istnieje i zawiera tylną okładkę.
+- Spis treści: PDF 5–18. Główna narracja: 70 rozdziałów oraz Akt Łaski, rozdziały 71–73.
+- Główna narracja drukowana 1–681 odpowiada PDF 20–700; reguła w tym zakresie: `pdf_page = printed_page + 19`. Nie stosować tej reguły automatycznie do wszystkich materiałów końcowych.
+- Puste według ekstrakcji tekstu strony: PDF 1, 4, 19, 905. Po inspekcji obrazu tylko PDF 19 jest rzeczywiście wizualnie pusty; pozostałe zawierają odpowiednio okładkę, znak wydawniczy i tylną okładkę.
+- Struktura dodatków została potwierdzona bez sprzeczności z roadmapą:
+  - „Pionki na szachownicy”: 55 jednostronicowych profili postaci (PDF 711–765; spis treści: 691–746). Są to profile tekstowo-wektorowe, nie 55 samodzielnych plików portretowych.
+  - „Ten, który to pisał”: 18 rozdziałów autorskich (PDF 768–803; karta sekcji i spis: PDF 766–767).
+  - „List do Zuzi”: osobny materiał listowy, 12 stron PDF 805–816 (spis treści: 786–797).
+  - „List Otwarty”: 9 jawnie ponumerowanych rozdziałów autorskich (PDF 819–836; sekcja PDF 817–838). To nie jest niepodzielony ciągły tekst.
+- Spis treści wymienia również grafiki, opisy i porównania innych tytułów: „Raport z piekła”, „Czysta anatomia władzy”, „Bóg umarł w Cieszynie”, „Światło, które zostało”, „Czas jest kulą”, „Czas nie płynie — oddycha” i „Nie wolno mu czuć — Baśń o Pornlandii”. Są to materiały końcowe/paratekst i promocja innych utworów; nie są automatycznie rozdziałami kampanii Weroniki ani DLC.
+- W pliku jest 151 odnośników nawigacyjnych `/Annots`, wszystkie wewnętrzne, na stronach spisu treści PDF 5–18. Kontrola `get_links()` potwierdziła ich typ i cele; wcześniejsza rozbieżność wynikała z traktowania linków jak zwykłych adnotacji.
+- Wykryto 28 unikalnych osadzonych obrazów rastrowych na 29 stronach. Liczba nie obejmuje wektorów ani elementów rysowanych bezpośrednio w PDF.
+- Materiały końcowe używają kilku systemów numeracji wewnętrznej. Stabilną współrzędną dla inwentarza i produkcji pozostaje fizyczny numer strony PDF.
 
-**Blokada:** tytuł strony tytułowej jest jednoznaczny, ale plik nie ma dostępnego identyfikatora wersji bibliotecznej ani daty utworzenia PDF. Potrzebne jest potwierdzenie autora, że egzemplarz Katowice 2026 jest wydaniem kanonicznym dla kampanii.
+**Status kanoniczności:** autor ponownie dostarczył ten sam egzemplarz, co potwierdza jego tożsamość i integralność. Sam upload nie jest jednak zapisywany jako jawna decyzja, że jest to kanoniczne tekstowe wydanie kampanii. Metadane PDF nie zawierają identyfikatora wersji bibliotecznej ani dat utworzenia/modyfikacji.
 
 ### Materiał pomocniczy — scenariusz „Człowiek Roku”
 
@@ -50,11 +57,10 @@ Klasyfikacja: materiał scenariuszowy pomocniczy, nie kanoniczna powieść. Nie 
 
 ## Decyzja SRC-001
 
-**Nie zamykam jeszcze SRC-001.** Rozbieżność `14Final` vs `Ultrarozszerzona` została rozstrzygnięta przez autora: pierwszy plik jest tekstowym kanonem, drugi referencją graficzną. Pozostaje potwierdzić egzemplarz kanoniczny Weroniki oraz uzgodnić strukturę dodatków. Osobna inwentaryzacja grafik Ultrarozszerzona wymaga pozyskania tego pliku.
+**SRC-001 pozostaje ACTIVE.** Kanon tekstowy „Człowieka Roku” jest rozstrzygnięty: `14Final` to tekst, a `Ultrarozszerzona` jest wariantem graficznym. W „Oczami Alienatorki” zidentyfikowano i ponownie zweryfikowano dokładny egzemplarz Katowice 2026; upload ma ten sam hash co wcześniejszy kandydat. Potwierdzono 70 rozdziałów + 3 rozdziały Aktu Łaski, 55 profili postaci, 18 rozdziałów „Ten, który to pisał”, 12-stronicowy „List do Zuzi” i 9 ponumerowanych części „Listu Otwartego”. Poprzednia rozbieżność 18/9 wynikała z błędnego przypisania dziewięciu nagłówków do innej sekcji. Materiały o pozostałych tytułach sklasyfikowano jako paratekst/promocję, nie kampanię ani DLC.
 
-Wymagane potwierdzenie:
-1. Czy `OCZAMI ALIENATORKI SZACH MAT.pdf` z kartą tytułową Katowice 2026 jest kanonicznym wydaniem kampanii Weroniki?
-2. Czy wliczać dziewięć rozdziałów autorskich i ciągły „List Otwarty” jako osobne jednostki dodatków, czy obowiązuje inny podział?
-3. Dostarczyć plik `Czlowiek_roku_ebook Ultrarozszerzona.pdf` do osobnej inwentaryzacji zasobów graficznych (nie jest potrzebny do ustalenia tekstowego kanonu).
+Pozostają dwa niezależne wejścia:
+1. Jawne potwierdzenie autora, że `OCZAMI ALIENATORKI SZACH MAT.pdf` (karta tytułowa Katowice 2026, SHA-256 `bee7d7...`) jest kanonicznym tekstowym wydaniem kampanii Weroniki.
+2. Plik `Czlowiek_roku_ebook Ultrarozszerzona.pdf` do oddzielnej inwentaryzacji grafik. Jego brak nie zmienia ani nie blokuje tekstowego kanonu `14Final`.
 
-Do czasu rozstrzygnięcia nie uruchamiam SRC-002 ani żadnego etapu produkcyjnego.
+Nie uruchamiam SRC-002 ani etapu produkcyjnego przed jawnym rozstrzygnięciem kanoniczności wydania Weroniki.

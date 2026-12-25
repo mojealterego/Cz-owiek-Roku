@@ -75,9 +75,9 @@ Materiały te wchodzą do pełnego inwentarza gry, ale **nie są dodatkowymi roz
 
 | Zasób dodatkowy | Liczba | Docelowa forma | Zasada |
 |---|---:|---|---|
-| Pionki na szachownicy | 55 portretów | galeria / atlas postaci / odblokowania | osobne ID każdego portretu |
+| Pionki na szachownicy | 55 jednostronicowych profili postaci | galeria / atlas postaci / odblokowania | osobne ID każdego profilu; nie traktować ich automatycznie jako 55 plików graficznych |
 | Ten, który to pisał | 18 rozdziałów autorskich | osobna sekcja bonusowa / czytelnia narracyjna | nie mieszać z głosem Weroniki |
-| List otwarty | 9 rozdziałów | osobne archiwum / sekcja bonusowa | zachować autorstwo i odrębny kontekst |
+| List do Zuzi | osobny list, 12 stron | osobna czytelnia/list autorski | materiał uzupełniający poza 143 rozdziałami kampanii |\n| List Otwarty | 9 ponumerowanych części autorskich | osobne archiwum / sekcja bonusowa | zachować autorstwo i odrębny kontekst; nie łączyć z Listem do Zuzi |\n| Materiały końcowe innych tytułów | grafiki, opisy i porównania literackie | katalog paratekstu/promocji | nie włączać automatycznie do kampanii ani DLC |
 | Akt Łaski | rozdziały 71–73 | część kampanii Weroniki | uwzględniony w 143 pozycjach rozdziałowych |
 | DLC | 3 pakiety | odrębne dodatki | zakres i reguły odblokowania trzeba ustalić ze źródeł; nie wymyślać zawartości |
 
@@ -133,7 +133,7 @@ To jest inwentaryzacja istniejących artefaktów, nie lista ukończonych funkcji
 - Obecna scena 3D jest proceduralnym greyboxem gali, nie rekonstrukcją miasta.
 - Kampania Weroniki korzysta obecnie z tej samej sceny bazowej z innymi punktami interakcji; nie ma odrębnej produkcyjnej scenografii WER-CH01.
 - Indeksy rozdziałów nie zawierają kompletnej adaptacji: beatów, dialogów, sekwencji, postaci, lokacji, decyzji, animacji i zasobów.
-- W indeksie Weroniki trzeba jawnie rozdzielić numer strony drukowanej od numeru strony PDF. Nie wolno ich mieszać.
+- W indeksie Weroniki trzeba jawnie rozdzielić numer strony drukowanej od numeru strony PDF. Dla głównej narracji wydania Katowice 2026 obowiązuje pdf_page = printed_page + 19 (druk 1–681 = PDF 20–700); materiał końcowy zawiera odrębne numeracje wewnętrzne, więc nie wolno stosować jednego offsetu do całego PDF.
 - 280 sekwencji występuje w obecnej dokumentacji jako zakres projektowy pierwotnego planu; nie wolno automatycznie mnożyć go przez dwa. Liczbę sekwencji Weroniki ustala się po rozpisaniu źródła.
 - Architektura wskazuje UE5 jako kandydata produkcyjnego, a ADR zatwierdza Godot 4.5.2 wyłącznie dla pionowego prototypu. Ostateczny wybór silnika pozostaje otwarty.
 - Obecny release gate wymaga dostosowania do dowodów lokalnych i symulacyjnych; nie może uzależniać zaliczenia od zewnętrznego audytu ani niedostępnego URL.
@@ -176,13 +176,13 @@ Punkt lub rozdział można zamknąć tylko, jeśli spełnia wszystkie właściwe
 
 | ID | Zadanie | Status | Kryterium zamknięcia |
 |---|---|---|---|
-| SRC-001 | Zidentyfikować tekstowe wydania kanoniczne obu książek, kompletność, wersje, SHA-256, numerację stron PDF i drukowanych; odróżnić tekst kanoniczny od wariantów graficznych. Autor potwierdził: 14Final jest tekstowym kanonem Człowieka Roku, a Ultrarozszerzona różni się wyłącznie rozszerzonymi grafikami. Zainwentaryzować grafikę Ultrarozszerzona po pozyskaniu pliku oraz potwierdzić kanon Oczami Alienatorki i klasyfikację dodatków. | **ACTIVE** | manifest źródeł z identyfikatorami, rolami tekst/obraz, wersjami, hashami, liczbą stron i jawnie rozdzieloną numeracją; bez kopiowania książek do publicznego repo |
+| SRC-001 | Zidentyfikować tekstowe wydania kanoniczne obu książek, kompletność, wersje, SHA-256 i numerację stron; odróżnić tekst kanoniczny od wariantów graficznych. Autor potwierdził: 14Final jest tekstowym kanonem Człowieka Roku, a Ultrarozszerzona rozszerza wyłącznie grafikę. Egzemplarz Oczami Alienatorki Katowice 2026 ponownie dostarczono i potwierdzono jego identyczność binarną z wcześniejszym kandydatem; struktura dodatków jest już rozdzielona na 55 profili postaci, 18 rozdziałów „Ten, który to pisał”, „List do Zuzi” (12 stron), 9 części „Listu Otwartego” i paratekst innych tytułów. Pozostaje jawne zatwierdzenie kanoniczności wydania Weroniki oraz inwentaryzacja pliku Ultrarozszerzona po jego pozyskaniu. | **ACTIVE** | manifest źródeł z identyfikatorami, rolami tekst/obraz, hashami, fizyczną liczbą stron PDF i rozdzieloną numeracją; bez kopiowania książek do publicznego repo |
 | SRC-002 | Odtworzyć kompletną tabelę rozdziałów obu kampanii: tytuł, akt, numer, strona drukowana, zakres stron PDF, streszczenie, postacie, data, miejsce, status źródła | NOT_STARTED | 70/70 Andrzeja i 73/73 Weroniki posiada komplet wymaganych pól |
 | SRC-003 | Zbudować dwugłosową oś czasu wydarzeń i rejestr scen wspólnych/rozbieżnych | NOT_STARTED | każde zdarzenie ma własną perspektywę, źródło, datę i regułę kanoniczną; konflikty nie są automatycznie rozstrzygane |
 | SRC-004 | Sporządzić atlas lokacji dla obu książek: adres/obszar, współrzędne, data, pora dnia, ujęcie i zakres geometryczny wymagany w scenie | NOT_STARTED | każda scena z lokacją ma wpis; brak lokacji nie jest zgadywany |
 | SRC-005 | Sporządzić rejestr postaci, pseudonimów, aliasów, wieku kanonicznego, relacji i wyglądu | NOT_STARTED | wszystkie postacie obu książek i 55 portretów mają stabilne ID; aliasy nie łączą różnych osób automatycznie |
 | SRC-006 | Oznaczyć cytaty, dialogi chronione, oryginalne nagrania, głos dziecka, prywatne materiały i prawa do assetów | NOT_STARTED | każdy materiał ma status źródła i publikacji; chronione teksty/media nie trafiają do publicznych katalogów |
-| SRC-007 | Sklasyfikować dodatki PDF: 55 portretów, 18 rozdziałów „Ten, który to pisał”, 9 rozdziałów „List otwarty”, prologi, zakończenia, galerie i trzy DLC | NOT_STARTED | kompletna lista dodatkowych pozycji z określoną formą użycia; nie są mylone z 143 rozdziałami kampanii |
+| SRC-007 | Sklasyfikować dodatki PDF: 55 profili postaci, 18 rozdziałów „Ten, który to pisał”, „List do Zuzi”, 9 części „Listu Otwartego”, materiały końcowe innych tytułów, prologi, zakończenia, galerie i trzy DLC | NOT_STARTED | kompletna lista dodatkowych pozycji z określoną formą użycia; paratekst i promocja nie są mylone z 143 rozdziałami kampanii ani trzema DLC |
 | SRC-008 | Wprowadzić walidator kompletności manifestu źródeł i testy pokrycia | NOT_STARTED | test wykrywa brak ID, stron, aktu, statusu źródła, duplikaty oraz pomieszanie kampanii |
 
 **Gate P01:** 100% pozycji 143 rozdziałów i 100% zinwentaryzowanych dodatków ma źródło i metadane. Wszystkie sprzeczności są zapisane jawnie. Dopiero wtedy aktywujemy P02.

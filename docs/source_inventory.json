@@ -108,10 +108,7 @@
           "sha256": "bee7d7b33a51751e77c4425de4fbd916db25702c75828cca00e3c88dd27fcf2e",
           "pdf_pages": 905,
           "blank_pdf_pages": [
-            1,
-            4,
-            19,
-            905
+            19
           ],
           "title_page_pdf": 2,
           "contents_pages_pdf": [
@@ -150,30 +147,235 @@
             "core_chapters": 70,
             "supplemental_act_chapters": 3,
             "supplemental_act_title": "Akt Łaski",
-            "portrait_records": 55,
-            "author_chapter_headings_observed": 9,
-            "open_letter": "one continuous List Otwarty with continuation pages interleaved with the nine author-chapter units",
+            "chapter_ids": "WER-CH01…WER-CH73",
+            "character_profile_records": 55,
+            "character_profile_section": {
+              "title": "Pionki na szachownicy",
+              "toc_printed_pages": [
+                691,
+                746
+              ],
+              "pdf_physical_pages": [
+                710,
+                765
+              ],
+              "records_pdf_pages": [
+                711,
+                765
+              ],
+              "records_are": "55 one-page character/figure profiles with chess-piece labels and narrative text; not 55 standalone raster portrait files."
+            },
+            "author_section": {
+              "title": "Ten, który to pisał",
+              "chapter_count": 18,
+              "numbering": "ROZDZIAŁ AUTORSKI 01 / 18 through 18 / 18",
+              "toc_printed_start_page": 747,
+              "pdf_title_page": 766,
+              "pdf_contents_page": 767,
+              "chapter_pages_pdf": [
+                768,
+                803
+              ],
+              "section_end_pdf": 804
+            },
+            "letter_to_zuzi": {
+              "title": "List do Zuzi",
+              "toc_printed_pages": [
+                786,
+                797
+              ],
+              "pdf_physical_pages": [
+                805,
+                816
+              ],
+              "page_count": 12,
+              "classification": "separate author letter / supplementary material; not a main campaign chapter"
+            },
+            "open_letter": {
+              "title": "List Otwarty",
+              "chapter_count": 9,
+              "numbering": "ROZDZIAŁ AUTORSKI 01 / 09 through 09 / 09",
+              "toc_printed_pages": [
+                798,
+                819
+              ],
+              "pdf_physical_pages": [
+                817,
+                838
+              ],
+              "numbered_chapter_pdf_pages": [
+                819,
+                836
+              ],
+              "classification": "nine explicitly numbered author sections; not an unnumbered continuous text"
+            },
+            "final_end_matter": {
+              "classification": "paratext, graphics, literary comparisons, descriptions and promotion of other titles; not automatically part of the Weronika campaign or DLC",
+              "toc_entries": [
+                {
+                  "title": "Raport z piekła — grafika",
+                  "toc_printed_page": 820
+                },
+                {
+                  "title": "Literacki koktajl Mołotowa — 5 porównań",
+                  "toc_printed_page": 821
+                },
+                {
+                  "title": "Czysta anatomia władzy — grafika",
+                  "toc_printed_page": 829
+                },
+                {
+                  "title": "Czysta anatomia władzy — opis i 5 porównań",
+                  "toc_printed_page": 830
+                },
+                {
+                  "title": "Witaj z powrotem w moim świecie",
+                  "toc_printed_page": 836
+                },
+                {
+                  "title": "Bóg umarł w Cieszynie — opis książki",
+                  "toc_printed_page": 837
+                },
+                {
+                  "title": "Literacki koktajl Mołotowa — 5 porównań",
+                  "toc_printed_page": 839
+                },
+                {
+                  "title": "Zdrada nigdy nie wychodzi od wrogów",
+                  "toc_printed_page": 844
+                },
+                {
+                  "title": "Kiedy wszystko gaśnie, zostaje pamięć i światło",
+                  "toc_printed_page": 847
+                },
+                {
+                  "title": "Światło, które zostało — opis i dwa porównania",
+                  "toc_printed_page": 848
+                },
+                {
+                  "title": "Czas jest kulą — opis i pięć porównań",
+                  "toc_printed_page": 851
+                },
+                {
+                  "title": "Czas nie płynie — oddycha · Tetralogia CCR",
+                  "toc_printed_page": 863
+                },
+                {
+                  "title": "Nie wolno mu czuć — Baśń o Pornlandii",
+                  "toc_printed_page": 883
+                },
+                {
+                  "title": "Baśń o Pornlandii — opis literacki",
+                  "toc_printed_page": 884
+                },
+                {
+                  "title": "Książki, które łączy jedna rana",
+                  "toc_printed_page": 888
+                },
+                {
+                  "title": "Tylna okładka",
+                  "toc_printed_page": 889
+                }
+              ],
+              "page_numbering_note": "The main-story mapping printed_page + 19 is not a universal mapping for the end matter. Inserted promotional/other-title material contains its own internal pagination; use physical PDF pages as stable coordinates and record embedded page labels separately."
+            },
+            "author_chapter_headings_observed": 18,
+            "open_letter_chapter_headings_observed": 9,
             "additional_distinct_work_material_detected": [
               "Nie wolno mu czuć — Baśń o Pornlandii",
               "Światło, które zostało",
               "Czas jest kulą",
+              "Czas nie płynie — oddycha (Tetralogia CCR)",
               "Bóg umarł w Cieszynie",
-              "inne opisy i materiały promocyjne wymienione w spisie treści"
-            ]
+              "Raport z piekła",
+              "Czysta anatomia władzy",
+              "inne opisy, porównania literackie i materiały promocyjne wymienione w spisie treści"
+            ],
+            "structural_reconciliation": "The PDF confirms the roadmap's 18 author chapters in 'Ten, który to pisał' and 9 numbered author sections in 'List Otwarty'. A separate 12-page 'List do Zuzi' also appears. The earlier apparent mismatch resulted from attributing the nine 'ROZDZIAŁ AUTORSKI 01 / 09' headings to the wrong section."
           },
-          "printed_page_numbering": "Main narrative printed pages 1–681; PDF physical pages 20–700. Supplementary indexes and materials begin after the main narrative; keep printed and PDF page coordinates as separate fields.",
-          "identity_status": "OBSERVED_2026_CANDIDATE_REQUIRES_AUTHOR_CANON_CONFIRMATION",
+          "printed_page_numbering": "Main narrative printed pages 1–681 map to PDF physical pages 20–700 (pdf_page = printed_page + 19). The profile and author-letter sections also have printed/contents coordinates, but the end-matter promotional inserts contain their own internal pagination. Do not apply a single offset to every page in the 905-page PDF; use physical PDF page numbers as the stable coordinate.",
+          "identity_status": "AUTHOR_REUPLOADED_BYTE_IDENTICAL_CANDIDATE; EXPLICIT_CANON_DECISION_PENDING",
           "integrity_notes": [
-            "PDF jest czytelny tekstowo; strony tytułowe i spis treści zostały wyrenderowane i sprawdzone.",
-            "PDF zawiera 151 adnotacji według pdfinfo; inny parser nie udostępnił ich jako obiektów adnotacji. Wymaga to osobnej inspekcji, zanim plik zostanie uznany za czysty wzorzec produkcyjny."
-          ]
+            "The 2026-12-25 re-upload is byte-identical to the previously inspected candidate: 34,791,605 bytes and SHA-256 bee7d7b33a51751e77c4425de4fbd916db25702c75828cca00e3c88dd27fcf2e. It is not a new binary edition.",
+            "The PDF has 905 physical pages. The viewer extraction preview reports 904, but pdfinfo, PyMuPDF and pypdf independently confirm 905; physical PDF page 905 is the back cover.",
+            "Only physical PDF page 19 is visually blank. Pages 1, 4 and 905 contain cover/publisher/back-cover artwork even though they have no extractable text.",
+            "There are 151 internal table-of-contents links on PDF pages 5–18. They are valid internal page destinations, not malformed free annotations.",
+            "The 55 Pionki na szachownicy entries are one-page text/vector character profiles, not 55 standalone raster portrait files.",
+            "The PDF uses more than one pagination system in its end matter; the +19 mapping is valid for the main narrative pages 1–681, not a universal mapping for all inserted promotional materials."
+          ],
+          "upload_verification": {
+            "reuploaded_on": "2026-12-25",
+            "byte_identical_to_previously_inspected_candidate": true,
+            "file_size_bytes": 34791605,
+            "sha256": "bee7d7b33a51751e77c4425de4fbd916db25702c75828cca00e3c88dd27fcf2e",
+            "effect": "Confirms file identity and integrity; upload alone is not recorded as an explicit author decision that this edition is the canonical text edition."
+          },
+          "text_extraction_empty_pages": [
+            1,
+            4,
+            19,
+            905
+          ],
+          "cover_page_pdf": 1,
+          "publisher_mark_page_pdf": 4,
+          "visually_blank_page_pdf": 19,
+          "back_cover_page_pdf": 905,
+          "pdf_integrity": {
+            "independent_page_count_checks": [
+              "pdfinfo",
+              "PyMuPDF",
+              "pypdf"
+            ],
+            "physical_page_count": 905,
+            "text_extraction_empty_pages": [
+              1,
+              4,
+              19,
+              905
+            ],
+            "visually_blank_pages": [
+              19
+            ],
+            "image_only_pages": {
+              "1": "front cover artwork",
+              "4": "publisher mark artwork",
+              "905": "back cover artwork"
+            },
+            "unique_embedded_image_xobjects": 28,
+            "pages_with_embedded_image_xobjects": 29,
+            "image_inventory_scope_note": "Embedded raster image XObjects only; vector drawings and text-based character profiles are not counted as raster images.",
+            "internal_table_of_contents_links": 151,
+            "link_annotation_pages_pdf": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18
+            ],
+            "link_target_type": "internal PDF page destinations",
+            "annotation_interpretation": "The 151 /Annots entries are internal navigation links in the contents pages. PyMuPDF exposes them through get_links(), not page.annots(); they are not malformed free annotations.",
+            "encrypted": false,
+            "pdf_version": "1.7",
+            "creator": "PDFium",
+            "producer": "PDFium",
+            "creation_date": null,
+            "modification_date": null
+          }
         }
       ],
       "unresolved": [
-        "Nazwa pliku zawiera dopisek SZACH MAT, ale strona tytułowa podaje tytuł Oczami Alienatorki; nie utożsamiać nazwy pliku z tytułem wydania.",
-        "Wersja źródłowa nie ma dostępnego identyfikatora wersji bibliotecznej ani metadanych daty utworzenia PDF.",
-        "Spis treści i rzeczywista struktura dodatków wymagają zatwierdzenia klasyfikacji: dziewięć rozdziałów autorskich oraz ciągły List Otwarty, a nie automatycznie 18 i 9 niezależnych rozdziałów.",
-        "Dodatkowe tytuły książek i materiały promocyjne w tym samym PDF nie są automatycznie częścią kampanii Weroniki ani DLC."
+        "Autor ponownie dostarczył ten sam binarny egzemplarz Katowice 2026 (SHA-256 zgodny z wcześniejszym kandydatem); nadal potrzebna jest jawna decyzja, czy to kanoniczne tekstowe wydanie kampanii Weroniki.",
+        "PDF nie ma bibliotecznego identyfikatora wersji ani dat utworzenia/modyfikacji w metadanych. Hash jednoznacznie identyfikuje egzemplarz, lecz nie zastępuje decyzji o kanoniczności.",
+        "Materiały końcowe zawierają opisy, grafiki i porównania innych tytułów; są sklasyfikowane jako paratekst/promocja, a nie treść kampanii Weroniki lub DLC, chyba że autor określi inaczej."
       ]
     }
   },
@@ -199,12 +401,11 @@
     }
   ],
   "blocking_findings": [
-    "Nie ma jednoznacznego zatwierdzenia kanonicznej wersji PDF Oczami Alienatorki; znana kopia ma nieustaloną wersję źródłową.",
-    "Występuje rozbieżność między liczbami dodatków w roadmapie a obserwowaną strukturą spisu treści Oczami Alienatorki.",
-    "Scenariusz 136-stronicowy pozostaje materiałem pomocniczym, nie źródłem nadrzędnym.",
-    "Brak pliku graficznie rozszerzonego wariantu Ultrarozszerzona uniemożliwia inwentaryzację jego zasobów graficznych; nie blokuje identyfikacji kanonicznego tekstu 14Final."
+    "Nie ma jeszcze jawnego potwierdzenia autora, że egzemplarz Oczami Alienatorki Katowice 2026 jest kanonicznym tekstowym wydaniem kampanii Weroniki.",
+    "Brak pliku graficznie rozszerzonego wariantu Czlowiek_roku_ebook Ultrarozszerzona.pdf uniemożliwia osobną inwentaryzację jego grafik; nie blokuje identyfikacji kanonicznego tekstu 14Final.",
+    "Scenariusz Człowieka Roku pozostaje materiałem pomocniczym, nie źródłem nadrzędnym."
   ],
-  "next_required_input": "Potwierdzenie kanonicznego wydania Oczami Alienatorki Katowice 2026 oraz rozstrzygnięcie klasyfikacji materiałów autorskich i Listu Otwartego. Pozyskanie PDF Ultrarozszerzona jest wymagane do osobnej inwentaryzacji grafik, nie do ustalenia tekstowego kanonu Człowieka Roku.",
+  "next_required_input": "Jawne potwierdzenie, czy dostarczony ponownie egzemplarz OCZAMI ALIENATORKI SZACH MAT.pdf (Katowice 2026, SHA-256 bee7d7...) jest kanonicznym tekstowym wydaniem kampanii Weroniki. Osobno: pozyskanie Czlowiek_roku_ebook Ultrarozszerzona.pdf do inwentaryzacji grafik, bez zmiany kanonu tekstowego 14Final.",
   "author_clarifications": [
     {
       "date": "2026-12-25",
@@ -212,6 +413,13 @@
       "statement": "Ultrarozszerzona wersja jest rozszerzona wyłącznie o grafiki.",
       "resulting_rule": "14Final is the canonical text edition. Ultrarozszerzona is a graphics-expanded visual reference, not a separate textual edition.",
       "source": "explicit user clarification in project conversation"
+    },
+    {
+      "date": "2026-12-25",
+      "subject": "Ponowne dostarczenie Oczami Alienatorki Katowice 2026",
+      "statement": "Użytkownik ponownie dostarczył plik OCZAMI ALIENATORKI SZACH MAT.pdf podczas kontynuacji SRC-001.",
+      "resulting_rule": "The uploaded binary is byte-identical to the previously inspected candidate. This confirms file identity/integrity but is not silently interpreted as an explicit canonical-edition approval.",
+      "source": "conversation upload; SHA-256 independently verified"
     }
   ]
 }
