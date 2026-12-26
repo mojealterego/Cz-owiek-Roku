@@ -996,16 +996,29 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "1 kwietnia 2024 Andrzej, przebywający w pokoju Fundacji „Anielski Młyn”, nie jest w stanie rozpocząć pisania w zeszycie otrzymanym od Artura. Podczas wstawania doświadcza nagłego, bardzo silnego bólu głowy, traci równowagę i upada, pociągając za sobą krzesło. Artur słyszy huk, otwiera pokój zapasowym kluczem, znajduje Andrzeja nieprzytomnego i bez oddechu, po czym dzwoni pod 112. Określenie zdarzenia jako zawału pojawia się w relacji bohatera; rozdział nie przedstawia dokumentacji medycznej.",
+      "characters": [
+        "Andrzej",
+        "Artur",
+        "dyspozytor 112"
+      ],
+      "dates": [
+        "1 kwietnia 2024"
+      ],
+      "locations": [
+        "Cieszyn — Fundacja „Anielski Młyn”, pokój Andrzeja"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          127,
+          129
+        ]
+      },
+      "opening_marker": "Ciało pamięta"
     },
     {
       "id": "AND-CH26",
@@ -1022,16 +1035,32 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Andrzej opisuje subiektywne doświadczenie utraty przytomności i przebłyski wspomnień, a następnie odzyskuje świadomość podczas reanimacji. Narracja podaje, że akcja ratunkowa trwała prawie trzy godziny. W szpitalu spotyka ojca Wiesława; lekarz informuje go o zatrzymaniu akcji serca i zdarzeniu określonym jako „zawał mózgu”, przypisując je skrajnemu stresowi. Andrzej nalega, by następnego dnia uczestniczyć w mediacji dotyczącej kontaktów z Zuzią, a on i ojciec deklarują gotowość podpisania wypisu na własne żądanie.",
+      "characters": [
+        "Andrzej",
+        "Wiesław",
+        "lekarz",
+        "pielęgniarka",
+        "personel medyczny"
+      ],
+      "dates": [
+        "1 kwietnia 2024 — zasłabnięcie i hospitalizacja; następny dzień — planowana mediacja"
+      ],
+      "locations": [
+        "Cieszyn — szpital, sala pacjenta",
+        "Cieszyn — Fundacja „Anielski Młyn” (miejsce zasłabnięcia, opisane w poprzednim rozdziale)"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          130,
+          135
+        ]
+      },
+      "opening_marker": "Śmierć jest łatwa"
     },
     {
       "id": "AND-CH27",
@@ -1048,16 +1077,32 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "3 kwietnia 2024 Andrzej podpisuje wypis ze szpitala na własne żądanie i z pomocą ojca Wiesława dociera do biura mediatora w Cieszynie. Z powodu stanu po zatrzymaniu akcji serca porusza się z trudem. W biurze deklaruje, że akceptuje wybór żony i chce jedynie uzgodnić kontakty z Zuzią. Weronika nie przychodzi; mediator po około dwudziestu minutach dzwoni do niej, ale połączenie trafia na pocztę głosową. Andrzej wychodzi bez porozumienia, a Wiesław, czekający na zewnątrz w deszczu, załamuje się i płacze. To relacja narratora o spotkaniu i jego skutkach.",
+      "characters": [
+        "Andrzej",
+        "Wiesław",
+        "mediator",
+        "Weronika (nieobecna; kontakt telefoniczny)"
+      ],
+      "dates": [
+        "3 kwietnia 2024"
+      ],
+      "locations": [
+        "Cieszyn — szpital (wypis)",
+        "Cieszyn — biuro mediatora w nieokreślonym biurowcu z lat 80.",
+        "Cieszyn — ławka/chodnik przed biurem mediatora"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          136,
+          139
+        ]
+      },
+      "opening_marker": "Nadzieja to dziwka"
     },
     {
       "id": "AND-CH28",
@@ -1074,16 +1119,31 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Wieczorem 3 kwietnia 2024 Andrzej, wyczerpany po mediacji i niedawnym pobycie w szpitalu, dzwoni z pokoju w Fundacji „Anielski Młyn” do matki Renaty. Przekazuje jej, że Weronika nie przyszła na spotkanie i nie odbierała telefonu. Renata, ciężko chora na raka, mówi o tęsknocie za Zuzią i obawie, że nie zdąży jej ponownie zobaczyć przed śmiercią. Andrzej obiecuje, że zrobi wszystko, by do spotkania doszło. Rozdział opiera się na rozmowie telefonicznej i perspektywie narratora.",
+      "characters": [
+        "Andrzej",
+        "Renata",
+        "Weronika (nieobecna na mediacji)",
+        "Zuzia"
+      ],
+      "dates": [
+        "3 kwietnia 2024 — wieczór"
+      ],
+      "locations": [
+        "Cieszyn — Fundacja „Anielski Młyn”, pokój Andrzeja",
+        "miejsce pobytu Renaty — lokalizacja niepodana"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          140,
+          143
+        ]
+      },
+      "opening_marker": "Nie ma nic bardziej okrutnego niż nadzieja"
     },
     {
       "id": "AND-CH29",
@@ -1100,15 +1160,32 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "5 kwietnia 2024 Karol informuje Andrzeja, że Weronika i Dawid wynoszą pozostałe rzeczy z mieszkania przy ul. Konopnickiej. Andrzej jedzie na miejsce i zastaje ich pakujących sprzęt fotograficzny, nagrody, dyski oraz kopertę z pieniędzmi od jego matki. Dawid prowokuje go, a Weronika nagrywa zajście telefonem. Gdy Andrzej próbuje uruchomić własne nagrywanie, Weronika kopie go w rękę, niszcząc telefon. Sąsiadka Wiktoria interweniuje; przybyli policjanci uznają spór za dotyczący majątku wspólnego i każą Andrzejowi się odsunąć. Narracja o kradzieży, prowokacji i przebiegu interwencji jest przedstawiona z punktu widzenia Andrzeja, a nie jako ustalenie organów.",
+      "characters": [
+        "Andrzej",
+        "Karol",
+        "Weronika",
+        "Dawid",
+        "Wiktoria",
+        "dwaj policjanci",
+        "Renata (wspomniana — przekazała kopertę)"
+      ],
+      "dates": [
+        "5 kwietnia 2024"
+      ],
+      "locations": [
+        "Cieszyn — Fundacja „Anielski Młyn” (telefon od Karola)",
+        "Cieszyn — mieszkanie przy ul. Konopnickiej, drugie piętro i klatka schodowa"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          144,
+          148
+        ]
       }
     },
     {
@@ -4456,7 +4533,7 @@
   },
   "review_progress": {
     "andrzej": {
-      "chapters_reviewed": 24,
+      "chapters_reviewed": 29,
       "chapters_total": 70
     },
     "weronika": {
