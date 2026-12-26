@@ -2266,16 +2266,33 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W lutym 2025 Andrzej, po kolejnej rozprawie w Bielsku-Białej i zakończeniu zainteresowania telewizji jego historią, siedzi nocą w pokoju Fundacji „Anielski Młyn”. Otwiera zeszyt otrzymany od Artura, dotąd wypełniony notatkami i listami krzywd, i postanawia przenieść swoje teksty do internetu. Przepisuje je na laptopie i publikuje na Facebooku osobisty tekst o życiu, relacjach, kłamstwie i utracie. Otrzymuje komentarze oraz prywatne wiadomości od nieznanych osób, które piszą, że jego słowa pomagają im w ich własnych trudnościach. Kilka tygodni później starsza nieznajoma kobieta zatrzymuje go na ulicy w Cieszynie i dziękuje za publikacje. Andrzej zaczyna postrzegać pisanie jako nową rolę i sposób na kontakt z innymi.",
+      "characters": [
+        "Andrzej",
+        "Artur (wspomniany — autor zeszytu)",
+        "nieznani czytelnicy Facebooka (zbiorowo)",
+        "nieznana kobieta po pięćdziesiątce"
+      ],
+      "dates": [
+        "luty 2025 — pisanie i publikacja pierwszego opisywanego postu",
+        "kilka tygodni później — spotkanie z czytelniczką na ulicy w Cieszynie"
+      ],
+      "locations": [
+        "Cieszyn — Fundacja „Anielski Młyn”, pokój Andrzeja",
+        "Facebook — profil Andrzeja i komunikacja internetowa",
+        "Cieszyn — chodnik/ulica, gdzie nieznajoma kobieta zatrzymuje Andrzeja"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          245,
+          248
+        ]
+      },
+      "opening_marker": "Papier przyjmie wszystko"
     },
     {
       "id": "AND-CH56",
@@ -2292,16 +2309,31 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W maju 2025 Andrzej ponownie otrzymuje tytuł Człowieka Roku — tym razem za osiągnięcia fotograficzne w edycji 2024. Podczas gali w Cieszynie odbiera statuetkę, a następnie wygłasza przemówienie, w którym krytykuje lokalne środowisko i sposób, w jaki potraktowano jego sprawę. Mówi, że jest ojcem Zuzi i od długiego czasu nie widział córki; zaprasza publiczność do udziału w proteście przeciw alienacji rodzicielskiej. Jego znajomy Adrian, kucharz, potajemnie nagrywa wystąpienie telefonem. Starosta i publiczność reagują napięciem i milczeniem; po zejściu ze sceny Adrian ocenia przemówienie jako mocne. Narracja nie podaje dokładnego dnia gali.",
+      "characters": [
+        "Andrzej",
+        "Adrian — kucharz i znajomy Andrzeja",
+        "Starosta",
+        "uczestnicy gali i kapituła (zbiorowo)"
+      ],
+      "dates": [
+        "maj 2025 — gala Człowieka Roku 2024; dokładny dzień niepodany",
+        "436 dni bez widzenia córki — liczba wypowiedziana przez Andrzeja podczas przemówienia, bez niezależnej weryfikacji w rozdziale"
+      ],
+      "locations": [
+        "Cieszyn — sala gali Człowieka Roku 2024, nazwa obiektu niepodana"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          249,
+          252
+        ]
+      },
+      "opening_marker": "Myślisz, że tytuł Człowieka Roku coś znaczy"
     },
     {
       "id": "AND-CH57",
@@ -2318,16 +2350,31 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W czerwcu 2025, miesiąc po gali, Andrzej przychodzi z prawnikiem Przemysławem do Sądu Rejonowego w Cieszynie. Na korytarzu widzą Wojciecha, prawnika Weroniki, rozmawiającego i śmiejącego się z Magdaleną, przewodniczącą Zespołu Interdyscyplinarnego, oraz Dawidem. Andrzej odbiera tę scenę jako potwierdzenie wcześniejszych podejrzeń o lokalne powiązania. Przemysław obserwuje grupę, traci pewność siebie i mówi Andrzejowi, że dalsza walka nie ma sensu. Rozdział opisuje zachowanie osób na korytarzu z perspektywy Andrzeja; sam widok nie dowodzi charakteru ich relacji ani wpływu na postępowanie.",
+      "characters": [
+        "Andrzej",
+        "Przemysław — prawnik Andrzeja",
+        "Wojciech — prawnik Weroniki",
+        "Magdalena — przewodnicząca Zespołu Interdyscyplinarnego",
+        "Dawid"
+      ],
+      "dates": [
+        "czerwiec 2025 — około miesiąca po gali z maja 2025; dokładny dzień niepodany"
+      ],
+      "locations": [
+        "Cieszyn — korytarz Sądu Rejonowego, przy drzwiach sali rozpraw"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          253,
+          255
+        ]
+      },
+      "opening_marker": "Najgorsze więzienia nie mają krat"
     },
     {
       "id": "AND-CH58",
@@ -2344,16 +2391,35 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Podczas posiedzenia w czerwcu 2025 Andrzej i Przemysław wchodzą do małej sali sądowej w Cieszynie. Po stronie Weroniki występuje Wojciech, który przedstawia oświadczenie anonimowego świadka twierdzącego, że 19 marca 2024 słyszał groźby śmierci ze strony Andrzeja. Sędzia wydaje rozstrzygnięcie obejmujące zakaz zbliżania się na odległość dziesięciu metrów i zakaz kontaktowania. Andrzej odbiera je jako ostateczne odcięcie od córki. Rozdział przedstawia przebieg posiedzenia i treść rozstrzygnięcia w relacji narratora; nie zawiera kopii orzeczenia ani danych anonimowego świadka.",
+      "characters": [
+        "Andrzej",
+        "Przemysław — prawnik Andrzeja",
+        "Weronika",
+        "Wojciech — prawnik Weroniki",
+        "sędzia",
+        "anonimowy świadek (występujący wyłącznie w oświadczeniu przedstawionym przez Wojciecha)",
+        "Magdalena i Dawid (wspomniani jako widziani na korytarzu w poprzednim rozdziale)"
+      ],
+      "dates": [
+        "czerwiec 2025 — posiedzenie; dokładny dzień niepodany",
+        "19 marca 2024 — data rzekomej wypowiedzi przytoczona w oświadczeniu anonimowego świadka",
+        "17 czerwca 2025 — data zakazu wynikająca z relacji rozdziału 59, który opisuje zdarzenie 19 czerwca i mówi o zakazie sprzed dwóch dni"
+      ],
+      "locations": [
+        "Cieszyn — sąd, mała sala rozpraw; nazwa i adres sądu poza określeniem Sądu Rejonowego niepodane"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          256,
+          258
+        ]
+      },
+      "opening_marker": "Orwell pisał, że kto kontroluje teraźniejszość"
     },
     {
       "id": "AND-CH59",
@@ -2370,16 +2436,32 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "19 czerwca 2025, w Boże Ciało, Andrzej kupuje czekoladowe lody w lodziarni Pauliny w Cieszynie i na kilka minut odzyskuje poczucie zwyczajności. Po wyjściu dostrzega po drugiej stronie ruchliwej ulicy Zuzię i Larę bawiące się przy krawężniku bez widocznej opieki dorosłych. Gdy Zuzia zauważa ojca, reaguje strachem i odchodzi z Larą. Andrzej nie podchodzi ani nie woła córki, ponieważ obowiązuje go — według jego relacji — zakaz zbliżania się na dziesięć metrów i zakaz kontaktowania wydany dwa dni wcześniej. Rozdział kończy się jego odejściem. Andrzej wspomina też, że wcześniejsze prezenty dla Zuzi, w tym szczeniak i hulajnoga, miały być zwracane na żądanie Weroniki.",
+      "characters": [
+        "Andrzej",
+        "Paulina — właścicielka lodziarni i samotna matka",
+        "Zuzia",
+        "Lara"
+      ],
+      "dates": [
+        "19 czerwca 2025 — Boże Ciało",
+        "17 czerwca 2025 — data zakazu wynikająca z relacji Andrzeja, dwa dni przed spotkaniem"
+      ],
+      "locations": [
+        "Cieszyn — lodziarnia Pauliny, nazwa i adres niepodane",
+        "Cieszyn — Rynek i chodnik przy ruchliwej ulicy, po drugiej stronie od miejsca, w którym przebywa Andrzej"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          259,
+          261
+        ]
+      },
+      "opening_marker": "Największym zwycięstwem diabła"
     },
     {
       "id": "AND-CH60",
@@ -4957,7 +5039,7 @@
   },
   "review_progress": {
     "andrzej": {
-      "chapters_reviewed": 54,
+      "chapters_reviewed": 59,
       "chapters_total": 70
     },
     "weronika": {
