@@ -235,16 +235,31 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Andrzej w domu odtwarza informacje od sąsiada Karola, a kulminacją rozdziału jest konfrontacja 20 lutego 2024 w sali zabaw Kiddy Park. Narrator widzi, że Dawid publicznie okazuje bliskość Weronice; gdy pyta o tę sytuację, Weronika odsyła go do domu i wraca do Dawida. Dla Andrzeja jest to moment rozpadu ostatniej nadziei na uratowanie związku.",
+      "characters": [
+        "Andrzej",
+        "Weronika",
+        "Dawid",
+        "Zuzia"
+      ],
+      "dates": [
+        "20 lutego 2024"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie rodzinne",
+        "Kiddy Park — sala zabaw; miasto niepodane wprost w nazwie obiektu, kontekst rozdziału wskazuje Cieszyn"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          40,
+          42
+        ]
+      },
+      "opening_marker": "Konfrontacja w Kiddy Parku"
     },
     {
       "id": "AND-CH07",
@@ -261,15 +276,30 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Po konfrontacji w Kiddy Parku Andrzej wraca do domu, gdzie Weronika zamyka się w sypialni. 24 lutego przyjeżdżają jego ojciec Wiesław i matka Renata, która jest ciężko chora; ich obecność ujawnia rodzinie skalę kryzysu. Weronika pozostaje zdystansowana, a narrator czuje się winny, że rodzice zostali wciągnięci w konflikt.",
+      "characters": [
+        "Andrzej",
+        "Weronika",
+        "Zuzia",
+        "Wiesław",
+        "Renata",
+        "Marek"
+      ],
+      "dates": [
+        "24 lutego 2024"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie rodzinne"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          43,
+          45
+        ]
       }
     },
     {
@@ -287,15 +317,29 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
+      "summary": "Podczas spaceru Andrzej ukrywa przed chorą matką prawdziwy stan małżeństwa. Wieczorem Weronika zarządza, że matka, Weronika i Zuzia będą spały w sypialni, Marek na kanapie, a Andrzej na podłodze w pokoju córki lub w innym miejscu. Matka protestuje, lecz Weronika odmawia wspólnego łóżka; narrator doświadcza publicznego upokorzenia we własnym domu.",
+      "characters": [
+        "Andrzej",
+        "Weronika",
+        "Zuzia",
+        "Renata",
+        "Marek",
+        "Wiesław"
+      ],
       "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "locations": [
+        "Cieszyn — Rynek",
+        "Cieszyn — mieszkanie rodzinne"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          46,
+          49
+        ]
       }
     },
     {
@@ -313,15 +357,33 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Leżąc na podłodze, Andrzej wraca pamięcią do wyjazdu na Słowację w 2018, wcześniejszego rozstania i powrotu Weroniki z Zuzią, a następnie do powrotu rodziny do Cieszyna w lipcu 2023. Łączy te wspomnienia z galą w grudniu 2023 i wydarzeniami lutego 2024. Po Kiddy Parku dzwoni do Dawida; dzień później otrzymuje SMS-y od Ewy, które opisują romans i informują, że Dawid miał zgłosić go policji.",
+      "characters": [
+        "Andrzej",
+        "Weronika",
+        "Zuzia",
+        "Dawid",
+        "Ewa",
+        "Monika",
+        "Lara"
+      ],
+      "dates": [
+        "2018 — wyjazd na Słowację; lipiec 2023 — powrót do Polski; grudzień 2023 — gala; luty 2024 — Kiddy Park i telefon do Dawida; 25 lutego 2024 — SMS-y od Ewy"
+      ],
+      "locations": [
+        "Słowacja — kopalnia i miejsce zamieszkania rodziny (miejscowość niepodana)",
+        "Cieszyn — most/granica i mieszkanie",
+        "Cieszyn — Kiddy Park"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          50,
+          54
+        ]
       }
     },
     {
@@ -339,15 +401,31 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "26 lutego Andrzej, Weronika i ich znajoma Monika spotykają się w kawiarni „Kawa i Ciacho”. Monika przekazuje Weronice, że Dawid opowiadał swojej żonie Ewie o spotkaniach z nią, a narrator dowiaduje się o zakresie przekazywanych informacji. Rozdział przechodzi następnie do relacji o zgłoszeniu Weroniki na policję 29 lutego, zawierającym zarzuty dotyczące rzekomych gróźb i przemocy; są one przedstawione jako relacja narratora i jego zaprzeczenie, nie jako niezależnie zweryfikowane fakty.",
+      "characters": [
+        "Andrzej",
+        "Weronika",
+        "Monika",
+        "Dawid",
+        "Ewa",
+        "Zuzia"
+      ],
+      "dates": [
+        "26 lutego 2024 — spotkanie w kawiarni; 29 lutego 2024 — zgłoszenie na policję"
+      ],
+      "locations": [
+        "Cieszyn — kawiarnia „Kawa i Ciacho”",
+        "Cieszyn — komisariat policji (dokładna jednostka niepodana)"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          55,
+          60
+        ]
       }
     },
     {
@@ -4189,7 +4267,7 @@
   },
   "review_progress": {
     "andrzej": {
-      "chapters_reviewed": 5,
+      "chapters_reviewed": 10,
       "chapters_total": 70
     },
     "weronika": {
