@@ -1203,16 +1203,28 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Po zdarzeniach z 5 kwietnia Andrzej składa na komisariacie w Cieszynie zawiadomienie dotyczące wyniesienia sprzętu fotograficznego, dysków, archiwum i pieniędzy z mieszkania. Wyjaśnia, że część rzeczy i gotówka nie stanowiły — według niego — majątku wspólnego, zgłasza zniszczenie telefonu i prosi o zabezpieczenie monitoringu osiedlowego. Policjant przyjmuje zgłoszenie, lecz traktuje sprawę jako typowy spór małżeński i odsyła Andrzeja do procedur. Opis reakcji policjanta jest relacją narratora; rozdział nie przedstawia protokołu ani wyniku postępowania.",
+      "characters": [
+        "Andrzej",
+        "policjant przyjmujący zgłoszenie"
+      ],
+      "dates": [
+        "po 5 kwietnia 2024 — dokładna data wizyty niepodana; kontekst rozdziałów wskazuje kwiecień 2024"
+      ],
+      "locations": [
+        "Cieszyn — komisariat policji, pokój przyjęć/biurko funkcjonariusza"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          149,
+          152
+        ]
+      },
+      "opening_marker": "System nie został stworzony, by znaleźć prawdę"
     },
     {
       "id": "AND-CH31",
@@ -1229,16 +1241,34 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Kilka dni lub tygodni po zgłoszeniu kradzieży Andrzej zostaje wezwany na komisariat jako podejrzany w sprawie zawiadomienia Dawida o rzekomych groźbach z rozmowy telefonicznej 25 lutego i zdarzenia z 5 kwietnia. Technik pobiera odciski palców i wykonuje zdjęcia policyjne. Andrzej twierdzi, że nagranie Weroniki nie zawierało gróźb, a monitoring osiedlowy został sprawdzony zbyt późno i nie był już dostępny; przypisuje to opóźnienie policji. Wspomina też, że postępowanie przeciwko niemu dotyczy oplucia Dawida. Wszystkie oceny działań organów i relacja o zawartości nagrania pozostają przedstawione z perspektywy narratora.",
+      "characters": [
+        "Andrzej",
+        "Dawid",
+        "Weronika",
+        "technik policyjny",
+        "funkcjonariusze policji",
+        "Wojciech — prawnik Weroniki"
+      ],
+      "dates": [
+        "kwiecień 2024 — dokładny dzień czynności niepodany; zarzuty dotyczą zdarzeń 25 lutego i 5 kwietnia 2024; monitoring miał być sprawdzony po miesiącu"
+      ],
+      "locations": [
+        "Cieszyn — komisariat policji, pomieszczenie daktyloskopii/fotografowania",
+        "Cieszyn — korytarz komisariatu przy umywalce",
+        "ulica przed komisariatem w Cieszynie"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          153,
+          155
+        ]
+      },
+      "opening_marker": "Kiedy system postanowi cię zniszczyć"
     },
     {
       "id": "AND-CH32",
@@ -1255,16 +1285,33 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W kwietniu 2024 Andrzej zostaje wezwany przed Zespół Interdyscyplinarny do spraw Przeciwdziałania Przemocy w Rodzinie w siedzibie MOPS w Cieszynie. Magdalena, specjalistka ds. przemocy domowej i przewodnicząca zespołu, oraz policjant przedstawiają procedurę Niebieskiej Karty wszczętą po zgłoszeniu Weroniki. Andrzej zaprzecza zarzutom i mówi, że sam doświadczał przemocy. W trakcie spotkania do pokoju zagląda Wojciech, prawnik Weroniki, zwracając się do Magdaleny po imieniu; narrator interpretuje ich zachowanie jako dowód powiązań, lecz sam opis nie rozstrzyga niezależnie charakteru tych relacji. Magdalena kieruje Andrzeja na obowiązkowy program korekcyjno-edukacyjny dla osób oskarżonych o przemoc domową.",
+      "characters": [
+        "Andrzej",
+        "Magdalena — przewodnicząca zespołu, specjalistka ds. przemocy domowej",
+        "policjant uczestniczący w spotkaniu",
+        "Wojciech — prawnik Weroniki",
+        "Weronika (zgłaszająca; nieobecna)",
+        "Zuzia (wspomniana)"
+      ],
+      "dates": [
+        "kwiecień 2024 — dokładna data spotkania niepodana"
+      ],
+      "locations": [
+        "Cieszyn — budynek MOPS, pokój posiedzenia Zespołu Interdyscyplinarnego",
+        "Powiatowy Ośrodek Wsparcia dla Ofiar Przemocy „Być Razem” — miejsce pobytu Weroniki i Zuzi, wskazane w dokumentacji przytoczonej podczas spotkania"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          156,
+          162
+        ]
+      },
+      "opening_marker": "Biurokracja to gigantyczny mechanizm"
     },
     {
       "id": "AND-CH33",
@@ -1281,16 +1328,33 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W pokoju Fundacji „Anielski Młyn” Artur rozmawia z Andrzejem o zaplanowanej na 2 maja wystawie „Projekt W.” w restauracji EkoTradycja. Andrzej wyjawia, że przed hospitalizacją bezpowrotnie usunął z komputera całą serię zdjęć Weroniki tworzoną przez dziesięć lat. W rozmowie pojawia się wspomnienie zimowego zdarzenia z 2023 roku: według relacji Andrzeja Weronika uderzała go tłuczkiem do mięsa, a Julka opatrywała jego prawą dłoń w mieszkaniu Wiktorii i Julki. Artur nalega, by Andrzej odtworzył projekt; przekonuje go, że wystawa ma być aktem odzyskania własnej sprawczości. Andrzej postanawia spróbować ponownie.",
+      "characters": [
+        "Andrzej",
+        "Artur",
+        "Weronika (na usuniętych zdjęciach i we wspomnieniu)",
+        "Julka",
+        "Wiktoria"
+      ],
+      "dates": [
+        "kwiecień 2024 — rozmowa; 2 maja 2024 — zaplanowana wystawa; zima 2023 — wspomniany incydent z tłuczkiem"
+      ],
+      "locations": [
+        "Cieszyn — Fundacja „Anielski Młyn”, pokój Andrzeja",
+        "Cieszyn — mieszkanie Wiktorii i Julki (wspomnienie zimy 2023)",
+        "Cieszyn — restauracja EkoTradycja (miejsce planowanej wystawy)"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          163,
+          166
+        ]
+      },
+      "opening_marker": "Instytucje są jak ludzie"
     },
     {
       "id": "AND-CH34",
@@ -1307,16 +1371,32 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W kwietniu 2024 Andrzej wraca do dawnego bloku przy ul. Konopnickiej i puka do mieszkania Wiktorii, sąsiadki, która widziała wcześniejszą konfrontację z Weroniką. Przeprasza za wciągnięcie jej w konflikt i prosi, by została modelką w odtwarzanym projekcie fotograficznym „Projekt W.”, zaplanowanym na 2 maja w restauracji EkoTradycja. Wiktoria początkowo wątpi, czy nadaje się do tej roli; Julka przypomina jej wcześniejszą pomoc Andrzejowi po ataku tłuczkiem i zachęca ją do zgody. Wiktoria przyjmuje propozycję, a Andrzej traktuje to jako początek odtwarzania wystawy i odzyskiwania własnej narracji.",
+      "characters": [
+        "Andrzej",
+        "Wiktoria",
+        "Julka",
+        "Weronika (wspomniana)"
+      ],
+      "dates": [
+        "kwiecień 2024 — dzień wizyty niepodany; 2 maja 2024 — planowana wystawa; „dziesięć dni” na stworzenie nowego materiału, według końcowej deklaracji narratora"
+      ],
+      "locations": [
+        "Cieszyn — dawny blok Andrzeja przy ul. Konopnickiej, drugie piętro, drzwi nr 13",
+        "Cieszyn — mieszkanie Wiktorii i Julki",
+        "Cieszyn — restauracja EkoTradycja (miejsce planowanej wystawy)"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          167,
+          171
+        ]
+      },
+      "opening_marker": "Samotność jest w porządku, dopóki jest twoim wyborem"
     },
     {
       "id": "AND-CH35",
@@ -4533,7 +4613,7 @@
   },
   "review_progress": {
     "andrzej": {
-      "chapters_reviewed": 29,
+      "chapters_reviewed": 34,
       "chapters_total": 70
     },
     "weronika": {
