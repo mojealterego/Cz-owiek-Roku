@@ -5,8 +5,13 @@
   "status": "PARTIAL",
   "campaign_totals": {
     "andrzej": 70,
-    "weronika": 73,
-    "total": 143
+    "weronika": 70,
+    "main_campaign_chapters": 140,
+    "bonus_chapters_per_campaign": 3,
+    "bonus_chapters_total": 6,
+    "playable_chapters_total": 146,
+    "source_index_records": 143,
+    "source_index_note": "The 143 source-index records consist of 70 Andrzej chapters and 70 Weronika main chapters plus the three source chapters of Weronika's Act Łaski. Act Łaski chapters WER-CH71–73 are post-completion bonus content in the game. Andrzej receives three separate game-original post-completion bonus slots."
   },
   "source_policy": "Only facts supported by the two author-confirmed canonical PDFs are populated. Null/empty metadata is explicitly unextracted, not an assertion that the source contains no such information. No chapter prose is copied.",
   "field_policy": {
@@ -57,7 +62,8 @@
         ],
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH02",
@@ -100,7 +106,8 @@
         ],
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH03",
@@ -143,7 +150,8 @@
         ],
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH04",
@@ -185,7 +193,8 @@
         ],
         "page_boundaries_verified_against_body": true,
         "date_status": "NO_EXPLICIT_DATE_FOUND_IN_REVIEWED_CHAPTER"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH05",
@@ -228,7 +237,8 @@
         ],
         "page_boundaries_verified_against_body": true,
         "date_status": "NO_EXPLICIT_DATE_FOUND_IN_REVIEWED_CHAPTER"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH06",
@@ -271,7 +281,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Konfrontacja w Kiddy Parku"
+      "opening_marker": "Konfrontacja w Kiddy Parku",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH07",
@@ -314,7 +325,8 @@
         ],
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH08",
@@ -356,7 +368,8 @@
         ],
         "page_boundaries_verified_against_body": true,
         "date_status": "NO_EXPLICIT_DATE_FOUND_IN_REVIEWED_CHAPTER"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH09",
@@ -402,7 +415,8 @@
         ],
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH10",
@@ -446,7 +460,8 @@
         ],
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH11",
@@ -488,7 +503,8 @@
         ],
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH12",
@@ -529,7 +545,8 @@
         ],
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH13",
@@ -569,7 +586,8 @@
         ],
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH14",
@@ -611,7 +629,8 @@
         ],
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH15",
@@ -652,7 +671,8 @@
         ],
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH16",
@@ -696,7 +716,8 @@
         ],
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH17",
@@ -737,7 +758,8 @@
         ],
         "page_boundaries_verified_against_body": true,
         "date_status": "NO_EXPLICIT_DATE_FOUND_IN_REVIEWED_CHAPTER"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH18",
@@ -778,7 +800,8 @@
         ],
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH19",
@@ -823,7 +846,8 @@
         ],
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH20",
@@ -866,7 +890,8 @@
         ],
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH21",
@@ -904,7 +929,8 @@
         ],
         "page_boundaries_verified_against_body": true,
         "date_status": "NO_EXPLICIT_DATE_FOUND_IN_REVIEWED_CHAPTER"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH22",
@@ -946,7 +972,8 @@
         ],
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH23",
@@ -988,7 +1015,8 @@
         ],
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH24",
@@ -1027,7 +1055,8 @@
         ],
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH25",
@@ -1068,7 +1097,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Ciało pamięta"
+      "opening_marker": "Ciało pamięta",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH26",
@@ -1112,7 +1142,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Śmierć jest łatwa"
+      "opening_marker": "Śmierć jest łatwa",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH27",
@@ -1156,7 +1187,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Nadzieja to dziwka"
+      "opening_marker": "Nadzieja to dziwka",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH28",
@@ -1199,7 +1231,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Nie ma nic bardziej okrutnego niż nadzieja"
+      "opening_marker": "Nie ma nic bardziej okrutnego niż nadzieja",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH29",
@@ -1244,7 +1277,8 @@
         ],
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH30",
@@ -1284,7 +1318,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "System nie został stworzony, by znaleźć prawdę"
+      "opening_marker": "System nie został stworzony, by znaleźć prawdę",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH31",
@@ -1330,7 +1365,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Kiedy system postanowi cię zniszczyć"
+      "opening_marker": "Kiedy system postanowi cię zniszczyć",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH32",
@@ -1375,7 +1411,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Biurokracja to gigantyczny mechanizm"
+      "opening_marker": "Biurokracja to gigantyczny mechanizm",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH33",
@@ -1420,7 +1457,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Instytucje są jak ludzie"
+      "opening_marker": "Instytucje są jak ludzie",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH34",
@@ -1464,7 +1502,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Samotność jest w porządku, dopóki jest twoim wyborem"
+      "opening_marker": "Samotność jest w porządku, dopóki jest twoim wyborem",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH35",
@@ -1514,7 +1553,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Sztuka rodzi się z cierpienia"
+      "opening_marker": "Sztuka rodzi się z cierpienia",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH36",
@@ -1561,7 +1601,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Zemsta jest daniem, które najlepiej smakuje na zimno"
+      "opening_marker": "Zemsta jest daniem, które najlepiej smakuje na zimno",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH37",
@@ -1604,7 +1645,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Sprawiedliwość jest ślepa"
+      "opening_marker": "Sprawiedliwość jest ślepa",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH38",
@@ -1646,7 +1688,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Ból jest jak tatuaż"
+      "opening_marker": "Ból jest jak tatuaż",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH39",
@@ -1691,7 +1734,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Podróż tysiąca mil zaczyna się od jednego kroku"
+      "opening_marker": "Podróż tysiąca mil zaczyna się od jednego kroku",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH40",
@@ -1734,7 +1778,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Szekspir się mylił"
+      "opening_marker": "Szekspir się mylił",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH41",
@@ -1785,7 +1830,8 @@
       "opening_marker": "Dzieci są jak gąbki",
       "act_transition_pages_pdf": [
         202
-      ]
+      ],
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH42",
@@ -1828,7 +1874,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Kto walczy z potworami"
+      "opening_marker": "Kto walczy z potworami",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH43",
@@ -1872,7 +1919,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "System miał mi pomóc"
+      "opening_marker": "System miał mi pomóc",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH44",
@@ -1916,7 +1964,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Czasem pomoc przychodzi z najbardziej nieoczekiwanych stron"
+      "opening_marker": "Czasem pomoc przychodzi z najbardziej nieoczekiwanych stron",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH45",
@@ -1960,7 +2009,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Piekło jest puste"
+      "opening_marker": "Piekło jest puste",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH46",
@@ -2006,7 +2056,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Pamięć jest zdradliwa"
+      "opening_marker": "Pamięć jest zdradliwa",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH47",
@@ -2048,7 +2099,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Wspomnienia to jedyny raj"
+      "opening_marker": "Wspomnienia to jedyny raj",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH48",
@@ -2091,7 +2143,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Dzieci widzą duchy"
+      "opening_marker": "Dzieci widzą duchy",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH49",
@@ -2134,7 +2187,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Artysta jest kłamcą"
+      "opening_marker": "Artysta jest kłamcą",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH50",
@@ -2178,7 +2232,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "W czasach powszechnego zakłamania"
+      "opening_marker": "W czasach powszechnego zakłamania",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH51",
@@ -2222,7 +2277,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Telewizja to guma do żucia dla oczu"
+      "opening_marker": "Telewizja to guma do żucia dla oczu",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH52",
@@ -2264,7 +2320,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Kto kontroluje przeszłość"
+      "opening_marker": "Kto kontroluje przeszłość",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH53",
@@ -2313,7 +2370,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Wojna nie rozstrzyga, kto ma rację"
+      "opening_marker": "Wojna nie rozstrzyga, kto ma rację",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH54",
@@ -2357,7 +2415,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Problemy są jak hydra"
+      "opening_marker": "Problemy są jak hydra",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH55",
@@ -2402,7 +2461,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Papier przyjmie wszystko"
+      "opening_marker": "Papier przyjmie wszystko",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH56",
@@ -2445,7 +2505,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Myślisz, że tytuł Człowieka Roku coś znaczy"
+      "opening_marker": "Myślisz, że tytuł Człowieka Roku coś znaczy",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH57",
@@ -2488,7 +2549,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Najgorsze więzienia nie mają krat"
+      "opening_marker": "Najgorsze więzienia nie mają krat",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH58",
@@ -2535,7 +2597,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Orwell pisał, że kto kontroluje teraźniejszość"
+      "opening_marker": "Orwell pisał, że kto kontroluje teraźniejszość",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH59",
@@ -2579,7 +2642,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Największym zwycięstwem diabła"
+      "opening_marker": "Największym zwycięstwem diabła",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH60",
@@ -2625,7 +2689,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Samochód, który stał się więźniem"
+      "opening_marker": "Samochód, który stał się więźniem",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH61",
@@ -2664,7 +2729,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Archiwum utraconego życia"
+      "opening_marker": "Archiwum utraconego życia",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH62",
@@ -2711,7 +2777,8 @@
       "opening_marker": "Sto metrów od piekła",
       "act_transition_pages_pdf": [
         272
-      ]
+      ],
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH63",
@@ -2752,7 +2819,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "W pokoju dla ducha"
+      "opening_marker": "W pokoju dla ducha",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH64",
@@ -2798,7 +2866,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Przyjaciel, który też traci dostęp"
+      "opening_marker": "Przyjaciel, który też traci dostęp",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH65",
@@ -2841,7 +2910,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Prawda jest tym, co mówią biegli"
+      "opening_marker": "Prawda jest tym, co mówią biegli",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH66",
@@ -2884,7 +2954,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Po wysłuchaniu taśmy z OZSS"
+      "opening_marker": "Po wysłuchaniu taśmy z OZSS",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH67",
@@ -2929,7 +3000,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "W pokoju dla ducha"
+      "opening_marker": "W pokoju dla ducha",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH68",
@@ -2975,7 +3047,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Koniec"
+      "opening_marker": "Koniec",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH69",
@@ -3018,7 +3091,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "W piekle normalności"
+      "opening_marker": "W piekle normalności",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "AND-CH70",
@@ -3060,7 +3134,8 @@
         "page_boundaries_verified_against_body": true,
         "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
-      "opening_marker": "Zostały mi słowa"
+      "opening_marker": "Zostały mi słowa",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH01",
@@ -3108,7 +3183,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Rola żony laureata"
+      "opening_marker": "Rola żony laureata",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH02",
@@ -3161,7 +3237,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Zainteresowanie, które zaczyna się od pretekstu"
+      "opening_marker": "Zainteresowanie, które zaczyna się od pretekstu",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH03",
@@ -3209,7 +3286,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Fałszywa awaria jako alibi"
+      "opening_marker": "Fałszywa awaria jako alibi",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH04",
@@ -3258,7 +3336,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Łyżwy i nieodebrane połączenia"
+      "opening_marker": "Łyżwy i nieodebrane połączenia",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH05",
@@ -3306,7 +3385,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Stół z czterema nakryciami"
+      "opening_marker": "Stół z czterema nakryciami",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH06",
@@ -3354,7 +3434,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Publiczne odsunięcie Andrzeja"
+      "opening_marker": "Publiczne odsunięcie Andrzeja",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH07",
@@ -3402,7 +3483,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Wizyta rodziców Andrzeja"
+      "opening_marker": "Wizyta rodziców Andrzeja",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH08",
@@ -3452,7 +3534,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Podział łóżek i miejsca w domu"
+      "opening_marker": "Podział łóżek i miejsca w domu",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH09",
@@ -3514,7 +3597,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Telefon Andrzej–Dawid i spór o wersję wydarzeń"
+      "opening_marker": "Telefon Andrzej–Dawid i spór o wersję wydarzeń",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH10",
@@ -3566,7 +3650,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Wiadomości Ewy i zawiadomienie na policji"
+      "opening_marker": "Wiadomości Ewy i zawiadomienie na policji",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH11",
@@ -3613,7 +3698,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Segregowanie rzeczy i rozmowa o przyszłości Zuzi"
+      "opening_marker": "Segregowanie rzeczy i rozmowa o przyszłości Zuzi",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH12",
@@ -3661,7 +3747,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Pakowanie, kartony i nagranie Zuzi"
+      "opening_marker": "Pakowanie, kartony i nagranie Zuzi",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH13",
@@ -3708,7 +3795,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Nagranie dziecka: prośba o koniec kłótni"
+      "opening_marker": "Nagranie dziecka: prośba o koniec kłótni",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH14",
@@ -3760,7 +3848,8 @@
       "opening_marker": "Nocna kłótnia i interwencja służb",
       "act_transition_pages_pdf": [
         144
-      ]
+      ],
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH15",
@@ -3810,7 +3899,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Wyprowadzka do hostelu i odebranie pozostałych rzeczy"
+      "opening_marker": "Wyprowadzka do hostelu i odebranie pozostałych rzeczy",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH16",
@@ -3860,7 +3950,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Odmowa rozmowy Zuzi z ojcem i blokada numeru Renaty"
+      "opening_marker": "Odmowa rozmowy Zuzi z ojcem i blokada numeru Renaty",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH17",
@@ -3911,7 +4002,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Spotkanie Zuzi z dziadkami pod kościołem"
+      "opening_marker": "Spotkanie Zuzi z dziadkami pod kościołem",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH18",
@@ -3959,7 +4051,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Spotkanie z Andrzejem i awantura Dawida w Domu Narodowym"
+      "opening_marker": "Spotkanie z Andrzejem i awantura Dawida w Domu Narodowym",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH19",
@@ -4008,7 +4101,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Czapka Pikachu i odmowa przywitania z ojcem"
+      "opening_marker": "Czapka Pikachu i odmowa przywitania z ojcem",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH20",
@@ -4057,7 +4151,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Formularze hostelu, wizyta u Dawida i rysunek trzech postaci"
+      "opening_marker": "Formularze hostelu, wizyta u Dawida i rysunek trzech postaci",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH21",
@@ -4105,7 +4200,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Nocne odczytanie rysunku Zuzi"
+      "opening_marker": "Nocne odczytanie rysunku Zuzi",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH22",
@@ -4159,7 +4255,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Wielkanocny zając dla Izy i prośba Zuzi o telefon do taty"
+      "opening_marker": "Wielkanocny zając dla Izy i prośba Zuzi o telefon do taty",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH23",
@@ -4207,7 +4304,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Wielkanocna paczka Andrzeja i ulubiony czekoladowy zajączek"
+      "opening_marker": "Wielkanocna paczka Andrzeja i ulubiony czekoladowy zajączek",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH24",
@@ -4257,7 +4355,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Nocna lista spraw, pytania o ojca i zaplanowana nieobecność na mediacji"
+      "opening_marker": "Nocna lista spraw, pytania o ojca i zaplanowana nieobecność na mediacji",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH25",
@@ -4306,7 +4405,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Prima aprilis, odmowa telefonu do ojca i rysunek trzech postaci"
+      "opening_marker": "Prima aprilis, odmowa telefonu do ojca i rysunek trzech postaci",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH26",
@@ -4358,7 +4458,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Przygotowanie dokumentów i odmowa mediacji"
+      "opening_marker": "Przygotowanie dokumentów i odmowa mediacji",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH27",
@@ -4408,7 +4509,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Nieobecność na mediacji 3 kwietnia"
+      "opening_marker": "Nieobecność na mediacji 3 kwietnia",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH28",
@@ -4457,7 +4559,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Pytanie o chorą Renatę i rysunek, którego Weronika nie wysyła"
+      "opening_marker": "Pytanie o chorą Renatę i rysunek, którego Weronika nie wysyła",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH29",
@@ -4507,7 +4610,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Wynoszenie rzeczy z Konopnickiej i konflikt przy kopercie"
+      "opening_marker": "Wynoszenie rzeczy z Konopnickiej i konflikt przy kopercie",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH30",
@@ -4559,7 +4663,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Powrót do hostelu, pytania Zuzi i spis wyniesionych rzeczy"
+      "opening_marker": "Powrót do hostelu, pytania Zuzi i spis wyniesionych rzeczy",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH31",
@@ -4609,7 +4714,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Oglądanie i przekazanie nagrania z Konopnickiej"
+      "opening_marker": "Oglądanie i przekazanie nagrania z Konopnickiej",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH32",
@@ -4660,7 +4766,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Rozmowa w pomocy społecznej i rysunek dwóch domów"
+      "opening_marker": "Rozmowa w pomocy społecznej i rysunek dwóch domów",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH33",
@@ -4711,7 +4818,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Czterdzieste urodziny i czerwone papierowe serce"
+      "opening_marker": "Czterdzieste urodziny i czerwone papierowe serce",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH34",
@@ -4760,7 +4868,8 @@
         ],
         "page_boundaries_verified_against_body": true
       },
-      "opening_marker": "Wizyta w warsztacie i pytanie „który tata?”"
+      "opening_marker": "Wizyta w warsztacie i pytanie „który tata?”",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH35",
@@ -4814,7 +4923,8 @@
         "page_boundaries_verified_against_body": true,
         "location_scope_note": "Warsztat Dawida nie został uznany za miejsce sceny w tym rozdziale: rozmowa odbywa się telefonicznie, a dostarczenie pizzy jest opisane przy hostelu."
       },
-      "opening_marker": "Plakat „PROJEKT W.” i data 2 maja"
+      "opening_marker": "Plakat „PROJEKT W.” i data 2 maja",
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH36",
@@ -4845,7 +4955,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH37",
@@ -4876,7 +4987,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH38",
@@ -4907,7 +5019,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH39",
@@ -4938,7 +5051,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH40",
@@ -4969,7 +5083,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH41",
@@ -5000,7 +5115,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH42",
@@ -5031,7 +5147,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH43",
@@ -5062,7 +5179,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH44",
@@ -5093,7 +5211,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH45",
@@ -5124,7 +5243,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH46",
@@ -5155,7 +5275,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH47",
@@ -5186,7 +5307,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH48",
@@ -5217,7 +5339,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH49",
@@ -5248,7 +5371,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH50",
@@ -5279,7 +5403,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH51",
@@ -5310,7 +5435,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH52",
@@ -5341,7 +5467,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH53",
@@ -5372,7 +5499,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH54",
@@ -5403,7 +5531,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH55",
@@ -5434,7 +5563,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH56",
@@ -5465,7 +5595,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH57",
@@ -5496,7 +5627,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH58",
@@ -5527,7 +5659,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH59",
@@ -5558,7 +5691,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH60",
@@ -5589,7 +5723,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH61",
@@ -5620,7 +5755,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH62",
@@ -5651,7 +5787,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH63",
@@ -5682,7 +5819,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH64",
@@ -5713,7 +5851,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH65",
@@ -5744,7 +5883,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH66",
@@ -5775,7 +5915,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH67",
@@ -5806,7 +5947,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH68",
@@ -5837,7 +5979,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH69",
@@ -5868,7 +6011,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH70",
@@ -5899,7 +6043,8 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "MAIN_CAMPAIGN_CHAPTER"
     },
     {
       "id": "WER-CH71",
@@ -5930,7 +6075,10 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "POSTGAME_BONUS_CHAPTER",
+      "unlock_condition": "UNLOCK_ONLY_AFTER_COMPLETING_WERONIKA_MAIN_CAMPAIGN",
+      "campaign_sequence": "BONUS_AFTER_MAIN_70"
     },
     {
       "id": "WER-CH72",
@@ -5961,7 +6109,10 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "POSTGAME_BONUS_CHAPTER",
+      "unlock_condition": "UNLOCK_ONLY_AFTER_COMPLETING_WERONIKA_MAIN_CAMPAIGN",
+      "campaign_sequence": "BONUS_AFTER_MAIN_70"
     },
     {
       "id": "WER-CH73",
@@ -5992,7 +6143,10 @@
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
         "source_status": "canonical text edition confirmed by author"
-      }
+      },
+      "content_role": "POSTGAME_BONUS_CHAPTER",
+      "unlock_condition": "UNLOCK_ONLY_AFTER_COMPLETING_WERONIKA_MAIN_CAMPAIGN",
+      "campaign_sequence": "BONUS_AFTER_MAIN_70"
     }
   ],
   "chapter_page_map_validation": {
@@ -6044,11 +6198,92 @@
       "chapters_reviewed": 70,
       "chapters_total": 70,
       "completed_source_chapters": 70,
-      "total_source_chapters": 70
+      "total_source_chapters": 70,
+      "bonus_chapters_total": 3,
+      "bonus_chapters_reviewed": 0
     },
     "weronika": {
       "chapters_reviewed": 35,
-      "chapters_total": 73
+      "chapters_total": 70,
+      "bonus_chapters_total": 3,
+      "bonus_chapters_reviewed": 0
     }
+  },
+  "postgame_bonus": [
+    {
+      "id": "AND-BONUS-01",
+      "campaign_id": "andrzej",
+      "bonus_number": 1,
+      "content_role": "POSTGAME_BONUS_CHAPTER",
+      "unlock_condition": "UNLOCK_ONLY_AFTER_COMPLETING_ANDRZEJ_MAIN_CAMPAIGN",
+      "source_status": "GAME_ORIGINAL_CONTENT_REQUIRED",
+      "adaptation_status": "NOT_STARTED",
+      "source_chapter_id": null,
+      "note": "Osobny rozdział bonusowy gry; nie jest jednym z 70 rozdziałów książki. Treść należy opracować jako autorski materiał gry i zatwierdzić przed implementacją."
+    },
+    {
+      "id": "AND-BONUS-02",
+      "campaign_id": "andrzej",
+      "bonus_number": 2,
+      "content_role": "POSTGAME_BONUS_CHAPTER",
+      "unlock_condition": "UNLOCK_ONLY_AFTER_COMPLETING_ANDRZEJ_MAIN_CAMPAIGN",
+      "source_status": "GAME_ORIGINAL_CONTENT_REQUIRED",
+      "adaptation_status": "NOT_STARTED",
+      "source_chapter_id": null,
+      "note": "Osobny rozdział bonusowy gry; nie jest jednym z 70 rozdziałów książki. Treść należy opracować jako autorski materiał gry i zatwierdzić przed implementacją."
+    },
+    {
+      "id": "AND-BONUS-03",
+      "campaign_id": "andrzej",
+      "bonus_number": 3,
+      "content_role": "POSTGAME_BONUS_CHAPTER",
+      "unlock_condition": "UNLOCK_ONLY_AFTER_COMPLETING_ANDRZEJ_MAIN_CAMPAIGN",
+      "source_status": "GAME_ORIGINAL_CONTENT_REQUIRED",
+      "adaptation_status": "NOT_STARTED",
+      "source_chapter_id": null,
+      "note": "Osobny rozdział bonusowy gry; nie jest jednym z 70 rozdziałów książki. Treść należy opracować jako autorski materiał gry i zatwierdzić przed implementacją."
+    },
+    {
+      "id": "WER-BONUS-01",
+      "campaign_id": "weronika",
+      "bonus_number": 1,
+      "content_role": "POSTGAME_BONUS_CHAPTER",
+      "unlock_condition": "UNLOCK_ONLY_AFTER_COMPLETING_WERONIKA_MAIN_CAMPAIGN",
+      "source_status": "CANONICAL_SOURCE_CHAPTER_INDEXED",
+      "adaptation_status": "NOT_STARTED",
+      "source_chapter_id": "WER-CH71",
+      "note": "Odpowiada źródłowemu rozdziałowi Aktu Łaski. W grze odblokowywany dopiero po ukończeniu 70 rozdziałów głównej kampanii Weroniki."
+    },
+    {
+      "id": "WER-BONUS-02",
+      "campaign_id": "weronika",
+      "bonus_number": 2,
+      "content_role": "POSTGAME_BONUS_CHAPTER",
+      "unlock_condition": "UNLOCK_ONLY_AFTER_COMPLETING_WERONIKA_MAIN_CAMPAIGN",
+      "source_status": "CANONICAL_SOURCE_CHAPTER_INDEXED",
+      "adaptation_status": "NOT_STARTED",
+      "source_chapter_id": "WER-CH72",
+      "note": "Odpowiada źródłowemu rozdziałowi Aktu Łaski. W grze odblokowywany dopiero po ukończeniu 70 rozdziałów głównej kampanii Weroniki."
+    },
+    {
+      "id": "WER-BONUS-03",
+      "campaign_id": "weronika",
+      "bonus_number": 3,
+      "content_role": "POSTGAME_BONUS_CHAPTER",
+      "unlock_condition": "UNLOCK_ONLY_AFTER_COMPLETING_WERONIKA_MAIN_CAMPAIGN",
+      "source_status": "CANONICAL_SOURCE_CHAPTER_INDEXED",
+      "adaptation_status": "NOT_STARTED",
+      "source_chapter_id": "WER-CH73",
+      "note": "Odpowiada źródłowemu rozdziałowi Aktu Łaski. W grze odblokowywany dopiero po ukończeniu 70 rozdziałów głównej kampanii Weroniki."
+    }
+  ],
+  "scope_correction": {
+    "correction_date": "2026-12-26",
+    "author_instruction": "Each campaign has exactly 70 main chapters and 3 additional bonus chapters, unlocked only after completing that campaign.",
+    "main_campaign_total": 140,
+    "bonus_total": 6,
+    "playable_total": 146,
+    "source_index_total": 143,
+    "rule": "Bonus chapters are not part of the 70-chapter main campaign sequence. Weronika's source chapters 71–73 (Akt Łaski) map to her three post-game bonus slots. Andrzej's three post-game bonus slots are game-original and must not be fabricated as book-source chapters."
   }
 }
