@@ -33,15 +33,28 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Narrator Andrzej opisuje galę Człowieka Roku w Cieszynie z grudnia 2023. Odbiera kolejne wyróżnienie jako pusty symbol, a obecność Weroniki i radosnej Zuzi na widowni przedstawia jako pozór rodzinnego szczęścia, którego pęknięcie dopiero nadchodzi.",
+      "characters": [
+        "Andrzej",
+        "Weronika",
+        "Zuzia",
+        "Starosta"
+      ],
+      "dates": [
+        "grudzień 2023"
+      ],
+      "locations": [
+        "Cieszyn — gala Człowieka Roku"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          17,
+          20
+        ]
       }
     },
     {
@@ -59,15 +72,30 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W mieszkaniu przy Konopnickiej Andrzej obserwuje narastający dystans Weroniki i jej kontakt z Dawidem poznanym po powrocie rodziny do Polski w lipcu 2023. Wspomina samotny wyjazd do Warszawy po medal, a powrót do domu i opowieść Zuzi o wizytach u Dawida odbiera jako pierwsze wyraźne potwierdzenie zdrady.",
+      "characters": [
+        "Andrzej",
+        "Weronika",
+        "Zuzia",
+        "Dawid",
+        "Lara"
+      ],
+      "dates": [
+        "lipiec 2023 — powrót do Polski; styczeń — wyjazd do Warszawy (rok niepodany wprost w tym rozdziale)"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie przy ul. Konopnickiej",
+        "Warszawa — ceremonia wręczenia medalu"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          21,
+          25
+        ]
       }
     },
     {
@@ -85,15 +113,30 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Po zmianie w kopalni Andrzej otrzymuje od Weroniki wiadomość o rzekomej stłuczce. Opiekuje się Zuzią, a po bezskutecznych próbach kontaktu wyszukuje warsztat Dawida w Cieszynie. Późny powrót Weroniki, jej wymijające odpowiedzi i obcy zapach umacniają jego przekonanie o kłamstwie.",
+      "characters": [
+        "Andrzej",
+        "Weronika",
+        "Zuzia",
+        "Dawid"
+      ],
+      "dates": [
+        "luty 2024"
+      ],
+      "locations": [
+        "Cieszyn — kopalnia",
+        "Cieszyn — mieszkanie rodzinne",
+        "Cieszyn — warsztat Auto-Naprawa Dawid"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          26,
+          29
+        ]
       }
     },
     {
@@ -111,15 +154,29 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
+      "summary": "Andrzej wraca z kopalni do pustego mieszkania i czeka na Weronikę oraz Zuzię. Kobiety wracają z Dawidem i Larą z lodowiska; Zuzia pokazuje nowe łyżwy otrzymane od Dawida. Konfrontacja kończy się odwróceniem winy przez Weronikę i odejściem matki z dzieckiem do pokoju, pozostawiając Andrzeja z poczuciem utraty miejsca w rodzinie.",
+      "characters": [
+        "Andrzej",
+        "Weronika",
+        "Zuzia",
+        "Dawid",
+        "Lara"
+      ],
       "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "locations": [
+        "Cieszyn — kopalnia",
+        "Cieszyn — mieszkanie rodzinne",
+        "Cieszyn — lodowisko (nazwa obiektu niepodana)"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          30,
+          33
+        ]
       }
     },
     {
@@ -137,15 +194,30 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
+      "summary": "Andrzej widzi Weronikę i Dawida razem na balkonie, a później zastaje ich z dziećmi w mieszkaniu. Podczas wspólnego posiłku Lara nazywa Weronikę „mamą”, co dla narratora staje się symbolem zastępowania go w rodzinie. Po wyjściu gości sąsiad Karol informuje go o regularnych spotkaniach Weroniki z mechanikiem na parkingu; relacja sąsiada domyka podejrzenia Andrzeja.",
+      "characters": [
+        "Andrzej",
+        "Weronika",
+        "Dawid",
+        "Zuzia",
+        "Lara",
+        "Karol"
+      ],
       "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "locations": [
+        "Cieszyn — mieszkanie rodzinne i balkon",
+        "Cieszyn — parking za rogiem budynku",
+        "Cieszyn — okolice śmietnika przy bloku"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          34,
+          39
+        ]
       }
     },
     {
@@ -1822,7 +1894,7 @@
       "source_file": "Czlowiek_roku_ebook 14Final.pdf",
       "source_pages_pdf": {
         "start": 294,
-        "end": 408
+        "end": 300
       },
       "source_pages_printed": null,
       "title": null,
@@ -4101,5 +4173,28 @@
         "source_status": "canonical text edition confirmed by author"
       }
     }
-  ]
+  ],
+  "chapter_page_map_validation": {
+    "andrzej": {
+      "first_chapter_pdf": 17,
+      "last_main_chapter_pdf": 300,
+      "first_supplement_pdf": 301,
+      "method": "Located each body heading 'ROZDZIAŁ n' in extracted text; chapter ends at the page before the next heading. Main chapter 70 ends before supplementary section 'AKT OSKARŻENIA'."
+    },
+    "weronika": {
+      "first_chapter_pdf": 21,
+      "last_main_chapter_pdf": 709,
+      "method": "Located each body heading 'ROZDZIAŁ n' in extracted text; chapter ends at the page before the next heading."
+    }
+  },
+  "review_progress": {
+    "andrzej": {
+      "chapters_reviewed": 5,
+      "chapters_total": 70
+    },
+    "weronika": {
+      "chapters_reviewed": 0,
+      "chapters_total": 73
+    }
+  }
 }
