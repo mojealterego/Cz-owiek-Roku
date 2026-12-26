@@ -3433,7 +3433,7 @@
       "campaign_id": "weronika",
       "chapter_number": 11,
       "act": "I",
-      "act_title": null,
+      "act_title": "PRÓBA GENERALNA",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -3446,25 +3446,41 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "1 marca 2024 w mieszkaniu przy ul. Konopnickiej w Cieszynie Weronika porządkuje dokumenty i rzeczy przed planowaną wyprowadzką. Przeglądając teczkę Zuzi, rodzinne fotografie i rysunek przedstawiający trzy osoby, uświadamia sobie, że dziecko nadal postrzega rodzinę jako całość. Dzwoni Dawidowi i prosi go o kartony oraz pomoc przy przenoszeniu rzeczy; Dawid pyta, jak Zuzia znosi rozstanie, i przypomina, że ma również ojca. Weronika odrzuca tę rozmowę i wraca do segregowania przedmiotów. Andrzej próbuje porozmawiać o przyszłości córki, pyta, co się z nią stanie i jaką rolę będzie miał w jej życiu. Weronika potwierdza, że jest jej ojcem, ale nie odpowiada na pytanie o dalsze kontakty; przyznaje, że nie chce wracać do poprzedniego małżeństwa. Rozdział kończy się jej planem dalszego pakowania i świadomością, że decyzje o rozstaniu nie mogą być rozstrzygane wyłącznie przy kuchennym stole.",
+      "characters": [
+        "Weronika",
+        "Andrzej",
+        "Zuzia",
+        "Dawid"
+      ],
+      "dates": [
+        "1 marca 2024"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie rodzinne przy ul. Konopnickiej, kuchnia, salon/pokój Andrzeja i pokój Zuzi",
+        "Cieszyn — warsztat Dawida (miejsce, z którego dzwoni; dokładny adres niepodany)"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          106,
+          112
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Segregowanie rzeczy i rozmowa o przyszłości Zuzi"
     },
     {
       "id": "WER-CH12",
       "campaign_id": "weronika",
       "chapter_number": 12,
       "act": "I",
-      "act_title": null,
+      "act_title": "PRÓBA GENERALNA",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -3477,25 +3493,42 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "3 marca 2024, w niedzielę, Andrzej wychodzi z Zuzią z mieszkania przy ul. Konopnickiej, a Weronika wykorzystuje ich nieobecność do pakowania rzeczy. Dzwoni do Dawida, ponownie prosi o kartony, lecz on zaczyna kwestionować wyprowadzkę z dzieckiem i przypomina, że Zuzia nie jest przedmiotem, który można po prostu przenieść. Weronika unika rozmowy o konsekwencjach dla córki. Podczas pakowania zostawia w pokoju Zuzi naprawionego przez Andrzeja pluszowego królika, odkłada statuetkę Człowieka Roku i nie odbiera połączeń od męża, mimo że wyobraża sobie, iż może dzwonić córka. Dawid przywozi trzy kartony, ale nadal nie chce w pełni angażować się w konflikt dorosłych. Po jego wyjściu Andrzej wraca z Zuzią. Dziewczynka potajemnie nagrywa wiadomość do obojga rodziców: prosi, by przestali się kłócić, mówi o miłości do obojga i wspomina, że akwarium nie da się po prostu przenieść. Weronika słyszy później nagranie odtwarzane przez Andrzeja; rozumie, że córka prosi o zakończenie konfliktu, ale nie cofa decyzji o odejściu. Oczekuje rozmowy z mężem.",
+      "characters": [
+        "Weronika",
+        "Andrzej",
+        "Zuzia",
+        "Dawid"
+      ],
+      "dates": [
+        "3 marca 2024 — niedziela",
+        "3 marca 2024 — powrót Andrzeja i Zuzi do mieszkania oraz nagranie wiadomości przez córkę"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie rodzinne przy ul. Konopnickiej, kuchnia, sypialnia, salon i pokój Zuzi",
+        "Cieszyn — warsztat Dawida (miejsce rozmowy telefonicznej; dokładny adres niepodany)"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          113,
+          118
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Pakowanie, kartony i nagranie Zuzi"
     },
     {
       "id": "WER-CH13",
       "campaign_id": "weronika",
       "chapter_number": 13,
       "act": "I",
-      "act_title": null,
+      "act_title": "PRÓBA GENERALNA",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -3508,56 +3541,93 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "3 marca 2024 Weronika kontynuuje pakowanie w mieszkaniu przy ul. Konopnickiej, gdy Andrzej wraca z Zuzią. Dziewczynka zna już część informacji o rozstaniu i widzi walizki oraz kartony, choć matka nie wyjaśniła jej wprost, dokąd i na jak długo mają wyjechać. Weronika pakuje ubrania, dokumenty i rzeczy dziecka, rozważa, które przedmioty pozostawić, a które zabrać; wspomina rodzinne zdjęcia i wspólne życie, ale podkreśla, że nie chce wracać do małżeństwa. Zuzia pojawia się w sypialni z miękką zabawką, a matka każe ją spakować. Weronika nie zauważa, jak córka uruchamia nagrywanie w telefonie Andrzeja. Dopiero wieczorem, gdy Andrzej odtwarza nagranie, słyszy apel Zuzi skierowany do obojga rodziców: prośbę o zaprzestanie kłótni, deklarację miłości do mamy i taty oraz uwagę, że akwarium nie da się przenieść do innego domu. Nagranie uświadamia Weronice, że dziecko nie prosi o rozstrzygnięcie małżeństwa, lecz o zatrzymanie konfliktu i zachowanie więzi. Mimo poruszenia nie zmienia decyzji o wyprowadzce i czeka na rozmowę z Andrzejem.",
+      "characters": [
+        "Weronika",
+        "Andrzej",
+        "Zuzia",
+        "Dawid (wspomniany w rozmowach telefonicznych)"
+      ],
+      "dates": [
+        "3 marca 2024 — niedziela, pakowanie i powrót Andrzeja z Zuzią",
+        "wieczór 3 marca 2024 — odtworzenie nagrania Zuzi"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie rodzinne przy ul. Konopnickiej, sypialnia, salon, pokój Zuzi i kuchnia"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          119,
+          128
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Nagranie dziecka: prośba o koniec kłótni"
     },
     {
       "id": "WER-CH14",
       "campaign_id": "weronika",
       "chapter_number": 14,
       "act": "I",
-      "act_title": null,
+      "act_title": "PRÓBA GENERALNA",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
         "start": 129,
-        "end": 144
+        "end": 143
       },
       "source_pages_printed": {
         "start": 110,
-        "end": 125
+        "end": 124
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W nocy z 3 na 4 marca 2024 Weronika i Andrzej rozmawiają w mieszkaniu przy ul. Konopnickiej po odtworzeniu nagrania Zuzi. Andrzej prosi o zakończenie konfliktu i rozpoczęcie od nowa, powołując się na prośbę córki i deklarując, że nadal kocha żonę. Weronika odrzuca pojednanie; rozmowa przeradza się w obustronną kłótnię, w której padają oskarżenia dotyczące dawnego małżeństwa, pieniędzy, rodziny i relacji Weroniki z Dawidem. W trakcie rozmowy Andrzej mówi, że nie może żyć bez Weroniki. Ona interpretuje tę wypowiedź jako możliwą zapowiedź samobójstwa, choć sama przyznaje, że nie może wiedzieć, co naprawdę zamierza. Konflikt eskaluje, a Weronika wzywa służby i przedstawia policjantom oraz ratownikom wybrany fragment rozmowy jako obawę, że Andrzej może zrobić krzywdę sobie lub domownikom. Policjanci i ratownicy wchodzą do mieszkania; ratownik pyta Andrzeja o myśli samobójcze i potrzebę pomocy. Rozdział kończy się interwencją, bez podania jej końcowych ustaleń ani rozstrzygnięcia prawnego. Całość jest relacją Weroniki z własnej perspektywy, a nie niezależnym protokołem interwencji.",
+      "characters": [
+        "Weronika",
+        "Andrzej",
+        "Zuzia (śpi w swoim pokoju)",
+        "Dawid (wspomniany w kłótni)",
+        "policjanci przybyli na interwencję — liczba i nazwiska niepodane",
+        "ratownicy medyczni — liczba i nazwiska niepodane"
+      ],
+      "dates": [
+        "noc z 3 na 4 marca 2024"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie rodzinne przy ul. Konopnickiej, sypialnia, salon, korytarz i pokój Zuzi",
+        "Cieszyn — wejście do budynku i klatka schodowa, na którą docierają policjanci i ratownicy"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          129,
+          143
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Nocna kłótnia i interwencja służb",
+      "act_transition_pages_pdf": [
+        144
+      ]
     },
     {
       "id": "WER-CH15",
       "campaign_id": "weronika",
       "chapter_number": 15,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -3570,18 +3640,37 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W nocy z 3 na 4 marca 2024, po interwencji policji i ratowników w mieszkaniu przy ul. Konopnickiej, Weronika zbiera pozostałe rzeczy i budzi Zuzię. Dziewczynka natychmiast pyta o ojca; Weronika mówi, że Andrzej zostaje w mieszkaniu, a one pojadą odpocząć w innym miejscu, nie podając dziecku konkretnego planu powrotu. Matka zabiera córkę, walizki i dokumenty, opuszcza budynek i jedzie do hostelu dla ofiar przemocy, którego nazwy nie podaje w tym rozdziale. W pokoju hostelowym Zuzia pyta, czy będą tam spać i czy następnego dnia wrócą do domu; mówi, że chce wrócić do własnego pokoju. Weronika pomaga jej się położyć, ale nie obiecuje powrotu. 4 marca wraca do mieszkania przy ul. Konopnickiej w asyście dwóch policjantów, aby zabrać pozostałe rzeczy swoje i dziecka. Andrzej pyta, gdzie będzie mieszkać córka; Weronika odpowiada, że w hostelu dla ofiar przemocy i dodaje, że będą tam bezpieczne „od niego”. Wychodzi z ostatnią torbą, pozostawiając Andrzeja w mieszkaniu. Rozdział opisuje wyprowadzkę i pobyt w hostelu z perspektywy Weroniki; nie przedstawia dokumentacji przyjęcia do placówki ani rozstrzygnięcia sądu potwierdzającego jej twierdzenia.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Andrzej",
+        "dwaj policjanci eskortujący Weronikę podczas odbioru rzeczy",
+        "ratownicy i policjanci z wcześniejszej interwencji (wspomniani)"
+      ],
+      "dates": [
+        "noc z 3 na 4 marca 2024 — opuszczenie mieszkania i przyjazd do hostelu",
+        "4 marca 2024 — powrót do mieszkania przy ul. Konopnickiej w asyście dwóch policjantów"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie przy ul. Konopnickiej, pokój Zuzi, sypialnia, salon, przedpokój i klatka schodowa",
+        "Cieszyn — hostel dla ofiar przemocy, nazwa i adres niepodane; pokój zajmowany przez Weronikę i Zuzię",
+        "Cieszyn — trasa pomiędzy mieszkaniem a hostelem; dokładna trasa niepodana"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          145,
+          154
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Wyprowadzka do hostelu i odebranie pozostałych rzeczy"
     },
     {
       "id": "WER-CH16",
@@ -5412,7 +5501,18 @@
     "weronika": {
       "first_chapter_pdf": 21,
       "last_main_chapter_pdf": 709,
-      "method": "Located each body heading 'ROZDZIAŁ n' in extracted text; chapter ends at the page before the next heading."
+      "method": "Located each body heading 'ROZDZIAŁ n' in extracted text; chapter ends at the page before the next heading.",
+      "act_dividers": [
+        {
+          "pdf_page": 144,
+          "title": "AKT II — MUR NA ZAMÓWIENIE",
+          "between_chapters": [
+            "WER-CH14",
+            "WER-CH15"
+          ],
+          "classification": "act_separator_not_part_of_chapter_body"
+        }
+      ]
     }
   },
   "review_progress": {
@@ -5423,7 +5523,7 @@
       "total_source_chapters": 70
     },
     "weronika": {
-      "chapters_reviewed": 10,
+      "chapters_reviewed": 15,
       "chapters_total": 73
     }
   }
