@@ -2053,16 +2053,32 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "We wrześniu 2024 Andrzej jedzie do Warszawy na marsz „Strajk Ojców” wraz z Patrykiem i Wojtkiem z Tychów, których poznał na internetowym forum „Piekło 2.0”. Podczas podróży Oplem Patryka mężczyźni porównują swoje doświadczenia konfliktów rodzinnych i postępowań. W Warszawie dołączają do tłumu ojców niosących transparenty, m.in. „PRAWO DO DZIECKA” i „STOP ALIENACJI”. Andrzej zauważa wśród uczestników Liroya, rapera i byłego posła. W rozmowach innych maszerujących pojawiają się podobne historie oskarżeń i ograniczenia kontaktów; przytaczane przez nich statystyki i oceny nie są w rozdziale weryfikowane.",
+      "characters": [
+        "Andrzej",
+        "Patryk",
+        "Wojtek z Tychów",
+        "Liroy",
+        "uczestnicy Strajku Ojców (zbiorowo)"
+      ],
+      "dates": [
+        "wrzesień 2024"
+      ],
+      "locations": [
+        "Cieszyn / trasa wyjazdu — Opel Patryka i autostrada A1 (miejsce rozpoczęcia podróży niepodane wprost)",
+        "Warszawa — ulice i trasa marszu „Strajk Ojców”"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          227,
+          229
+        ]
+      },
+      "opening_marker": "W czasach powszechnego zakłamania"
     },
     {
       "id": "AND-CH51",
@@ -2079,16 +2095,32 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Po marszu „Strajk Ojców” Andrzej otrzymuje telewizyjne zaproszenia i bierze udział w kilku wywiadach. W pierwszym studio opowiada o rozpadzie związku, procedurze Niebieskiej Karty i utracie kontaktu z córką; w kolejnym powtarza swoją historię, lecz prezenter traktuje ją jak materiał do programu i przerwy reklamowej. Z czasem Andrzej występuje w kolejnych studiach, a powtarzanie tych samych wydarzeń staje się dla niego obce i mechaniczne. Rozdział pokazuje jego rozczarowanie medialnym wykorzystaniem osobistej tragedii. Nie podano nazw stacji, prowadzących ani miast, w których znajdują się studia.",
+      "characters": [
+        "Andrzej",
+        "młoda makijażystka",
+        "prezenterka pierwszego programu",
+        "prezenter drugiego programu",
+        "prowadzący i pracownicy kolejnych programów telewizyjnych"
+      ],
+      "dates": [
+        "po Strajku Ojców we wrześniu 2024 — daty wywiadów niepodane"
+      ],
+      "locations": [
+        "nieokreślone studia telewizyjne — co najmniej dwa różne miejsca/studia, miasta i stacje niepodane",
+        "pomieszczenia makijażu i nagrań"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          230,
+          232
+        ]
+      },
+      "opening_marker": "Telewizja to guma do żucia dla oczu"
     },
     {
       "id": "AND-CH52",
@@ -2105,16 +2137,30 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Jesienią 2024 rozdział przedstawia scenę z perspektywy Zuzi w jej pokoju w mieszkaniu Dawida. Dziewczynka wyjmuje z ukrytej szuflady fotografię z ojcem, którą zachowała z koperty dołączonej do prezentu na Dzień Dziecka. Ogląda zdjęcie z wyjazdu do Żor i potajemnie dotyka twarzy ojca. Weronika wchodzi do pokoju, odbiera fotografię i rozrywa ją, mówiąc Zuzi, że Andrzej nie istnieje i że ma nowego ojca — Dawida. Zuzia przestaje płakać i odchodzi na obiad. Scena jest narracyjnie przedstawiona jako doświadczenie dziecka, nie jako bezpośrednio zaobserwowana przez Andrzeja.",
+      "characters": [
+        "Zuzia",
+        "Weronika",
+        "Andrzej (na fotografii)",
+        "Dawid (wspomniany jako nowy ojciec)"
+      ],
+      "dates": [
+        "jesień 2024 — dokładna data niepodana"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie Dawida, pokój Zuzi i kuchnia/jadalnia poza kadrem"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          233,
+          235
+        ]
+      },
+      "opening_marker": "Kto kontroluje przeszłość"
     },
     {
       "id": "AND-CH53",
@@ -2131,16 +2177,37 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Jesienią 2024 Andrzej spotyka Weronikę na korytarzu sądu w Cieszynie podczas oczekiwania na odroczoną rozprawę. Proponuje rozwód za porozumieniem stron bez orzekania o winie i prosi jedynie o normalne kontakty z Zuzią. Weronika reaguje pozornie łagodnie, a w sobotę dzwoni na nowy numer Andrzeja; rozmawiają ponad półtorej godziny, lecz gdy proponuje córce rozmowę z ojcem, Zuzia odmawia. Andrzej zmienia stanowisko procesowe i zgadza się na rozwód za porozumieniem. 20 grudnia 2024 w Sądzie Rejonowym w Bielsku-Białej Weronika i jej prawnik Wojciech sprzeciwiają się temu wariantowi i wnoszą o rozwód z wyłącznej winy Andrzeja, zarzucając mu zdradę i przemoc. W toku rozprawy zeznaje m.in. Renata, która zaprzecza, by syn podnosił rękę na żonę, oraz Dawid, którego zeznania są omawiane przez Bartka. Narrator podaje, że przesłuchano łącznie dwunastu świadków. Rozdział kończy się wypowiedzią sędziego, że nie może pomóc w sprawie kontaktów z córką. Zarzuty i oceny stron są relacjonowane z perspektywy Andrzeja.",
+      "characters": [
+        "Andrzej",
+        "Weronika",
+        "Bartek — prawnik Andrzeja",
+        "Wojciech — prawnik Weroniki",
+        "Renata",
+        "Dawid",
+        "sędzia prowadząca sprawę rozwodową",
+        "pozostali świadkowie — część z 12 osób, bez pełnej listy w rozdziale"
+      ],
+      "dates": [
+        "jesień 2024 — spotkanie na korytarzu sądu w Cieszynie",
+        "sobota po spotkaniu — rozmowa telefoniczna, data niepodana",
+        "20 grudnia 2024 — rozprawa w Sądzie Rejonowym w Bielsku-Białej"
+      ],
+      "locations": [
+        "Cieszyn — korytarz sądu, nazwa sądu niepodana",
+        "Sąd Rejonowy w Bielsku-Białej — sala rozpraw"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          236,
+          241
+        ]
+      },
+      "opening_marker": "Wojna nie rozstrzyga, kto ma rację"
     },
     {
       "id": "AND-CH54",
@@ -2157,16 +2224,32 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W styczniu 2025 Andrzej spotyka się z nowym prawnikiem, Przemysławem, w nowoczesnej kancelarii w Cieszynie. Opowiada mu o przebiegu rozprawy w Bielsku-Białej, zarzutach Weroniki i poczuciu, że lokalne relacje wpływają na postępowania. Przemysław ocenia, że wcześniejsza rozprawa była próbą zastraszenia i przedstawia swoje rozpoznanie sytuacji jako konflikt dotyczący izolowania córki i utrudniania kontaktów. Proponuje oprzeć dalsze działania na materiale dowodowym i uzyskać opinię Opiniodawczego Zespołu Sądowych Specjalistów (OZSS), która — według niego — może pomóc w ocenie relacji i ewentualnej alienacji rodzicielskiej. Są to stanowisko i plan prawnika, nie wynik przeprowadzonego jeszcze badania.",
+      "characters": [
+        "Andrzej",
+        "Przemysław — nowy prawnik",
+        "Bartek (wspomniany — poprzedni prawnik)",
+        "Weronika (wspomniana)",
+        "Wojciech (wspomniany)",
+        "Magdalena (wspomniana)"
+      ],
+      "dates": [
+        "styczeń 2025"
+      ],
+      "locations": [
+        "Cieszyn — nowoczesna kancelaria Przemysława, adres niepodany"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          242,
+          244
+        ]
+      },
+      "opening_marker": "Problemy są jak hydra"
     },
     {
       "id": "AND-CH55",
@@ -4874,7 +4957,7 @@
   },
   "review_progress": {
     "andrzej": {
-      "chapters_reviewed": 49,
+      "chapters_reviewed": 54,
       "chapters_total": 70
     },
     "weronika": {
