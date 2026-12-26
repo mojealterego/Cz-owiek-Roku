@@ -54,7 +54,9 @@
         "reviewed_pdf_pages": [
           17,
           20
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       }
     },
     {
@@ -95,7 +97,9 @@
         "reviewed_pdf_pages": [
           21,
           25
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       }
     },
     {
@@ -136,7 +140,9 @@
         "reviewed_pdf_pages": [
           26,
           29
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       }
     },
     {
@@ -176,7 +182,9 @@
         "reviewed_pdf_pages": [
           30,
           33
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "NO_EXPLICIT_DATE_FOUND_IN_REVIEWED_CHAPTER"
       }
     },
     {
@@ -217,7 +225,9 @@
         "reviewed_pdf_pages": [
           34,
           39
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "NO_EXPLICIT_DATE_FOUND_IN_REVIEWED_CHAPTER"
       }
     },
     {
@@ -257,7 +267,9 @@
         "reviewed_pdf_pages": [
           40,
           42
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Konfrontacja w Kiddy Parku"
     },
@@ -299,7 +311,9 @@
         "reviewed_pdf_pages": [
           43,
           45
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       }
     },
     {
@@ -339,7 +353,9 @@
         "reviewed_pdf_pages": [
           46,
           49
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "NO_EXPLICIT_DATE_FOUND_IN_REVIEWED_CHAPTER"
       }
     },
     {
@@ -383,7 +399,9 @@
         "reviewed_pdf_pages": [
           50,
           54
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       }
     },
     {
@@ -425,7 +443,9 @@
         "reviewed_pdf_pages": [
           55,
           60
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       }
     },
     {
@@ -465,7 +485,9 @@
         "reviewed_pdf_pages": [
           61,
           64
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       }
     },
     {
@@ -504,7 +526,9 @@
         "reviewed_pdf_pages": [
           65,
           70
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       }
     },
     {
@@ -542,7 +566,9 @@
         "reviewed_pdf_pages": [
           71,
           73
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       }
     },
     {
@@ -582,7 +608,9 @@
         "reviewed_pdf_pages": [
           74,
           88
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       }
     },
     {
@@ -621,7 +649,9 @@
         "reviewed_pdf_pages": [
           89,
           92
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       }
     },
     {
@@ -663,7 +693,9 @@
         "reviewed_pdf_pages": [
           93,
           95
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       }
     },
     {
@@ -702,7 +734,9 @@
         "reviewed_pdf_pages": [
           96,
           98
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "NO_EXPLICIT_DATE_FOUND_IN_REVIEWED_CHAPTER"
       }
     },
     {
@@ -741,7 +775,9 @@
         "reviewed_pdf_pages": [
           99,
           102
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       }
     },
     {
@@ -784,7 +820,9 @@
         "reviewed_pdf_pages": [
           103,
           108
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       }
     },
     {
@@ -825,7 +863,9 @@
         "reviewed_pdf_pages": [
           109,
           112
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       }
     },
     {
@@ -861,7 +901,9 @@
         "reviewed_pdf_pages": [
           113,
           114
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "NO_EXPLICIT_DATE_FOUND_IN_REVIEWED_CHAPTER"
       }
     },
     {
@@ -901,7 +943,9 @@
         "reviewed_pdf_pages": [
           115,
           118
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       }
     },
     {
@@ -941,7 +985,9 @@
         "reviewed_pdf_pages": [
           119,
           122
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       }
     },
     {
@@ -978,7 +1024,9 @@
         "reviewed_pdf_pages": [
           123,
           126
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       }
     },
     {
@@ -1016,7 +1064,9 @@
         "reviewed_pdf_pages": [
           127,
           129
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Ciało pamięta"
     },
@@ -1058,7 +1108,9 @@
         "reviewed_pdf_pages": [
           130,
           135
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Śmierć jest łatwa"
     },
@@ -1100,7 +1152,9 @@
         "reviewed_pdf_pages": [
           136,
           139
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Nadzieja to dziwka"
     },
@@ -1141,7 +1195,9 @@
         "reviewed_pdf_pages": [
           140,
           143
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Nie ma nic bardziej okrutnego niż nadzieja"
     },
@@ -1185,7 +1241,9 @@
         "reviewed_pdf_pages": [
           144,
           148
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       }
     },
     {
@@ -1222,7 +1280,9 @@
         "reviewed_pdf_pages": [
           149,
           152
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "System nie został stworzony, by znaleźć prawdę"
     },
@@ -1266,7 +1326,9 @@
         "reviewed_pdf_pages": [
           153,
           155
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Kiedy system postanowi cię zniszczyć"
     },
@@ -1309,7 +1371,9 @@
         "reviewed_pdf_pages": [
           156,
           162
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Biurokracja to gigantyczny mechanizm"
     },
@@ -1352,7 +1416,9 @@
         "reviewed_pdf_pages": [
           163,
           166
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Instytucje są jak ludzie"
     },
@@ -1394,7 +1460,9 @@
         "reviewed_pdf_pages": [
           167,
           171
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Samotność jest w porządku, dopóki jest twoim wyborem"
     },
@@ -1442,7 +1510,9 @@
         "reviewed_pdf_pages": [
           172,
           177
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Sztuka rodzi się z cierpienia"
     },
@@ -1487,7 +1557,9 @@
         "reviewed_pdf_pages": [
           178,
           182
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Zemsta jest daniem, które najlepiej smakuje na zimno"
     },
@@ -1528,7 +1600,9 @@
         "reviewed_pdf_pages": [
           183,
           186
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Sprawiedliwość jest ślepa"
     },
@@ -1568,7 +1642,9 @@
         "reviewed_pdf_pages": [
           187,
           188
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Ból jest jak tatuaż"
     },
@@ -1611,7 +1687,9 @@
         "reviewed_pdf_pages": [
           189,
           191
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Podróż tysiąca mil zaczyna się od jednego kroku"
     },
@@ -1652,7 +1730,9 @@
         "reviewed_pdf_pages": [
           192,
           195
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Szekspir się mylił"
     },
@@ -1698,7 +1778,9 @@
         "reviewed_pdf_pages": [
           196,
           201
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Dzieci są jak gąbki",
       "act_transition_pages_pdf": [
@@ -1742,7 +1824,9 @@
         "reviewed_pdf_pages": [
           203,
           205
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Kto walczy z potworami"
     },
@@ -1784,7 +1868,9 @@
         "reviewed_pdf_pages": [
           206,
           210
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "System miał mi pomóc"
     },
@@ -1826,7 +1912,9 @@
         "reviewed_pdf_pages": [
           211,
           214
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Czasem pomoc przychodzi z najbardziej nieoczekiwanych stron"
     },
@@ -1868,7 +1956,9 @@
         "reviewed_pdf_pages": [
           215,
           217
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Piekło jest puste"
     },
@@ -1912,7 +2002,9 @@
         "reviewed_pdf_pages": [
           218,
           219
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Pamięć jest zdradliwa"
     },
@@ -1952,7 +2044,9 @@
         "reviewed_pdf_pages": [
           220,
           221
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Wspomnienia to jedyny raj"
     },
@@ -1993,7 +2087,9 @@
         "reviewed_pdf_pages": [
           222,
           223
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Dzieci widzą duchy"
     },
@@ -2034,7 +2130,9 @@
         "reviewed_pdf_pages": [
           224,
           226
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Artysta jest kłamcą"
     },
@@ -2076,7 +2174,9 @@
         "reviewed_pdf_pages": [
           227,
           229
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "W czasach powszechnego zakłamania"
     },
@@ -2118,7 +2218,9 @@
         "reviewed_pdf_pages": [
           230,
           232
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Telewizja to guma do żucia dla oczu"
     },
@@ -2158,7 +2260,9 @@
         "reviewed_pdf_pages": [
           233,
           235
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Kto kontroluje przeszłość"
     },
@@ -2205,7 +2309,9 @@
         "reviewed_pdf_pages": [
           236,
           241
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Wojna nie rozstrzyga, kto ma rację"
     },
@@ -2247,7 +2353,9 @@
         "reviewed_pdf_pages": [
           242,
           244
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Problemy są jak hydra"
     },
@@ -2290,7 +2398,9 @@
         "reviewed_pdf_pages": [
           245,
           248
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Papier przyjmie wszystko"
     },
@@ -2331,7 +2441,9 @@
         "reviewed_pdf_pages": [
           249,
           252
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Myślisz, że tytuł Człowieka Roku coś znaczy"
     },
@@ -2372,7 +2484,9 @@
         "reviewed_pdf_pages": [
           253,
           255
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Najgorsze więzienia nie mają krat"
     },
@@ -2417,7 +2531,9 @@
         "reviewed_pdf_pages": [
           256,
           258
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Orwell pisał, że kto kontroluje teraźniejszość"
     },
@@ -2459,7 +2575,9 @@
         "reviewed_pdf_pages": [
           259,
           261
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Największym zwycięstwem diabła"
     },
@@ -2503,7 +2621,9 @@
         "reviewed_pdf_pages": [
           262,
           266
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Samochód, który stał się więźniem"
     },
@@ -2540,7 +2660,9 @@
         "reviewed_pdf_pages": [
           267,
           268
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Archiwum utraconego życia"
     },
@@ -2582,7 +2704,9 @@
         "reviewed_pdf_pages": [
           269,
           271
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Sto metrów od piekła",
       "act_transition_pages_pdf": [
@@ -2624,7 +2748,9 @@
         "reviewed_pdf_pages": [
           273,
           275
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "W pokoju dla ducha"
     },
@@ -2668,7 +2794,9 @@
         "reviewed_pdf_pages": [
           276,
           278
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Przyjaciel, który też traci dostęp"
     },
@@ -2709,7 +2837,9 @@
         "reviewed_pdf_pages": [
           279,
           281
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Prawda jest tym, co mówią biegli"
     },
@@ -2750,7 +2880,9 @@
         "reviewed_pdf_pages": [
           282,
           284
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Po wysłuchaniu taśmy z OZSS"
     },
@@ -2793,7 +2925,9 @@
         "reviewed_pdf_pages": [
           285,
           287
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "W pokoju dla ducha"
     },
@@ -2837,7 +2971,9 @@
         "reviewed_pdf_pages": [
           288,
           290
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Koniec"
     },
@@ -2878,7 +3014,9 @@
         "reviewed_pdf_pages": [
           291,
           293
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "W piekle normalności"
     },
@@ -2918,7 +3056,9 @@
         "reviewed_pdf_pages": [
           294,
           300
-        ]
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Zostały mi słowa"
     },
