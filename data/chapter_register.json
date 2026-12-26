@@ -2478,16 +2478,34 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W lipcu 2025, podczas rozprawy dotyczącej wydania Jeepa, Andrzej staje przed sędzią z Bartkiem. Weronika i jej prawnik Wojciech odpowiadają na pytania o miejsce przechowywania samochodu i powody, dla których nie został zwrócony mimo wcześniejszego rozstrzygnięcia. Weronika mówi, że pojazd czeka na naprawę i znajduje się na strzeżonym parkingu, ale nie zna dokładnej lokalizacji; wskazuje, że zajmuje się nim znajomy określany jako Łukasz oraz mechanicy. Powołuje się również na zakaz zbliżania i obawę przed pojawieniem się Andrzeja. Narrator interpretuje te odpowiedzi jako unikanie wykonania wcześniejszego orzeczenia, ale rozdział nie przedstawia niezależnej kontroli miejsca pobytu auta ani dokumentacji napraw.",
+      "characters": [
+        "Andrzej",
+        "Bartek — prawnik Andrzeja",
+        "Weronika",
+        "Wojciech — prawnik Weroniki",
+        "sędzia",
+        "Łukasz — osoba wskazana przez Weronikę jako zajmująca się samochodem; tożsamość i rola nieustalone",
+        "mechanicy (zbiorowo)"
+      ],
+      "dates": [
+        "lipiec 2025 — dokładny dzień rozprawy niepodany",
+        "maj 2024 — wcześniejsze rozstrzygnięcie o przywróceniu Andrzejowi posiadania Jeepa (data miesiąca przywołana w narracji)"
+      ],
+      "locations": [
+        "Cieszyn — sąd, sala rozpraw; nazwa jednostki sądu niepowtórzona w rozdziale"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          262,
+          266
+        ]
+      },
+      "opening_marker": "Samochód, który stał się więźniem"
     },
     {
       "id": "AND-CH61",
@@ -2504,16 +2522,27 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Latem 2025, około trzeciej nad ranem, Andrzej nie może zasnąć w pokoju Fundacji „Anielski Młyn”. Otwiera folder „ZUZIA” z wieloletnim archiwum fotografii córki — od narodzin po ostatnie wspólne zdjęcia. Przeglądanie obrazów prowadzi go do płaczu i uświadomienia sobie, jak wiele z życia dziecka przegapił. Rozdział pozostaje wewnętrzną sceną pamięci i żalu narratora; nie wprowadza innych postaci obecnych w miejscu akcji.",
+      "characters": [
+        "Andrzej"
+      ],
+      "dates": [
+        "lato 2025 — około godziny 3:00; dokładna data niepodana"
+      ],
+      "locations": [
+        "Cieszyn — Fundacja „Anielski Młyn”, pokój Andrzeja"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          267,
+          268
+        ]
+      },
+      "opening_marker": "Archiwum utraconego życia"
     },
     {
       "id": "AND-CH62",
@@ -2525,21 +2554,40 @@
       "source_file": "Czlowiek_roku_ebook 14Final.pdf",
       "source_pages_pdf": {
         "start": 269,
-        "end": 272
+        "end": 271
       },
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W czerwcu 2025, w dniu zakończenia roku szkolnego, Andrzej stoi około stu metrów od szkoły podstawowej w Cieszynie, po drugiej stronie ulicy, obawiając się naruszenia zakazu zbliżania. Obserwuje przez teleobiektyw Zuzię w białej sukience, stojącą obok Weroniki i Dawida z odebranym świadectwem. Gdy dziewczynka podnosi wzrok, Andrzej dostrzega gest, który interpretuje jako możliwe rozpoznanie lub próbę przywitania; sam przyznaje, że mógł to być jedynie efekt światła i własnego pragnienia. Dawid zauważa kierunek jej spojrzenia, odwraca ją i zasłania własnym ciałem. Andrzej opuszcza aparat i odchodzi, nie podejmując kontaktu. Wszystkie odczytania spojrzeń i intencji są subiektywną percepcją narratora.",
+      "characters": [
+        "Andrzej",
+        "Zuzia",
+        "Weronika",
+        "Dawid",
+        "uczniowie i rodzice obecni na zakończeniu roku szkolnego (zbiorowo)"
+      ],
+      "dates": [
+        "czerwiec 2025 — zakończenie roku szkolnego; dokładny dzień niepodany"
+      ],
+      "locations": [
+        "Cieszyn — szkoła podstawowa, nazwa niepodana",
+        "Cieszyn — ulica po przeciwnej stronie szkoły, miejsce obserwacji około 100 metrów od wejścia"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          269,
+          271
+        ]
+      },
+      "opening_marker": "Sto metrów od piekła",
+      "act_transition_pages_pdf": [
+        272
+      ]
     },
     {
       "id": "AND-CH63",
@@ -2556,16 +2604,29 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Jesienią 2025, po ponad roku pobytu w Fundacji „Anielski Młyn”, Andrzej wynajmuje trzypokojowe mieszkanie na nowym osiedlu na obrzeżach miasta. Sam skręca małe biurko i urządza osobny pokój dla Zuzi: ustawia łóżko, szafę i pościel w motyle, choć córka nie ma do niego przychodzić. Wciąż czeka na opinię biegłych z OZSS, którą postrzega jako ostatnią szansę na zmianę sytuacji rodzinnej. Rozdział kończy się jego wyjściem na badanie. Przekonanie Andrzeja, że opinia potwierdzi jego wersję wydarzeń, jest jego nadzieją, a nie wynikiem badania.",
+      "characters": [
+        "Andrzej"
+      ],
+      "dates": [
+        "jesień 2025 — wynajęcie mieszkania i przygotowanie pokoju; dzień badania niepodany"
+      ],
+      "locations": [
+        "Cieszyn — nowe osiedle na obrzeżach miasta, wynajęte trzypokojowe mieszkanie; nazwa osiedla i adres niepodane",
+        "Cieszyn — Fundacja „Anielski Młyn” (miejsce wcześniejszego pobytu, wspomniane w rozdziale)",
+        "miejsce badania OZSS — lokalizacja niepodana"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          273,
+          275
+        ]
+      },
+      "opening_marker": "W pokoju dla ducha"
     },
     {
       "id": "AND-CH64",
@@ -2582,16 +2643,34 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W lipcu 2025 Marcin, ojciec chrzestny Zuzi i przyjaciel Andrzeja, przyjeżdża do Cieszyna z zamiarem zobaczenia dziewczynki z okazji jej urodzin przypadających 7 lipca. Kupuje jej dużą lalkę i jedzie pod blok, w którym mieszka z Weroniką i Dawidem. Dzwoni do Weroniki z nowego numeru, proponuje krótkie spotkanie lub pozostawienie prezentu pod drzwiami, lecz słyszy, że ma natychmiast odejść, inaczej zostanie wezwana policja i oskarżony o nękanie. Weronika mówi, że jako osoba stojąca po stronie Andrzeja jest jej wrogiem i nie ma prawa widywać „jej córki”. Marcin opowiada o tej rozmowie Andrzejowi podczas spotkania w restauracji przy cieszyńskim Rynku. Jego relacja jest świadectwem rozmowy telefonicznej, nie bezpośrednio niezależnie zweryfikowanym zapisem.",
+      "characters": [
+        "Andrzej",
+        "Marcin — ojciec chrzestny Zuzi i przyjaciel Andrzeja",
+        "Weronika",
+        "Zuzia",
+        "Dawid (wspomniany jako domownik)"
+      ],
+      "dates": [
+        "lipiec 2025 — spotkanie Marcina i Andrzeja",
+        "7 lipca — urodziny Zuzi; rok 2025 wynika z daty rozdziału i chronologii"
+      ],
+      "locations": [
+        "Cieszyn — restauracja przy Rynku, nazwa niepodana",
+        "Cieszyn — blok mieszkalny, w którym mieszkają Weronika, Zuzia i Dawid; adres niepodany",
+        "Cieszyn — pokój Andrzeja w Fundacji „Anielski Młyn” (miejsce odebranego telefonu od Marcina)"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          276,
+          278
+        ]
+      },
+      "opening_marker": "Przyjaciel, który też traci dostęp"
     },
     {
       "id": "AND-CH65",
@@ -5028,6 +5107,15 @@
             "AND-CH42"
           ],
           "classification": "act_separator_not_part_of_chapter_body"
+        },
+        {
+          "pdf_page": 272,
+          "title": "AKT IV — KONIEC ŚWIATŁA",
+          "between_chapters": [
+            "AND-CH62",
+            "AND-CH63"
+          ],
+          "classification": "act_separator_not_part_of_chapter_body"
         }
       ]
     },
@@ -5039,7 +5127,7 @@
   },
   "review_progress": {
     "andrzej": {
-      "chapters_reviewed": 59,
+      "chapters_reviewed": 64,
       "chapters_total": 70
     },
     "weronika": {
