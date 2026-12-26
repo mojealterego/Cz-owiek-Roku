@@ -2687,16 +2687,31 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W październiku 2025 Andrzej przyjeżdża na badanie w Opiniodawczym Zespole Sądowych Specjalistów (OZSS). Pracownik sądowy prowadzi go do małego pomieszczenia bez okien i zamyka drzwi na klucz. Gdy Andrzej protestuje, słyszy, że jest to procedura bezpieczeństwa wynikająca z sądowego zakazu zbliżania się, ponieważ jego córka przebywa w tym samym obiekcie. Narrator interpretuje zamknięcie jako potraktowanie go jak zagrożenia. W sąsiednim pomieszczeniu psycholog rozpoczyna rozmowę z Zuzią; Andrzej nie uczestniczy w badaniu córki i nie widzi jego przebiegu, lecz słyszy, że rozmowa trwa. Rozdział opisuje głównie jego oczekiwanie i reakcję na procedurę.",
+      "characters": [
+        "Andrzej",
+        "pracownik sądowy (bez imienia)",
+        "psycholog (kobieta, bez imienia)",
+        "Zuzia"
+      ],
+      "dates": [
+        "październik 2025 — badanie OZSS; dokładny dzień niepodany"
+      ],
+      "locations": [
+        "placówka OZSS — korytarz i pomieszczenie oczekiwania bez okien; miejscowość i adres niepodane",
+        "pomieszczenie badania Zuzi w tej samej placówce"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          279,
+          281
+        ]
+      },
+      "opening_marker": "Prawda jest tym, co mówią biegli"
     },
     {
       "id": "AND-CH66",
@@ -2713,16 +2728,31 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Jesienią 2025 Andrzej wraca do badania OZSS poprzez później otrzymany stenogram lub nagranie rozmowy psycholożki z Zuzią; sam nie rozstrzyga, który z tych nośników otrzymał. W przytoczonej rozmowie dziewczynka początkowo mówi swobodnie o matce, chomiku i rybkach, lecz przy pytaniach o ojca zaczyna się jąkać i płakać. Mówi, że nie chce kontaktu, że ojciec szarpał matkę i że bała się go w szkole; następnie przyznaje, że części zdarzeń nie pamięta, a informacje o nich ma od matki. Wspomina również pozytywne wspomnienia fotografa-ojca i wcześniejszą bliskość. Andrzej odczytuje stenogram jako dowód przejęcia przez dziecko języka dorosłego konfliktu. Rozdział zawiera jego interpretację materiału, nie niezależny opis badania ani pełny protokół specjalistyczny.",
+      "characters": [
+        "Andrzej",
+        "Zuzia",
+        "psycholog prowadząca badanie (kobieta, bez imienia)",
+        "Weronika (wypowiedzi i informacje przypisywane matce)"
+      ],
+      "dates": [
+        "jesień 2025 — po badaniu OZSS; dokładny dzień otrzymania stenogramu/nagrania niepodany"
+      ],
+      "locations": [
+        "placówka OZSS — pokój badania dziecka (wspomniany w odtworzonej rozmowie)",
+        "miejsce późniejszego odsłuchania/lektury przez Andrzeja — nieokreślone"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          282,
+          284
+        ]
+      },
+      "opening_marker": "Po wysłuchaniu taśmy z OZSS"
     },
     {
       "id": "AND-CH67",
@@ -2739,16 +2769,33 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W październiku 2025 Andrzej czyta otrzymaną opinię OZSS w swoim nowym, wynajętym mieszkaniu. Według fragmentów dokumentu przytoczonych w rozdziale wypowiedź Zuzi o szarpaniu matki uznano za mało wiarygodną z powodu braku szczegółów i wskazano na prawdopodobne oddziaływanie matki; opinia ma również opisywać dewaluację ojca i przekazywanie dziecku informacji o sprawach sądowych niedostosowanych do wieku. Rekomendacja przytoczona przez Andrzeja przewiduje stopniowe wprowadzanie kontaktów w specjalistycznym ośrodku pod nadzorem psychologa, pod warunkiem zniesienia zakazu zbliżania. Andrzej zapisuje wskazaną w załączniku cenę godziny spotkania: 262,85 zł, płatną z góry także wtedy, gdy dziecko nie pojawi się na spotkaniu. Rejestr odnotowuje treść opinii tak, jak cytuje ją narrator; pełnego dokumentu OZSS nie ma w tym źródle.",
+      "characters": [
+        "Andrzej",
+        "Zuzia (małoletnia opisywana w opinii)",
+        "Weronika (matka; osoba, której wpływ omawia przytoczona opinia)",
+        "biegli OZSS (autorzy opinii, bez nazwisk)",
+        "psycholog/nadzorujący specjalista (rola w proponowanych kontaktach)"
+      ],
+      "dates": [
+        "październik 2025 — lektura opinii; dzień niepodany",
+        "badanie OZSS — wcześniej w październiku 2025, dokładna data niepodana"
+      ],
+      "locations": [
+        "nowe, wynajęte mieszkanie Andrzeja — miejscowość i adres niepodane",
+        "specjalistyczny ośrodek kontaktów — lokalizacja niepodana, wskazany jako miejsce proponowanych spotkań"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          285,
+          287
+        ]
+      },
+      "opening_marker": "W pokoju dla ducha"
     },
     {
       "id": "AND-CH68",
@@ -2765,16 +2812,34 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W październiku 2025 Andrzej czeka w nowym mieszkaniu na decyzję Sądu Apelacyjnego w sprawie uchylenia zakazu zbliżania. Jego prawnik Przemysław dzwoni i informuje, że apelację oddalono. Czyta Andrzejowi fragmenty uzasadnienia, które mają wskazywać m.in. na rzekome śledzenie i nagrywanie Weroniki, urządzenie szpiegujące w jej samochodzie, wulgarne wpisy w mediach społecznościowych oraz groźby i próby samobójcze. Andrzej zaprzecza tym zarzutom i interpretuje decyzję jako wykorzystanie jego postów oraz wcześniejszych zgłoszeń przeciwko niemu. Rozdział kończy się utrzymaniem zakazu i rozłączeniem z prawnikiem. Treść orzeczenia i przytoczone zarzuty pochodzą z telefonicznej relacji Przemysława i nie są w tym rozdziale niezależnie weryfikowane przez kopię uzasadnienia.",
+      "characters": [
+        "Andrzej",
+        "Przemysław — prawnik Andrzeja",
+        "Weronika (wnioskodawczyni, w uzasadnieniu określona jako strona)",
+        "Sąd Apelacyjny — instytucja podejmująca decyzję",
+        "anonimowi/nieokreśleni świadkowie (wspomniani w przytaczanym uzasadnieniu)"
+      ],
+      "dates": [
+        "październik 2025 — telefon o oddaleniu apelacji; dokładny dzień niepodany",
+        "marzec 2024 — początek rzekomej inwigilacji według cytowanego uzasadnienia; data przytoczona jako treść zarzutu"
+      ],
+      "locations": [
+        "nowe, wynajęte mieszkanie Andrzeja — miejsce odbioru telefonu; miasto i adres niepodane",
+        "Sąd Apelacyjny — miejsce wydania decyzji; właściwy sąd i miejscowość nieokreślone",
+        "Cieszyn — Komenda Powiatowa Policji, wskazana w cytowanej rozmowie jako miejsce przechowywania rzekomych nagrań"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          288,
+          290
+        ]
+      },
+      "opening_marker": "Koniec"
     },
     {
       "id": "AND-CH69",
@@ -2791,16 +2856,31 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Po telefonie prawnika o oddaleniu apelacji Andrzej opisuje załamanie psychiczne i bezsenność w nowym, pustym mieszkaniu. W kolejnej scenie rozmawia z psychiatrą, któremu opowiada historię rozpadu życia rodzinnego i postępowania sądowego; lekarz odpowiada, że żaden lek nie zastąpi odzyskania relacji z córką, używając metafory drzwi strzeżonych przez żonę. Następnie Andrzej siedzi samotnie na ławce przy placu zabaw, obserwuje rodziców z dziećmi i wraca do mieszkania, ponieważ widok zwyczajnych rodzin potęguje jego poczucie wykluczenia. Rozdział przedstawia stan i doświadczenia narratora; nie podaje diagnozy klinicznej ani nazwy gabinetu psychiatrycznego.",
+      "characters": [
+        "Andrzej",
+        "psychiatra (mężczyzna po sześćdziesiątce, bez imienia)",
+        "rodzice i dzieci na placu zabaw (zbiorowo)"
+      ],
+      "dates": [
+        "październik 2025 — po telefonie o oddaleniu apelacji; dokładny dzień wizyty u psychiatry i sceny na placu zabaw niepodany"
+      ],
+      "locations": [
+        "nowe, wynajęte mieszkanie Andrzeja — lokalizacja niepodana",
+        "gabinet psychiatryczny — miasto i adres niepodane",
+        "plac zabaw i ławka w przestrzeni publicznej — miasto i nazwa miejsca niepodane"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          291,
+          293
+        ]
+      },
+      "opening_marker": "W piekle normalności"
     },
     {
       "id": "AND-CH70",
@@ -2817,16 +2897,30 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W październiku 2025, nocą w nowym mieszkaniu, Andrzej pisze list do Zuzi, ponieważ uważa, że pozostały mu już tylko słowa. Kieruje go do córki z myślą, że być może przeczyta go dopiero za wiele lat. W liście wspomina jej dzieciństwo, wspólne chwile i własną pracę fotografa, wyraża bezwarunkową miłość oraz tęsknotę, a jednocześnie deklaruje, że nie chce przedstawiać matki jako złoczyńcy i chciałby, aby rodzina znalazła drogę do porozumienia. Tekst rozszerza osobiste wyznanie o refleksję nad prawem dziecka do relacji z obojgiem rodziców i nad doświadczeniami innych ojców. Rozdział kończy się podpisem „Twój Tata”; list jest autorskim dokumentem wewnątrz narracji powieści, nie osobnym rozdziałem dodatku.",
+      "characters": [
+        "Andrzej — autor listu i narrator",
+        "Zuzia — adresatka listu",
+        "Weronika — matka, wspomniana w liście"
+      ],
+      "dates": [
+        "październik 2025 — noc pisania listu; dokładny dzień niepodany",
+        "przyszłość — autor wyobraża sobie, że córka może przeczytać list za 10–20 lat"
+      ],
+      "locations": [
+        "nowe, wynajęte mieszkanie Andrzeja — pokój/biurko i sąsiadujący, przygotowany pokój Zuzi; miasto i adres niepodane"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          294,
+          300
+        ]
+      },
+      "opening_marker": "Zostały mi słowa"
     },
     {
       "id": "WER-CH01",
@@ -5127,8 +5221,10 @@
   },
   "review_progress": {
     "andrzej": {
-      "chapters_reviewed": 64,
-      "chapters_total": 70
+      "chapters_reviewed": 70,
+      "chapters_total": 70,
+      "completed_source_chapters": 70,
+      "total_source_chapters": 70
     },
     "weronika": {
       "chapters_reviewed": 0,
