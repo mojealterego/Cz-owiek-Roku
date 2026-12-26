@@ -1845,16 +1845,32 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W lipcu 2024 Andrzej siedzi na patio restauracji „Arkady” przy cieszyńskim Rynku, czytając książkę i pijąc piwo bezalkoholowe. Weronika pojawia się z dwoma policjantami i publicznie zarzuca mu nachodzenie jej, domagając się również usunięcia swoich zdjęć z jego portfolio. Funkcjonariusz przypomina, że restauracja jest miejscem publicznym i Andrzej ma prawo w niej przebywać; następnie odprowadza Weronikę. Andrzej zamawia rachunek i zachowuje paragon, traktując go jako dowód miejsca i zakupu napoju bezalkoholowego. Incydent przedstawiony jest z jego perspektywy.",
+      "characters": [
+        "Andrzej",
+        "Weronika",
+        "dwaj policjanci",
+        "kelner",
+        "goście restauracji (zbiorowo)"
+      ],
+      "dates": [
+        "lipiec 2024 — dokładny dzień niepodany"
+      ],
+      "locations": [
+        "Cieszyn — patio restauracji „Arkady” przy Rynku",
+        "Cieszyn — Rynek i okolice kościoła św. Marii Magdaleny"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          215,
+          217
+        ]
+      },
+      "opening_marker": "Piekło jest puste"
     },
     {
       "id": "AND-CH46",
@@ -1871,16 +1887,34 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W lipcu 2024 znajomy Andrzeja, pracujący jako kelner w jednej z restauracji przy cieszyńskim Rynku, opowiada mu o zdarzeniu, które — według kelnera — widział kilka dni po awanturze w restauracji „Arkady”. W relacji świadka Weronika i Dawid siedzą przy stoliku, okazują sobie bliskość i piją alkohol, a Zuzia próbuje zwrócić na siebie uwagę matki. Dawid odsyła dziewczynkę z telefonem na podłogę obok filaru. Kelner opowiada też o późniejszym widoku Zuzi i Lary ubranych podobnie. Andrzej nie uczestniczył w opisywanych zdarzeniach; streszczenie zachowuje ich status jako relacji przekazanej mu przez kelnera.",
+      "characters": [
+        "Andrzej (odbiorca relacji)",
+        "kelner — znajomy Andrzeja i świadek",
+        "Weronika",
+        "Dawid",
+        "Zuzia",
+        "Lara"
+      ],
+      "dates": [
+        "lipiec 2024 — rozmowa z kelnerem; opisywane zdarzenie kilka dni po incydencie w „Arkadach”; drugi widok dzieci następnego dnia, bez dokładnych dat"
+      ],
+      "locations": [
+        "Cieszyn — brama, w której kelner opowiada Andrzejowi o zdarzeniu",
+        "Cieszyn — restauracja przy Rynku (nazwa niepodana), stolik na zewnątrz",
+        "okolice tej samej restauracji — miejsce późniejszego widoku Zuzi i Lary (dokładne miejsce nieokreślone)"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          218,
+          219
+        ]
+      },
+      "opening_marker": "Pamięć jest zdradliwa"
     },
     {
       "id": "AND-CH47",
@@ -1897,16 +1931,30 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Latem 2024 rozdział przedstawia noc z perspektywy Zuzi w jej nowym pokoju w mieszkaniu Dawida. Dziewczynka udaje, że śpi, słuchając głosów dorosłych dobiegających z salonu. Pod poduszką przechowuje zniszczony breloczek w kształcie aparatu fotograficznego, pamiątkę od ojca, którą potajemnie ogląda. Gdy słyszy kroki na korytarzu, chowa breloczek i udaje sen. Scena jest narracyjnie przedstawiona jako doświadczenie dziecka; nie jest opisana jako bezpośrednio zaobserwowana przez Andrzeja.",
+      "characters": [
+        "Zuzia",
+        "Weronika",
+        "Dawid",
+        "nieokreśleni dorośli w mieszkaniu (głosy zza drzwi)"
+      ],
+      "dates": [
+        "lato 2024 — noc; dokładna data niepodana"
+      ],
+      "locations": [
+        "Cieszyn — pokój Zuzi w mieszkaniu Dawida (adres niepodany)"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          220,
+          221
+        ]
+      },
+      "opening_marker": "Wspomnienia to jedyny raj"
     },
     {
       "id": "AND-CH48",
@@ -1923,16 +1971,31 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Tej samej nocy Zuzia budzi się spragniona i słyszy głośną muzykę oraz śmiech z salonu. Idąc po wodę, zagląda do pokoju i widzi matkę, Dawida oraz nieznanego mężczyznę i kobietę przy stole, na którym leżą woreczki z białą substancją. Rozdział sugeruje używanie narkotyków przez Dawida, ale nie podaje niezależnego potwierdzenia zdarzenia. Weronika zauważa córkę, krzyczy na nią i odsyła do pokoju, a następnie zamyka drzwi na klucz od zewnątrz. Zuzia pozostaje sama, przestraszona i ukrywa się pod kołdrą. Scena jest przedstawiona z perspektywy dziecka, nie jako obserwacja Andrzeja.",
+      "characters": [
+        "Zuzia",
+        "Weronika",
+        "Dawid",
+        "nieznany mężczyzna",
+        "nieznana kobieta"
+      ],
+      "dates": [
+        "lato 2024 — ta sama noc co w rozdziale 47; dokładna data niepodana"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie Dawida, pokój Zuzi, korytarz, kuchnia i salon"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          222,
+          223
+        ]
+      },
+      "opening_marker": "Dzieci widzą duchy"
     },
     {
       "id": "AND-CH49",
@@ -1949,16 +2012,31 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "30 lipca 2024 Andrzej przekracza most na Olzie na czeską stronę, gdzie w niewielkiej galerii prezentuje cykl fotografii „Sceny z życia”. Wernisaż gromadzi kilkunastu czeskich gości, którzy traktują go z szacunkiem jako fotografa; rozmawiają o reportażu, świetle i kompozycji. Andrzej występuje w pożyczonej od Artura koszuli, nie pije trzymanego kieliszka wina i udziela krótkich wywiadów po czesku. Kontrastuje uznanie dla jego pracy po czeskiej stronie z etykietą „sprawcy” i sytuacją rodzinną w Polsce. Nazwa galerii i dokładna miejscowość nie są podane.",
+      "characters": [
+        "Andrzej",
+        "Artur (wspomniany — pożyczył koszulę)",
+        "czescy goście galerii",
+        "starszy czeski dziennikarz"
+      ],
+      "dates": [
+        "30 lipca 2024"
+      ],
+      "locations": [
+        "Cieszyn — most na Olzie i granica polsko-czeska",
+        "czeska strona Cieszyna / okolica przygraniczna — galeria (nazwa, adres i miejscowość niepodane wprost)"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          224,
+          226
+        ]
+      },
+      "opening_marker": "Artysta jest kłamcą"
     },
     {
       "id": "AND-CH50",
@@ -4796,7 +4874,7 @@
   },
   "review_progress": {
     "andrzej": {
-      "chapters_reviewed": 44,
+      "chapters_reviewed": 49,
       "chapters_total": 70
     },
     "weronika": {
