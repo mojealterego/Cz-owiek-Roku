@@ -802,15 +802,30 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "27 marca Andrzej zostaje wyrzucony z mieszkania przy Konopnickiej po telefonie właścicielki, która powtarza zarzuty o bezrobociu, alkoholu i przemocy — przedstawione jako oskarżenia przekazane jej przez Weronikę. Andrzej stoi z walizką i workami na chodniku, po czym dzwoni do Artura. Artur zabiera go do Fundacji „Anielski Młyn” w rejonie Starego Targu, która staje się jego tymczasowym schronieniem.",
+      "characters": [
+        "Andrzej",
+        "Artur",
+        "właścicielka mieszkania",
+        "Weronika",
+        "sąsiadka-obserwatorka"
+      ],
+      "dates": [
+        "27 marca 2024"
+      ],
+      "locations": [
+        "Cieszyn — ul. Konopnickiej, blok i chodnik przed budynkiem",
+        "Cieszyn — okolice Starego Targu, Fundacja „Anielski Młyn”"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          109,
+          112
+        ]
       }
     },
     {
@@ -828,15 +843,25 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
+      "summary": "W pokoju Fundacji „Anielski Młyn” Andrzej ogląda nagranie Zuzi, na którym córka mówi o miłości do ojca i chce z nim przebywać. Kontrastuje to z dokumentem MOPS oznaczającym go jako „sprawcę”. Rozdział pokazuje jego próbę pogodzenia urzędowej etykiety z pamięcią wcześniejszej relacji z córką.",
+      "characters": [
+        "Andrzej",
+        "Zuzia",
+        "Magdalena z MOPS-u (wskazana na skierowaniu)"
+      ],
       "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "locations": [
+        "Cieszyn — Fundacja „Anielski Młyn”, pokój Andrzeja"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          113,
+          114
+        ]
       }
     },
     {
@@ -854,15 +879,29 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W Fundacji Andrzej odbiera telefon od Marcina, ojca chrzestnego Zuzi. Marcin nie może skontaktować się z Weroniką i chciał przekazać Zuzi wielkanocny upominek; Andrzej potwierdza, że jego i innych bliskich również odcięto od kontaktu. Rozmowa ujawnia, że izolacja dotyczy nie tylko ojca, ale też rodziców chrzestnych i dawnych przyjaciół rodziny.",
+      "characters": [
+        "Andrzej",
+        "Marcin",
+        "Weronika",
+        "Zuzia",
+        "Iza"
+      ],
+      "dates": [
+        "marzec 2024 — przed Wielkanocą"
+      ],
+      "locations": [
+        "Cieszyn — Fundacja „Anielski Młyn”"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          115,
+          118
+        ]
       }
     },
     {
@@ -880,15 +919,29 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W Wielką Sobotę 2024 Andrzej przygotowuje dla Zuzi czekoladowego zajączka, ale z powodu zakazu zbliżania i ryzyka kolejnej konfrontacji prosi Artura o dostarczenie paczki. Artur jedzie do hostelu „Być Razem”, gdzie Weronika początkowo odmawia przyjęcia prezentu. Pracownica hostelu interweniuje i paczka zostaje przekazana przez okienko; rozdział kończy się przyjęciem upominku przez Weronikę bez bezpośredniego kontaktu ojca z córką.",
+      "characters": [
+        "Andrzej",
+        "Artur",
+        "Weronika",
+        "pracownica hostelu"
+      ],
+      "dates": [
+        "Wielka Sobota 2024 — data dzienna niepodana w treści rozdziału"
+      ],
+      "locations": [
+        "Cieszyn — Fundacja „Anielski Młyn”",
+        "Cieszyn — Hostel „Być Razem”"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          119,
+          122
+        ]
       }
     },
     {
@@ -906,15 +959,26 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W wielkanocną noc Andrzej pogrążony jest w apatii w pokoju Fundacji „Anielski Młyn”. Artur odwiedza go, zachęca do pisania i zostawia nowy zeszyt, proponując, by narrator zapisywał wspomnienia, myśli i doświadczenia zamiast pogrążać się w milczeniu. Rozdział ustanawia pisanie jako możliwy sposób przetrwania i źródło dalszej narracji pamiętnikarskiej.",
+      "characters": [
+        "Andrzej",
+        "Artur"
+      ],
+      "dates": [
+        "noc Wielkanocy 2024 — dokładna data dzienna niepodana"
+      ],
+      "locations": [
+        "Cieszyn — Fundacja „Anielski Młyn”, pokój Andrzeja"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          123,
+          126
+        ]
       }
     },
     {
@@ -4392,7 +4456,7 @@
   },
   "review_progress": {
     "andrzej": {
-      "chapters_reviewed": 19,
+      "chapters_reviewed": 24,
       "chapters_total": 70
     },
     "weronika": {
