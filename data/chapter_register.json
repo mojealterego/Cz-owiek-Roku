@@ -600,15 +600,28 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Po nocnej interwencji służb Andrzej zostaje sam w mieszkaniu, które Weronika opuściła z rzeczami. Nad ranem 4 marca policjanci eskortują Weronikę po pozostałe przedmioty; Andrzej pyta o miejsce pobytu córki, a Weronika odpowiada, że zabiera Zuzię do hostelu dla ofiar przemocy. Rozdział kończy się całkowitym odcięciem narratora od dotychczasowego domu i rodziny.",
+      "characters": [
+        "Andrzej",
+        "Weronika",
+        "Zuzia",
+        "dwaj policjanci"
+      ],
+      "dates": [
+        "noc 3/4 marca 2024; 4 marca 2024"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie rodzinne"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          89,
+          92
+        ]
       }
     },
     {
@@ -626,15 +639,31 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Andrzej próbuje telefonicznie skontaktować się z Weroniką, Zuzią i bliskimi, lecz opisuje zablokowane numery. Ostatecznie rozmawia z matką Renatą, która mówi, że wraz z Wiesławem planuje następnego dnia zobaczyć wnuczkę podczas rekolekcji w Cieszynie, choć narrator ostrzega ją przed możliwą konfrontacją. Rozdział buduje napięcie wokół decyzji rodziców i ich potrzeby zobaczenia Zuzi.",
+      "characters": [
+        "Andrzej",
+        "Weronika",
+        "Zuzia",
+        "Renata",
+        "Wiesław",
+        "Marcin"
+      ],
+      "dates": [
+        "marzec 2024 — po wyprowadzce; zapowiedziana wizyta następnego dnia"
+      ],
+      "locations": [
+        "Cieszyn — puste mieszkanie Andrzeja",
+        "Cieszyn — kościół (miejsce planowanej wizyty; parafia niepodana)"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          93,
+          95
+        ]
       }
     },
     {
@@ -652,15 +681,28 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
+      "summary": "Renata i Wiesław przyjeżdżają do Cieszyna, by zobaczyć Zuzię po rekolekcjach przy kościele. Dziewczynka rozpoznaje dziadków i biegnie do nich, lecz Weronika zatrzymuje ją, oskarża dziadków o próbę porwania i wzywa otoczenie do wezwania policji. Zawstydzeni rodzice Andrzeja odchodzą bez spotkania z wnuczką; wydarzenie przedstawione jest w relacji narratora opartej na ich późniejszej opowieści.",
+      "characters": [
+        "Renata",
+        "Wiesław",
+        "Zuzia",
+        "Weronika",
+        "dzieci po rekolekcjach",
+        "rodzice/świadkowie w otoczeniu"
+      ],
       "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "locations": [
+        "Cieszyn — kościół i chodnik przed wejściem"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          96,
+          98
+        ]
       }
     },
     {
@@ -678,15 +720,28 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "21 marca Andrzej idzie do Domu Narodowego w Cieszynie, gdzie Zuzia ma zajęcia plastyczne. Gdy córka na moment reaguje radością na jego widok, Weronika przyciąga ją do siebie, a Dawid konfrontuje Andrzeja i prowokuje go do reakcji. Andrzej wycofuje się, nagrywając dźwięk zapasowym telefonem; obserwuje, że Zuzia wygląda na przestraszoną.",
+      "characters": [
+        "Andrzej",
+        "Zuzia",
+        "Weronika",
+        "Dawid"
+      ],
+      "dates": [
+        "21 marca 2024"
+      ],
+      "locations": [
+        "Cieszyn — Dom Narodowy, korytarz przy sali plastycznej"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          99,
+          102
+        ]
       }
     },
     {
@@ -704,15 +759,32 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Pod koniec marca Andrzej próbuje odebrać Zuzię ze szkoły podstawowej w Cieszynie. Woźny odmawia mu wejścia na polecenie przekazane przez Weronikę, a drzwi uderzają go w nogę; Weronika wyprowadza córkę bocznym wyjściem i odjeżdża. Andrzej przekazuje Zuzi czapkę z Pikachu, po czym rozmawia z dyrektorką i woźnym w gabinecie. Zdarzenie jest przedstawione z perspektywy narratora; dokładna data i nazwa szkoły nie są podane.",
+      "characters": [
+        "Andrzej",
+        "Zuzia",
+        "Weronika",
+        "Artur",
+        "woźny",
+        "dyrektorka"
+      ],
+      "dates": [
+        "koniec marca 2024 — dokładny dzień niepodany"
+      ],
+      "locations": [
+        "Cieszyn — szkoła podstawowa (nazwa niepodana)",
+        "Cieszyn — ulica i wejście do szkoły",
+        "Cieszyn — gabinet dyrektorki"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          103,
+          108
+        ]
       }
     },
     {
@@ -4320,7 +4392,7 @@
   },
   "review_progress": {
     "andrzej": {
-      "chapters_reviewed": 14,
+      "chapters_reviewed": 19,
       "chapters_total": 70
     },
     "weronika": {
