@@ -3924,7 +3924,7 @@
       "campaign_id": "weronika",
       "chapter_number": 21,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -3937,25 +3937,42 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Pod koniec marca 2024, nocą w hostelu „Być Razem” w Cieszynie, Weronika budzi się około trzeciej nad ranem i widzi śpiącą Zuzię. Wyjmuje z książeczki córki ukryty rysunek i potajemnie go rozkłada: przedstawia dom, dwie postacie blisko niego, trzecią odsuniętą dalej oraz ciemną chmurę z deszczem. Nie potrafi ustalić, kogo dziecko narysowało ani czy oddalona postać odchodzi, czy wraca. Składa kartkę i odkłada ją tak, by Zuzia nie zauważyła naruszenia swojej prywatności. Później pracownica nocnego dyżuru pyta przez drzwi, czy wszystko w porządku; Weronika odpowiada, że nie może zasnąć. Nad ranem Zuzia pyta o deszcz, wiosnę i możliwość zabrania rysunku do szkoły, bo boi się, że ktoś będzie się z niego śmiał. Gdy córka pyta, czy matka ma rację, kiedy sama się śmieje, Weronika odpowiada: „Nie zawsze”. Narratorka wraca też do wspomnień gali Człowieka Roku i własnej potrzeby kontrolowania tego, jak jest postrzegana. Całość pozostaje jej subiektywną narracją.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "pracownica nocnego dyżuru hostelu (bez imienia)",
+        "Andrzej (wspominany w retrospekcjach)"
+      ],
+      "dates": [
+        "koniec marca 2024 — noc około 3:00 i poranek; dokładny dzień niepodany"
+      ],
+      "locations": [
+        "Cieszyn — hostel „Być Razem”, pokój Weroniki i Zuzi, korytarz i okolice łazienki",
+        "Cieszyn — ulica widziana z okna hostelu",
+        "Teatr im. Adama Mickiewicza w Cieszynie — gala przywołana we wspomnieniu, nie bieżące miejsce akcji"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          205,
+          214
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Nocne odczytanie rysunku Zuzi"
     },
     {
       "id": "WER-CH22",
       "campaign_id": "weronika",
       "chapter_number": 22,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -3968,25 +3985,48 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Pod koniec marca 2024, przed Wielkanocą, Weronika robi zakupy w Cieszynie: kupuje m.in. barwniki do jajek, pieczywo, mandarynki, czekoladę i klej. Odrzuca próbę kontaktu od osoby z dawnego kręgu rodzinnego i rozmyśla o rodzicach chrzestnych Zuzi — Marcinie i Izie — lecz nie oddzwania. Po odebraniu córki ze szkoły słucha jej opowieści o koleżance Larze i wspomina, że Zuzia pamięta żarty Andrzeja. W hostelu dziewczynka pyta, czy może zadzwonić do ojca; Weronika odkłada decyzję, odpowiadając „zobaczymy”, i zmienia temat na śniadanie. Zuzia przygotowuje papierowego zająca dla Izy i pyta, czy matka przekaże go adresatce. Weronika nie obiecuje doręczenia, ponieważ obawia się kontaktu z osobą, która znała rodzinę sprzed rozstania; pozwala jednak córce wykonać upominek i przechowuje go. Dawid dzwoni i mówi, że nadal pracuje, nie podając pewnej godziny przyjazdu. Rozdział pokazuje napięcie między potrzebą utrzymania przez Zuzię dawnych więzi a próbami Weroniki kontrolowania kontaktów; to jej perspektywa, nie niezależny opis intencji innych osób.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Iza — matka chrzestna Zuzi, wspominana jako adresatka papierowego zająca",
+        "Marcin — ojciec chrzestny Zuzi, wspominany",
+        "Dawid",
+        "Lara (wspominana przez Zuzię)",
+        "koleżanka Zuzi ze szkoły (bez imienia)",
+        "pracownica hostelu (bez imienia)",
+        "Andrzej (wspominany)"
+      ],
+      "dates": [
+        "koniec marca 2024 — przed Wielkanocą; dokładny dzień zakupów i odbioru ze szkoły niepodany"
+      ],
+      "locations": [
+        "Cieszyn — sklep z dekoracjami i artykułami spożywczymi, nazwa niepodana",
+        "Cieszyn — okolice szkoły Zuzi i brama odbioru uczniów; nazwa szkoły niepodana",
+        "Cieszyn — hostel „Być Razem”, pokój Weroniki i Zuzi oraz wspólna kuchnia",
+        "Cieszyn — warsztat Dawida (miejsce, z którego dzwoni; dokładny adres niepodany)"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          215,
+          225
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Wielkanocny zając dla Izy i prośba Zuzi o telefon do taty"
     },
     {
       "id": "WER-CH23",
       "campaign_id": "weronika",
       "chapter_number": 23,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -3999,25 +4039,42 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W Wielką Sobotę, 30 marca 2024, Weronika i Zuzia przygotowują w pokoju hostelu „Być Razem” w Cieszynie koszyczek wielkanocny. Podczas rozmowy Zuzia przypomina, że Andrzej zawsze kupował jej konkretny rodzaj czekoladowego zajączka, którego smak znał i zapamiętywał; Weronika próbuje umniejszyć znaczenie tej pamięci. Później pracownica hostelu informuje, że ktoś przyszedł z paczką dla córki. Jest to Artur, który przynosi przesyłkę od Andrzeja. Weronika początkowo odmawia jej przyjęcia i żąda, by Artur odszedł. Pracownica przypomina jej, że dziecko nie jest winne konfliktowi, i prosi, by przyjęła prezent. Weronika ostatecznie odbiera paczkę przez okienko podawcze, bez bezpośredniego spotkania Zuzi z Arturem. Po powrocie do pokoju mówi córce, że paczka jest od taty. Zuzia ostrożnie ją rozpakowuje i znajduje czekoladowego zajączka tego rodzaju, który lubi; szepcze: „Wiedział”. Weronika pozwala córce cieszyć się prezentem, choć odczuwa jego znaczenie jako przywrócenie obecności ojca w ich pokoju. Rozdział nie przedstawia bezpośredniego kontaktu Andrzeja z córką — paczkę przekazuje Artur.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Artur — dostarcza paczkę od Andrzeja",
+        "Andrzej — nadawca prezentu, nieobecny na miejscu",
+        "pracownica hostelu (bez imienia)",
+        "inna mieszkanka hostelu (pojawia się we wspólnej kuchni)"
+      ],
+      "dates": [
+        "30 marca 2024 — Wielka Sobota"
+      ],
+      "locations": [
+        "Cieszyn — hostel „Być Razem”, pokój Weroniki i Zuzi, korytarz, recepcja/okienko podawcze i wspólna kuchnia"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          226,
+          237
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Wielkanocna paczka Andrzeja i ulubiony czekoladowy zajączek"
     },
     {
       "id": "WER-CH24",
       "campaign_id": "weronika",
       "chapter_number": 24,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -4030,25 +4087,44 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W noc wielkanocną, 31 marca 2024, Weronika siedzi przy stole w pokoju hostelu „Być Razem” i sporządza listę spraw do załatwienia: szkoła, ubrania, telefon, sprawy mieszkaniowe, dokumenty i Zuzia. Córka budzi się i pyta, dlaczego na liście nie ma taty oraz dlaczego może widywać Larę, a nie ojca. Weronika unika odpowiedzi, przyznaje w myślach, że to ona decyduje o możliwości spotkań, a nie Lara. Później rozmawia telefonicznie z Dawidem, który zapowiada, że przyjedzie następnego dnia po pracy, ale nie potrafi określić godziny. Weronika ujawnia, że w środę ma odbyć się mediacja z Andrzejem, lecz świadomie planuje na nią nie iść: chce, by mąż zastał puste krzesło i odczuł jej nieobecność, a sama nie chce konfrontować się z jego reakcją. W kalendarzu zapisuje „Nie idę”. Rozdział kończy się refleksją nad pamięcią Zuzi, której nie da się wykreślić zmianą adresu ani blokadą numeru telefonu. Motywy i oceny są wyznaniem narratorki, nie zewnętrznym opisem mediacji.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Dawid",
+        "Andrzej (wspominany jako druga strona planowanej mediacji)",
+        "pracownica hostelu (pojawia się na korytarzu)"
+      ],
+      "dates": [
+        "31 marca 2024 — noc wielkanocna",
+        "środa po 31 marca 2024 — planowana mediacja; w tym rozdziale nie podano daty dziennej",
+        "1 kwietnia 2024 — Dawid zapowiada przyjazd następnego dnia; dokładna godzina nieustalona"
+      ],
+      "locations": [
+        "Cieszyn — hostel „Być Razem”, pokój Weroniki i Zuzi, korytarz, recepcja i tablica ogłoszeń",
+        "Cieszyn — miejsce pracy Dawida/warsztat, sugerowane przez odgłosy w tle rozmowy telefonicznej, bez potwierdzenia dokładnej lokalizacji"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          238,
+          248
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Nocna lista spraw, pytania o ojca i zaplanowana nieobecność na mediacji"
     },
     {
       "id": "WER-CH25",
       "campaign_id": "weronika",
       "chapter_number": 25,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -4061,18 +4137,36 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "1 kwietnia 2024 Weronika budzi się w hostelu „Być Razem” w Cieszynie i zauważa, że Zuzia nadal przechowuje papierek po czekoladowym zajączku otrzymanym od ojca. Podczas poranka córka pyta, czy może zjeść czekoladę przed śniadaniem, a potem, czy może zadzwonić do taty. Weronika odkłada rozmowę, odpowiada „zobaczymy” i zajmuje się dokumentami oraz przygotowaniami do planowanej mediacji. Zuzia mówi, że Andrzej także chce spokoju; matka nie zaprzecza, lecz powtarza, że sprawy nie są proste. W trakcie rozmowy telefonicznej Dawid proponuje, że przyjedzie i zabierze je gdzieś, ale nie podaje konkretnej godziny. Weronika ujawnia, że celowo nie zamierza stawić się na środowej mediacji: chce, by Andrzej zobaczył puste krzesło, a sama nie chce oglądać jego twarzy ani mierzyć się z własnymi wspomnieniami. Zuzia rysuje trzy postacie i wyjaśnia, że przedstawiają ją, matkę i ojca; nie chce dorysowywać Dawida ani Lary i mówi, że „na kartce nie ma miejsca”. Weronika nie wymusza zmiany rysunku, ale przyznaje w myślach, że chciałaby, aby córka uznała Dawida za ważnego. Rozdział kończy się wpisem „Nie idę” w kalendarzu. Zamiar nieobecności jest wewnętrzną deklaracją narratorki; rozdział nie relacjonuje samej mediacji ani jej rezultatu.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Dawid",
+        "Andrzej (wspominany; adresat zaplanowanej mediacji i osoba przywoływana w rysunku)",
+        "pracownica hostelu (pojawia się w tle rozmowy na korytarzu)"
+      ],
+      "dates": [
+        "1 kwietnia 2024 — Prima aprilis",
+        "środa po 1 kwietnia 2024 — planowana mediacja; dokładna data nie jest podana w samym rozdziale"
+      ],
+      "locations": [
+        "Cieszyn — hostel „Być Razem”, pokój Weroniki i Zuzi, korytarz i okolice recepcji",
+        "warsztat Dawida — miejsce jego pracy przywołane w rozmowie telefonicznej, dokładna lokalizacja niepodana"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          249,
+          259
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Prima aprilis, odmowa telefonu do ojca i rysunek trzech postaci"
     },
     {
       "id": "WER-CH26",
@@ -5615,7 +5709,7 @@
       "total_source_chapters": 70
     },
     "weronika": {
-      "chapters_reviewed": 20,
+      "chapters_reviewed": 25,
       "chapters_total": 73
     }
   }
