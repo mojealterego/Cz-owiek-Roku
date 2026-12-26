@@ -4173,7 +4173,7 @@
       "campaign_id": "weronika",
       "chapter_number": 26,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -4186,25 +4186,46 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "2 kwietnia 2024 Weronika od rana podtrzymuje decyzję, że następnego dnia nie pójdzie na mediację z Andrzejem. W hostelu „Być Razem” wybiera strój, układa teczkę z pismami dotyczącymi Zuzi i kopią dawnej wspólnej dokumentacji, a następnie idzie z córką do punktu ksero w pobliżu centrum Cieszyna, by sporządzić kopie. W trakcie przygotowań ćwiczy zdanie, że zależy jej przede wszystkim na spokoju dziecka, i ujawnia, że chce prowadzić sprawy Zuzi, obieg informacji oraz własne granice na swoich warunkach, bez rozmowy przy wspólnym stole. Zuzia odzyskuje ukrytą wcześniej żółtą czapkę Pikachu i pyta, czy podczas spotkania będzie mogła powiedzieć ojcu, czego chce. Weronika odpowiada, że nie będą następnego dnia razem rozmawiać. W drodze z punktu ksero Dawid proponuje wspólny obiad; Weronika odmawia, a córka przypomina, że także Andrzej bywał niecierpliwy, gdy się spóźniały. W hostelu Zuzia pyta, kiedy zobaczy tatę; Weronika nie podaje terminu. Razem kolorują fioletowy most, zostawiając w nim białą przerwę, którą Zuzia nazywa przejściem. Rozdział kończy się powtórzeniem przez narratorkę, że nie pójdzie na mediację.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Andrzej (wspominany jako druga strona planowanej mediacji)",
+        "Dawid (kontakt telefoniczny)",
+        "pracownica punktu ksero (bez imienia)",
+        "pracownica recepcji hostelu (bez imienia)"
+      ],
+      "dates": [
+        "2 kwietnia 2024 — dzień przygotowań do mediacji zaplanowanej na następny dzień",
+        "3 kwietnia 2024 — planowana mediacja; data wynika z chronologii rozdziałów 27–28"
+      ],
+      "locations": [
+        "Cieszyn — hostel „Być Razem”, pokój Weroniki i Zuzi, przedpokój, recepcja i wspólna kuchnia",
+        "Cieszyn — punkt ksero niedaleko centrum, nazwa i adres niepodane",
+        "Cieszyn — chodnik/ulica w pobliżu centrum i witryny sklepowe",
+        "Cieszyn — warsztat Dawida (miejsce rozmowy telefonicznej nie jest precyzyjnie potwierdzone)"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          260,
+          271
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Przygotowanie dokumentów i odmowa mediacji"
     },
     {
       "id": "WER-CH27",
       "campaign_id": "weronika",
       "chapter_number": 27,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -4217,25 +4238,44 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "3 kwietnia 2024, w dniu zaplanowanej mediacji, Weronika pozostaje w hostelu „Być Razem” w Cieszynie i nie jedzie na spotkanie z Andrzejem. Rano informuje Zuzię, że nie pójdzie; córka pyta, czy ojciec może przyjść i czy będzie mogła powiedzieć, czego chce. Weronika odpowiada wymijająco, a podczas śniadania Zuzia mówi, że nie chce, aby rodzice znów na siebie krzyczeli, nawet jeśli ona sama nie będzie obecna. Weronika odbiera telefon od Dawida, który aprobuje jej nieobecność i pyta, czy rzeczywiście nie poszła. Nie oddzwania do numeru związanego ze spotkaniem; nie wie, co dokładnie dzieje się po stronie mediatora ani czy Andrzej się stawił. Przez cały dzień pozostaje w hostelu z Zuzią, kolorując i wycinając papierowy most oraz dom. Zuzia mówi, że ktoś, kto nie przychodzi, może zasmucić osobę, która na niego czeka. Po upływie umówionej godziny na ekranie telefonu Weroniki pojawia się ślad nieodebranego połączenia. Narratorka zapisuje, że nie stawiła się i nie podpisała żadnego porozumienia; nie jest świadkiem przebiegu spotkania ani reakcji Andrzeja lub mediatora.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Andrzej (adresat mediacji, nieobecność/obecność niepotwierdzona przez narratorkę)",
+        "Dawid (rozmowa telefoniczna)",
+        "mediator lub osoba związana ze spotkaniem (numer telefonu nierozpoznany jednoznacznie)",
+        "pracownica hostelu i inne mieszkanki (w tle)"
+      ],
+      "dates": [
+        "3 kwietnia 2024 — środa, dzień zaplanowanej mediacji; narratorka potwierdza w rozdziale, że się nie stawiła"
+      ],
+      "locations": [
+        "Cieszyn — hostel „Być Razem”, pokój Weroniki i Zuzi, korytarz, wspólna kuchnia i recepcja",
+        "Cieszyn — punkt/biuro mediatora (miejsce planowanego spotkania, którego Weronika nie odwiedza)",
+        "warsztat Dawida — miejsce rozmowy telefonicznej sugerowane przez odgłosy w tle; adres niepodany"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          272,
+          282
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Nieobecność na mediacji 3 kwietnia"
     },
     {
       "id": "WER-CH28",
       "campaign_id": "weronika",
       "chapter_number": 28,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -4248,25 +4288,43 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Wieczorem 3 kwietnia 2024 Weronika wraca myślami do nieobecności na mediacji i otrzymuje nieodebrane połączenie z numeru, który kojarzy ze sprawą spotkania. Zuzia pyta, czy babcia Renata jest chora, czy może ją odwiedzić i czy będzie mogła dostać od wnuczki rysunek. Weronika potwierdza jedynie, że babcia ma problemy ze zdrowiem, unika określenia ich ciężkości i nie obiecuje wizyty. Kiedy Zuzia mówi, że chce, aby babcia dostała rysunek, a ojciec wiedział, że córka o nim pamięta, Weronika przyjmuje kartkę i obiecuje jej nie wyrzucić. Nie wysyła jej jednak ani nie przekazuje wiadomości Andrzejowi; odkłada obie rzeczy na później. Telefonuje Dawid, który chwali ją za nieobecność na mediacji, lecz jego zadowolenie i uproszczona ocena sytuacji zaczynają ją drażnić. Zuzia czyta historię o dziewczynce czekającej na list i pyta, czy dobre zakończenie nie zaczyna się od tego, że list w ogóle przychodzi. Weronika zapisuje w swojej teczce datę 3 kwietnia i słowa „Nie stawiłam się”. Rozdział rozgrywa się w perspektywie narratorki i pokazuje jej wewnętrzny konflikt; nie potwierdza, że rysunek został doręczony babci lub ojcu.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Renata — babcia Zuzi, ciężko chora według wcześniejszych relacji rodzinnych; w tym rozdziale stan zdrowia omawiany przez matkę i córkę",
+        "Andrzej (wspominany jako ojciec, któremu Zuzia chce przekazać wiadomość)",
+        "Dawid (rozmowa telefoniczna)",
+        "mediator lub osoba związana ze spotkaniem (numer telefonu, z którego przyszło nieodebrane połączenie)"
+      ],
+      "dates": [
+        "3 kwietnia 2024 — środa, wieczór po planowanej mediacji"
+      ],
+      "locations": [
+        "Cieszyn — hostel „Być Razem”, pokój Weroniki i Zuzi oraz łazienka",
+        "warsztat Dawida — miejsce rozmowy telefonicznej sugerowane przez odgłosy w tle; adres niepodany"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          283,
+          292
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Pytanie o chorą Renatę i rysunek, którego Weronika nie wysyła"
     },
     {
       "id": "WER-CH29",
       "campaign_id": "weronika",
       "chapter_number": 29,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -4279,25 +4337,44 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "5 kwietnia 2024 Weronika wraca z Dawidem do mieszkania przy ul. Konopnickiej w Cieszynie, aby wywieźć pozostałe rzeczy. Liczy dwanaście pudeł i traktuje część zawartości jako przedmioty, których własność ma zostać ustalona później. Wraz z Dawidem wynosi sprzęt fotograficzny, obiektywy, dyski, dokumenty, medal i inne przedmioty; do kartonu oznaczonego „SZKŁO” trafiają także obiektywy bez pełnego zabezpieczenia. Dawid znajduje białą kopertę. Weronika nie potwierdza jej właściciela, a Dawid bierze ją do ręki. Do mieszkania wraca Andrzej i krzyczy, że koperta zawiera pieniądze od jego matki. Dawid odpowiada prowokacyjnie, a Weronika nagrywa zajście własnym telefonem. Gdy Andrzej próbuje nagrywać, Weronika kopie go w rękę, powodując upadek i rozbicie jego telefonu o ścianę. Sąsiadka Wiktoria pojawia się w drzwiach i zapowiada wezwanie policji; Weronika obraża ją. Przybywa dwóch policjantów. Dawid przedstawia Andrzeja jako osobę zagrażającą, a Andrzej zarzuca im kradzież i wskazuje rozbity telefon. Policjant mówi, że spór dotyczy majątku wspólnego i każe Andrzejowi się odsunąć; nie rozstrzyga w tym miejscu własności poszczególnych rzeczy ani legalności wynoszenia koperty. Podczas schodzenia Dawid prowokuje Andrzeja, który pluje mu w twarz. Weronika i Dawid odjeżdżają z kartonami. Narratorka przyznaje własne działania, lecz jej oceny motywów pozostałych osób pozostają subiektywną relacją.",
+      "characters": [
+        "Weronika",
+        "Dawid",
+        "Andrzej",
+        "Wiktoria — sąsiadka i świadek zdarzenia",
+        "dwaj policjanci przybyli na interwencję",
+        "Renata (wspomniana jako osoba, od której według Andrzeja pochodziły pieniądze w kopercie)"
+      ],
+      "dates": [
+        "5 kwietnia 2024 — piątek, wynoszenie rzeczy z mieszkania przy Konopnickiej"
+      ],
+      "locations": [
+        "Cieszyn — ul. Konopnickiej, mieszkanie rodzinne (drugie piętro), przedpokój, salon/komoda, klatka schodowa i wejście do budynku",
+        "Cieszyn — parking i samochód Dawida, biały SUV",
+        "Cieszyn — okolice bloku, gdzie Wiktoria obserwuje zdarzenie"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          293,
+          303
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Wynoszenie rzeczy z Konopnickiej i konflikt przy kopercie"
     },
     {
       "id": "WER-CH30",
       "campaign_id": "weronika",
       "chapter_number": 30,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -4310,18 +4387,39 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Wieczorem 5 kwietnia 2024 Weronika wraca do hostelu „Być Razem” w Cieszynie po zakończeniu wynoszenia rzeczy z mieszkania przy Konopnickiej. Dawid zostaje przy samochodzie i kartonach. Weronika ma przy sobie sprawny telefon oraz nagranie własnej relacji z zajścia, którego nie odsłuchuje, ponieważ obawia się końca nagrania. Zuzia pyta, gdzie była matka, czy Andrzej był w mieszkaniu, czy rozmawiali i czy ojciec krzyczał. Weronika przyznaje, że Andrzej przyszedł, lecz opisuje spotkanie jako nieprzyjemne i unika ujawnienia własnego kopnięcia, które zniszczyło jego telefon. Zuzia pyta, czy może zadzwonić do taty; Weronika odmawia, mówiąc, że jest późno, choć sama dostrzega, że nie jest to rzeczywista przeszkoda. Dziewczynka prosi, by jedno pudełko ze wspólnymi rodzinnymi fotografiami pozostało zamknięte i nie było oglądane; Weronika zgadza się nie otwierać go tego dnia. Później sporządza listę przewiezionych przedmiotów: dyski, dokumenty, medal, obiektywy i ubrania, pozostawiając znak zapytania przy własności niektórych rzeczy i kopercie. Rozmawia telefonicznie z Dawidem o przewiezionych pudełkach; on wraca do konfliktu z Andrzejem i mówi o chęci odwetu, a Weronika prosi, by nie eskalował sytuacji. Dawid zarzuca jej, że gdyby nie wybuchła, nie doszłoby do całego zajścia. Weronika przyznaje w myślach, że nie wie, czy Andrzej zgłosił sprawę policji, i zauważa, że Zuzia zaczyna milczeć, gdy chce o coś poprosić. Rozdział rozciąga się od wieczoru 5 kwietnia na pierwsze dni po wywiezieniu rzeczy.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Dawid",
+        "Andrzej",
+        "Wiktoria — wspominana jako świadek",
+        "dwaj policjanci — wspominani jako uczestnicy interwencji"
+      ],
+      "dates": [
+        "5 kwietnia 2024 — wieczór, powrót Weroniki do hostelu po wyniesieniu rzeczy",
+        "pierwsze dni po 5 kwietnia 2024 — porządkowanie notatek i rozmowy o przewiezionych kartonach; dokładne daty niepodane"
+      ],
+      "locations": [
+        "Cieszyn — hostel „Być Razem”, schody, korytarz, pokój Weroniki i Zuzi oraz łazienka",
+        "Cieszyn — mieszkanie przy ul. Konopnickiej (miejsce wydarzeń opisywanych po powrocie)",
+        "Cieszyn — parking przy Konopnickiej i samochód Dawida",
+        "Cieszyn — warsztat Dawida (miejsce późniejszej rozmowy telefonicznej, adres niepodany)"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          304,
+          314
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Powrót do hostelu, pytania Zuzi i spis wyniesionych rzeczy"
     },
     {
       "id": "WER-CH31",
@@ -5709,7 +5807,7 @@
       "total_source_chapters": 70
     },
     "weronika": {
-      "chapters_reviewed": 25,
+      "chapters_reviewed": 30,
       "chapters_total": 73
     }
   }
