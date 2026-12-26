@@ -4658,8 +4658,7 @@
       "locations": [
         "Cieszyn — przystanek autobusowy i tablica ogłoszeniowa z plakatem",
         "Cieszyn — ulica i witryna sklepu, gdzie Weronika widzi swoje odbicie",
-        "Cieszyn — hostel „Być Razem”, pokój Weroniki i Zuzi, świetlica, wspólna kuchnia i stolik",
-        "Cieszyn — miejsce pobytu Dawida/warsztat oraz samochód użyty do przywiezienia pizzy; dokładny adres niepodany"
+        "Cieszyn — hostel „Być Razem”, pokój Weroniki i Zuzi, świetlica, wspólna kuchnia i stolik"
       ],
       "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
@@ -4672,7 +4671,8 @@
           360,
           372
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "location_scope_note": "Warsztat Dawida nie został uznany za miejsce sceny w tym rozdziale: rozmowa odbywa się telefonicznie, a dostarczenie pizzy jest opisane przy hostelu."
       },
       "opening_marker": "Plakat „PROJEKT W.” i data 2 maja"
     },
