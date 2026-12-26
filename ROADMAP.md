@@ -56,9 +56,9 @@ The Better Narative to wielojęzyczny, realistyczny, filmowy dramat interaktywny
 | Kampania | Źródło | Zakres fabularny | ID rozdziałów | Stan bazowy |
 |---|---|---:|---|---|
 | Andrzej | Człowiek Roku | 70 rozdziałów, 4 akty | AND-CH01…AND-CH70 | indeks 70 pozycji; CH01 greybox |
-| Weronika | Oczami Alienatorki | 70 rozdziałów głównych + Akt Łaski 71–73 | WER-CH01…WER-CH73 | indeks 73 pozycji; WER-CH01 szkic greybox w kodzie |
+| Weronika | Oczami Alienatorki | 70 rozdziałów głównych + 3 bonusowe po ukończeniu kampanii | WER-CH01…WER-CH70 + WER-BONUS-01…03 | indeks 70 głównych; Akt Łaski 71–73 mapuje się na bonusy post-game |
 
-**Łącznie: 143 pozycje rozdziałowe do pełnej realizacji.** Rozdziały Aktu Łaski są częścią zakresu kampanii Weroniki, ale pozostają wyraźnie oznaczone jako suplementarny akt źródłowy.
+**Zakres gry: 140 rozdziałów głównych (70 + 70) oraz 6 rozdziałów bonusowych (3 + 3), łącznie 146 rozdziałów grywalnych.** Trzy źródłowe rozdziały Aktu Łaski (WER-CH71–73) stanowią materiał trzech bonusów Weroniki i odblokowują się dopiero po ukończeniu jej 70-rozdziałowej kampanii. Trzy bonusy Andrzeja są osobnymi treściami gry, również odblokowywanymi po ukończeniu jego kampanii.
 
 Kampanie mają oddzielne:
 - grafy narracji i chronologie;
@@ -77,11 +77,11 @@ Materiały te wchodzą do pełnego inwentarza gry, ale **nie są dodatkowymi roz
 |---|---:|---|---|
 | Pionki na szachownicy | 55 jednostronicowych profili postaci | galeria / atlas postaci / odblokowania | osobne ID każdego profilu; nie traktować ich automatycznie jako 55 plików graficznych |
 | Ten, który to pisał | 18 rozdziałów autorskich | osobna sekcja bonusowa / czytelnia narracyjna | nie mieszać z głosem Weroniki |
-| List do Zuzi | osobny list, 12 stron | osobna czytelnia/list autorski | materiał uzupełniający poza 143 rozdziałami kampanii |
+| List do Zuzi | osobny list, 12 stron | osobna czytelnia/list autorski | materiał uzupełniający poza 140 rozdziałami głównymi i 6 bonusami |
 | List Otwarty | 9 ponumerowanych części autorskich | osobne archiwum / sekcja bonusowa | zachować autorstwo i odrębny kontekst; nie łączyć z Listem do Zuzi |
 | Materiały końcowe innych tytułów | grafiki, opisy i porównania literackie | katalog paratekstu/promocji | nie włączać automatycznie do kampanii ani DLC |
-| Akt Łaski | rozdziały 71–73 | część kampanii Weroniki | uwzględniony w 143 pozycjach rozdziałowych |
-| DLC | 3 pakiety | odrębne dodatki | zakres i reguły odblokowania trzeba ustalić ze źródeł; nie wymyślać zawartości |
+| Akt Łaski | rozdziały źródłowe 71–73 | trzy bonusy post-game Weroniki | nie należą do 70 rozdziałów głównych; odblokowanie po ukończeniu kampanii |
+| Bonusy kampanii | 3 rozdziały dla Andrzeja + 3 dla Weroniki | post-game; osobne odblokowanie po ukończeniu odpowiedniej kampanii | sześć slotów bonusowych; treści Andrzeja wymagają autorskiego opracowania; nie utożsamiać automatycznie z trzema DLC |
 
 Dodatkowo inwentarz obejmuje prologi/teksty otwierające obu książek, zakończenia, galerię Bo to jest farsa, zdjęcia wykonywane przez gracza, odblokowania portretów oraz dwa oryginalne nagrania Zuzi, jeżeli ich użycie zostanie prawidłowo zatwierdzone. Nie syntetyzujemy głosu dziecka.
 
@@ -179,7 +179,7 @@ SRC-001 został zamknięty po jawnych decyzjach autora. P01 nadal trwa; tylko pi
 | ID | Zadanie | Status | Kryterium zamknięcia |
 |---|---|---|---|
 | SRC-001 | Zidentyfikować tekstowe wydania kanoniczne obu książek, kompletność, wersje, SHA-256 i numerację stron; odróżnić tekst kanoniczny od wariantów graficznych. Autor zatwierdził `14Final` jako tekstowy kanon Człowieka Roku i potwierdził, że wariant Ultrarozszerzona nie jest potrzebny. Autor jawnie zatwierdził `OCZAMI ALIENATORKI SZACH MAT.pdf` (Katowice 2026, SHA-256 bee7d7...) jako kanoniczne wydanie tekstowe kampanii Weroniki; zweryfikowano integralność, 905 stron, numerację głównej narracji i klasyfikację dodatków. | **DONE** | manifest źródeł z identyfikatorami, rolami tekst/obraz, hashami, liczbą stron i rozdzieloną numeracją; obie decyzje kanoniczne zapisane; brak blokad wejściowych |
-| SRC-002 | Odtworzyć kompletną tabelę rozdziałów obu kampanii: tytuł, akt, numer, strona drukowana, zakres stron PDF, streszczenie, postacie, data, miejsce, status źródła | **ACTIVE** | 70/70 Andrzeja i 73/73 Weroniki posiada komplet wymaganych pól |
+| SRC-002 | Odtworzyć tabelę 70 głównych rozdziałów każdej kampanii oraz oddzielny rejestr sześciu bonusów post-game; zachować mapowanie źródłowego Aktu Łaski 71–73 do bonusów Weroniki | **ACTIVE** | 70/70 głównych pozycji każdej kampanii ma wymagane pola; 6 bonusów ma ID, warunek odblokowania i status źródła |
 | SRC-003 | Zbudować dwugłosową oś czasu wydarzeń i rejestr scen wspólnych/rozbieżnych | NOT_STARTED | każde zdarzenie ma własną perspektywę, źródło, datę i regułę kanoniczną; konflikty nie są automatycznie rozstrzygane |
 | SRC-004 | Sporządzić atlas lokacji dla obu książek: adres/obszar, współrzędne, data, pora dnia, ujęcie i zakres geometryczny wymagany w scenie | NOT_STARTED | każda scena z lokacją ma wpis; brak lokacji nie jest zgadywany |
 | SRC-005 | Sporządzić rejestr postaci, pseudonimów, aliasów, wieku kanonicznego, relacji i wyglądu | NOT_STARTED | wszystkie postacie obu książek i 55 profili postaci mają stabilne ID; aliasy nie łączą różnych osób automatycznie |
@@ -187,7 +187,7 @@ SRC-001 został zamknięty po jawnych decyzjach autora. P01 nadal trwa; tylko pi
 | SRC-007 | Sklasyfikować dodatki PDF: 55 profili postaci, 18 rozdziałów „Ten, który to pisał”, „List do Zuzi”, 9 części „Listu Otwartego”, materiały końcowe innych tytułów, prologi, zakończenia, galerie i trzy DLC | NOT_STARTED | kompletna lista dodatkowych pozycji z określoną formą użycia; paratekst i promocja nie są mylone z 143 rozdziałami kampanii ani trzema DLC |
 | SRC-008 | Wprowadzić walidator kompletności manifestu źródeł i testy pokrycia | NOT_STARTED | test wykrywa brak ID, stron, aktu, statusu źródła, duplikaty oraz pomieszanie kampanii |
 
-**Gate P01:** 100% pozycji 143 rozdziałów i 100% zinwentaryzowanych dodatków ma źródło i metadane. Wszystkie sprzeczności są zapisane jawnie. Dopiero wtedy aktywujemy P02.
+**Gate P01:** 100% z 140 głównych rozdziałów ma źródło i metadane; sześć bonusów ma osobne ID, warunki odblokowania i status źródła; wszystkie dodatki są zinwentaryzowane. Wszystkie sprzeczności są zapisane jawnie. Dopiero wtedy aktywujemy P02.
 
 ### P02 — Architektura i wybór silnika
 
@@ -354,7 +354,7 @@ Każdy wiersz to osobny punkt realizowany sekwencyjnie. W obrębie rozdziału ob
 | AND-69 | IV | indeks ID/aktu; adaptacja i scena oczekują | NOT_ACCEPTED |
 | AND-70 | IV | indeks ID/aktu; adaptacja i scena oczekują | NOT_ACCEPTED |
 
-#### 8B. Kampania Weroniki — Oczami Alienatorki (70 rozdziałów głównych + 3 Aktu Łaski)
+#### 8B. Kampania Weroniki — Oczami Alienatorki (70 rozdziałów głównych + 3 bonusowe post-game)
 
 | ID | Akt | Obecny artefakt | Status produkcji |
 |---|---|---|---|
@@ -428,11 +428,11 @@ Każdy wiersz to osobny punkt realizowany sekwencyjnie. W obrębie rozdziału ob
 | WER-68 | IV | indeks rozdziału/strony; adaptacja i scena oczekują | NOT_ACCEPTED |
 | WER-69 | IV | indeks rozdziału/strony; adaptacja i scena oczekują | NOT_ACCEPTED |
 | WER-70 | IV | indeks rozdziału/strony; adaptacja i scena oczekują | NOT_ACCEPTED |
-| WER-71 | AKT ŁASKI | indeks Aktu Łaski; adaptacja i scena oczekują | NOT_ACCEPTED |
-| WER-72 | AKT ŁASKI | indeks Aktu Łaski; adaptacja i scena oczekują | NOT_ACCEPTED |
-| WER-73 | AKT ŁASKI | indeks Aktu Łaski; adaptacja i scena oczekują | NOT_ACCEPTED |
+| WER-BONUS-01 | POST-GAME | źródłowy WER-CH71 / Akt Łaski; odblokowanie po ukończeniu WER-CH01–70 | NOT_ACCEPTED |
+| WER-BONUS-02 | POST-GAME | źródłowy WER-CH72 / Akt Łaski; odblokowanie po ukończeniu WER-CH01–70 | NOT_ACCEPTED |
+| WER-BONUS-03 | POST-GAME | źródłowy WER-CH73 / Akt Łaski; odblokowanie po ukończeniu WER-CH01–70 | NOT_ACCEPTED |
 
-**Wymagany porządek produkcji:** AND-CH01 → AND-CH70, następnie WER-CH01 → WER-CH73. Dla każdej pozycji tworzymy pełne dowody. Nie przeskakujemy rozdziałów z powodu łatwiejszego dostępu do assetów lub lokalizacji.
+**Wymagany porządek produkcji:** AND-CH01 → AND-CH70, następnie WER-CH01 → WER-CH70. Bonusy AND-BONUS-01…03 i WER-BONUS-01…03 są osobnym etapem post-game i pozostają zablokowane do ukończenia odpowiedniej kampanii. Dla każdej pozycji tworzymy pełne dowody.
 
 **Wymagane artefakty na jeden rozdział:**
 1. chapter_source.json — źródło, wersja książki, strony drukowane/PDF, status kanonu.
@@ -448,7 +448,8 @@ Każdy wiersz to osobny punkt realizowany sekwencyjnie. W obrębie rozdziału ob
 ### Gate P08
 
 - 70/70 rozdziałów Andrzeja zaliczonych.
-- 73/73 rozdziałów Weroniki zaliczonych.
+- 70/70 głównych rozdziałów Weroniki zaliczonych.
+- 3/3 bonusy każdej kampanii dostępne dopiero po jej ukończeniu i objęte osobną walidacją.
 - 100% decyzji i przejść krytycznych pokryte testami.
 - Żaden rozdział nie ma brakującej wersji PL/EN, sceny, zapisu lub źródła.
 - Zakończenia obu kampanii zachowują własny kanon.
@@ -610,8 +611,8 @@ Dla każdego DLC wymagane są: źródło, zakres, lista scen/assetów, odrębny 
 | Domena | Zakres do pokrycia | Punkty roadmapy | Minimalny dowód 100% |
 |---|---|---|---|
 | Kanon i źródła | obie książki, 143 pozycje, strony, cytaty, chronologia | SRC-001…SRC-008 | 100% rekordów źródłowych |
-| Główna kampania Andrzeja | CH01–CH70, 4 akty, kanoniczny finał | P08 / AND-01…70 | 70/70 zaliczone |
-| Główna kampania Weroniki | CH01–CH70 + Akt Łaski 71–73 | P08 / WER-01…73 | 73/73 zaliczone |
+| Główna kampania Andrzeja | CH01–CH70, 4 akty, kanoniczny finał | P08 / AND-01…70 | 70/70 zaliczone; 3 bonusy post-game osobno |
+| Główna kampania Weroniki | CH01–CH70 | P08 / WER-01…70 | 70/70 zaliczone; 3 bonusy post-game osobno |
 | Dwugłos | zdarzenia wspólne, sprzeczności narracji, osobne perspektywy | SRC-003, NAR-001…010 | brak mieszania kampanii |
 | Postacie | pełny roster, 55 portretów, tatuaże, stroje, mimika | SRC-005, ART-001…006, P09 | komplet modeli i portretów |
 | Rozgrywka | TPP, eksploracja, dialogi, wybory, QTE, konsekwencje | NAR-001…011 | wszystkie gałęzie testowane |
