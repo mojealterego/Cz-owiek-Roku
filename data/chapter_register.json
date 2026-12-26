@@ -3677,7 +3677,7 @@
       "campaign_id": "weronika",
       "chapter_number": 16,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -3690,25 +3690,44 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W pierwszych dniach marca 2024 Weronika przebywa z Zuzią w hostelu dla ofiar przemocy w Cieszynie. Andrzej wielokrotnie dzwoni, a córka pyta, kto próbuje się z nią skontaktować i czy może porozmawiać z ojcem. Weronika przyznaje, że dzwoni Andrzej, ale odmawia przekazania telefonu, tłumacząc, że najpierw muszą załatwić własne sprawy. Zuzia rysuje dom i pyta o możliwość zwykłego kontaktu z ojcem; matka nie podaje terminu ani wyjaśnienia. Weronika ignoruje kolejne połączenia, porządkuje listę kontaktów i blokuje numer Renaty, chorej matki Andrzeja. Zuzia pyta, czy będzie chodzić do szkoły i czy zobaczy Larę; Weronika obiecuje zachować szkolną rutynę, ale nie odpowiada na pytania o babcię ani ojca. Rozdział pokazuje, jak ograniczanie kontaktów dorosłych wpływa na dziecko, które nadal próbuje utrzymywać więzi z ojcem i rodziną.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Andrzej",
+        "Renata",
+        "Lara (wspomniana)",
+        "pracownica hostelu (bez imienia)"
+      ],
+      "dates": [
+        "pierwsze dni marca 2024 — dokładna data niepodana"
+      ],
+      "locations": [
+        "Cieszyn — hostel dla ofiar przemocy, pokój Weroniki i Zuzi",
+        "Cieszyn — część wspólna hostelu/kuchnia",
+        "Cieszyn — szkoła Zuzi (omawiana w kontekście planu zajęć; nie jest miejscem sceny)"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          155,
+          164
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Odmowa rozmowy Zuzi z ojcem i blokada numeru Renaty"
     },
     {
       "id": "WER-CH17",
       "campaign_id": "weronika",
       "chapter_number": 17,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -3721,25 +3740,45 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W marcu 2024, w dniu rekolekcji szkolnych w Cieszynie, Weronika czeka pod kościołem na Zuzię. Po zakończeniu zajęć dziewczynka zauważa dziadków, Renatę i Wiesława, uśmiecha się i biegnie w ich stronę. Weronika zastępuje jej drogę, przytrzymuje ją za ramię i mówi, że dziadkowie są źli oraz chcą zrobić jej krzywdę. Gdy Wiesław prosi o możliwość przywitania się z wnuczką, Weronika krzyczy do osób postronnych, że dziadkowie chcą porwać jej dziecko, i wzywa do wezwania policji. Zuzia płacze, a dziadkowie odchodzą bez spotkania. Weronika przyznaje, że nie znała ich zamiarów i nie miała podstaw, by opisywać ich jako porywaczy; jej relacja przedstawia własną reakcję i wybór słów, nie potwierdzone zagrożenie ze strony dziadków. Wokół sceny gromadzą się inni rodzice, dzieci i przechodnie; jedna osoba może kierować telefon w ich stronę, ale narratorka nie wie, czy nagrywała. Po odejściu dziadków Zuzia pyta, dlaczego nie mogła się z nimi przywitać.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Renata",
+        "Wiesław",
+        "rodzice i opiekunowie odbierający dzieci (zbiorowo)",
+        "dzieci po rekolekcjach (zbiorowo)",
+        "osoba postronna z telefonem (nieustalona)"
+      ],
+      "dates": [
+        "marzec 2024 — dzień rekolekcji; dokładna data niepodana"
+      ],
+      "locations": [
+        "Cieszyn — kościół, schody i wyjście po rekolekcjach (nazwa parafii niepodana)",
+        "Cieszyn — chodnik/przestrzeń przed kościołem, okolice bezlistnego drzewa i furtki",
+        "Cieszyn — samochód Weroniki zaparkowany w pobliżu kościoła"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          165,
+          173
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Spotkanie Zuzi z dziadkami pod kościołem"
     },
     {
       "id": "WER-CH18",
       "campaign_id": "weronika",
       "chapter_number": 18,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -3752,25 +3791,42 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "21 marca 2024 Weronika przychodzi do Domu Narodowego w Cieszynie odebrać Zuzię z zajęć plastycznych. Na korytarzu córka dostrzega stojącego przy ścianie Andrzeja, uśmiecha się i robi krok w jego stronę, lecz zatrzymuje się, gdy zauważa reakcję matki. Weronika przyciąga ją do siebie i żąda od Andrzeja, by się nie zbliżał. Wtedy pojawia się Dawid, który obraża Andrzeja i kieruje pod jego adresem agresywne słowa. Weronika nie powstrzymuje go od razu; wyciąga telefon i grozi wezwaniem policji, twierdząc, że Andrzej ich nachodzi i nęka, ale wyraźnie zaznacza, że nie wykonuje połączenia. Andrzej wycofuje się, mówiąc, że już odchodzi. Po jego odejściu Weronika gani Dawida za krzyk przy dziecku, a Zuzia pyta, dlaczego ojciec przyszedł i czy chciał spotkać się właśnie z nią. Weronika unika bezpośredniego potwierdzenia, że Andrzej przyszedł zobaczyć córkę. Rozdział opisuje zdarzenie z perspektywy Weroniki, w tym jej przyznanie, że nie znała wszystkich zamiarów pozostałych osób.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Andrzej",
+        "Dawid",
+        "pracownicy Domu Narodowego i osoby w sąsiednich salach/korytarzach (bez imion)"
+      ],
+      "dates": [
+        "21 marca 2024 — pierwszy dzień wiosny"
+      ],
+      "locations": [
+        "Cieszyn — Dom Narodowy, korytarz przy sali zajęć plastycznych, okolice tablicy ogłoszeń i schodów",
+        "Cieszyn — wyjście z Domu Narodowego i samochód Weroniki"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          174,
+          183
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Spotkanie z Andrzejem i awantura Dawida w Domu Narodowym"
     },
     {
       "id": "WER-CH19",
       "campaign_id": "weronika",
       "chapter_number": 19,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -3783,25 +3839,43 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Pod koniec marca 2024 Weronika przyjeżdża do szkoły podstawowej w Cieszynie po Zuzię i zastaje Andrzeja przy wejściu. Nie widziała początku jego rozmowy z woźnym ani dokładnego momentu, w którym drzwi przytrzasnęły mu nogę; słyszała huk i widziała, że się cofnął oraz skrzywił z bólu. Przechodzi do środka, odbiera córkę i nie pozwala jej przywitać się z ojcem, mimo że Zuzia pyta, czy może to zrobić. Andrzej podąża za nimi na zewnątrz i podaje córce żółtą czapkę z Pikachu. Weronika krzyczy na niego przez szybę, zamyka drzwi samochodu i blokuje zamek, gdy Zuzia próbuje wysiąść. Dziewczynka płacze, mówi, że chce do taty, a później pyta w samochodzie, dlaczego nie mogła z nim porozmawiać. Weronika odpowiada, że „rozmawiały chwilę”, choć Zuzia zauważa, że ojciec jedynie oddał jej czapkę. Matka odjeżdża, a córka przez resztę drogi ściska czapkę. Narratorka ujawnia, że jej relacja nie obejmuje wcześniejszej rozmowy Andrzeja z pracownikiem szkoły; opisuje wyłącznie to, co sama zobaczyła po przyjeździe.",
+      "characters": [
+        "Weronika",
+        "Andrzej",
+        "Zuzia",
+        "woźny szkoły",
+        "pracownicy szkoły i rodzice przy wejściu (bez imion)"
+      ],
+      "dates": [
+        "koniec marca 2024 — dokładna data niepodana"
+      ],
+      "locations": [
+        "Cieszyn — szkoła podstawowa Zuzi, wejście, drzwi i korytarz; nazwa placówki niepodana",
+        "Cieszyn — chodnik/parking przed szkołą i samochód Weroniki",
+        "Cieszyn — trasa samochodem do miejsca zamieszkania Weroniki (dokładna trasa niepodana)"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          184,
+          193
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Czapka Pikachu i odmowa przywitania z ojcem"
     },
     {
       "id": "WER-CH20",
       "campaign_id": "weronika",
       "chapter_number": 20,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -3814,18 +3888,36 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "27 marca 2024 Weronika budzi się w hostelu dla ofiar przemocy w Cieszynie i konfrontuje się z niewygodami wspólnego zakwaterowania. Zauważa, że Zuzia nadal odkłada żółtą czapkę Pikachu osobno; chowa ją do szuflady, ale jej nie wyrzuca. Rano organizuje córce szkolne rzeczy i wypełnia hostelowe formularze, podając aktualne dane kontaktowe. Następnie jedzie do warsztatu Dawida. Rozmawiają o sprawach codziennych, potrzebach Zuzi i o Andrzeju; Dawid pyta, czy Weronika wciąż o nim myśli, a ona unika odpowiedzi i nie opowiada mu całego zdarzenia pod szkołą. Dawid deklaruje, że kupi córce papier i nożyczki potrzebne na zajęcia plastyczne. Po powrocie Weronika zastaje Zuzię wycinającą z dużej białej kartki trzy postacie. Dziewczynka nie chce jeszcze pokazać rysunku i prosi matkę, by nie patrzyła, dopóki go nie skończy. Weronika tym razem respektuje jej prośbę i czeka. Rozdział pokazuje napięcie między deklarowaną niezależnością Weroniki a jej zależnością od Dawida i instytucjonalnego wsparcia, a także rosnącą samodzielność córki w chronieniu własnych myśli.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Dawid",
+        "pracownica hostelu (bez imienia)"
+      ],
+      "dates": [
+        "27 marca 2024"
+      ],
+      "locations": [
+        "Cieszyn — hostel dla ofiar przemocy, pokój Weroniki i Zuzi oraz część wspólna/biurko administracyjne",
+        "Cieszyn — witryna sklepu przy trasie do warsztatu (nazwa sklepu niepodana)",
+        "Cieszyn — warsztat samochodowy Dawida, stanowisko pracy przy samochodzie",
+        "Cieszyn — hostel, pokój i stolik, przy którym Zuzia przygotowuje wycinankę"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          194,
+          204
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Formularze hostelu, wizyta u Dawida i rysunek trzech postaci"
     },
     {
       "id": "WER-CH21",
@@ -5523,7 +5615,7 @@
       "total_source_chapters": 70
     },
     "weronika": {
-      "chapters_reviewed": 15,
+      "chapters_reviewed": 20,
       "chapters_total": 73
     }
   }
