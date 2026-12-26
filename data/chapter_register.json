@@ -2927,7 +2927,7 @@
       "campaign_id": "weronika",
       "chapter_number": 1,
       "act": "I",
-      "act_title": null,
+      "act_title": "PRÓBA GENERALNA",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -2940,25 +2940,42 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W grudniu 2023 Weronika przychodzi z Zuzią do Teatru im. Adama Mickiewicza w Cieszynie na galę, podczas której Andrzej otrzymuje tytuł Człowieka Roku. Narratorka koncentruje się na własnym wyglądzie, spojrzeniach publiczności i prestiżu bycia żoną laureata, ale jednocześnie opisuje czułość wobec córki i dostrzega autentyczne wzruszenie męża. Zuzia z przejęciem macha ojcu, gdy ten wychodzi na scenę i dedykuje rodzinie wyróżnienie. Po gali rodzina pozuje do wspólnego zdjęcia, a Weronika przyznaje, że w tamtym czasie nadal łączyły ją z Andrzejem uczucia i wspólna historia, choć zaczynała pragnąć innego życia. Rozdział ustanawia perspektywę Weroniki i zapowiada przyszły konflikt, nie przedstawiając jeszcze jego późniejszych wydarzeń.",
+      "characters": [
+        "Weronika",
+        "Andrzej",
+        "Zuzia",
+        "starosta prowadzący galę",
+        "uczestnicy gali i znajomi (zbiorowo)"
+      ],
+      "dates": [
+        "grudzień 2023 — gala Człowieka Roku; dokładny dzień niepodany"
+      ],
+      "locations": [
+        "Cieszyn — Teatr im. Adama Mickiewicza, foyer, widownia i scena",
+        "Cieszyn — trasa powrotna samochodem i mieszkanie rodzinne (adres niepodany w tym rozdziale)"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          21,
+          31
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Rola żony laureata"
     },
     {
       "id": "WER-CH02",
       "campaign_id": "weronika",
       "chapter_number": 2,
       "act": "I",
-      "act_title": null,
+      "act_title": "PRÓBA GENERALNA",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -2971,25 +2988,47 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Na przełomie 2023 i 2024 roku Weronika opisuje życie rodzinne w mieszkaniu przy ul. Konopnickiej: Andrzej pracuje w kopalni i fotografuje, ona nie pracuje zawodowo i przyzwyczaiła się do finansowania domu przez męża. Wspomina ich wcześniejszą bliskość, prezenty, podróże oraz własną zazdrość o kobiety fotografowane przez Andrzeja. Równolegle zaczyna celowo kontaktować się z Dawidem, ojcem Lary, wykorzystując grupę rodziców klasy Zuzi jako pretekst do rozmowy o wspólnym wyjściu na sanki. Gdy Andrzej wyjeżdża do Warszawy po Złoty Medal za Fotograficzną Twórczość, Weronika jedzie z Zuzią do Dawida i Lary. Dawid daje Zuzi lalkę L.O.L., a Weronice torbę kosmetyków. Wracają po północy; Zuzia opowiada Andrzejowi o Dawidzie i prezentach, a Weronika nie wyjaśnia okoliczności wizyty. Narratorka przyznaje, że nie był to przypadkowy kontakt, lecz świadomie szukała odmiany i sprawdzała zainteresowanie Dawidem.",
+      "characters": [
+        "Weronika",
+        "Andrzej",
+        "Zuzia",
+        "Dawid — ojciec Lary, mechanik",
+        "Lara",
+        "rodzice z grupy WhatsApp klasy I A (zbiorowo)"
+      ],
+      "dates": [
+        "przełom 2023/2024 — główny czas rozdziału",
+        "lipiec 2023 — powrót rodziny ze Słowacji do Cieszyna (wspomnienie)",
+        "styczeń 2024 — wyjazd Andrzeja do Warszawy po Złoty Medal i wizyta Weroniki u Dawida; dokładny dzień niepodany"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie rodzinne przy ul. Konopnickiej",
+        "Cieszyn — miejsce pobytu Dawida i Lary; rozdział nie podaje dokładnego adresu",
+        "Warszawa — wyjazd Andrzeja po Złoty Medal za Fotograficzną Twórczość (miejsce ceremonii nieopisane)",
+        "WhatsApp — grupa „Klasa I A - Rodzice”"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          32,
+          43
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Zainteresowanie, które zaczyna się od pretekstu"
     },
     {
       "id": "WER-CH03",
       "campaign_id": "weronika",
       "chapter_number": 3,
       "act": "I",
-      "act_title": null,
+      "act_title": "PRÓBA GENERALNA",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -3002,25 +3041,42 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Na początku 2024 roku Weronika odwiedza warsztat Dawida w Cieszynie i świadomie przedłuża spotkanie, mimo że Andrzej kończy zmianę, a Zuzia pozostaje pod jego opieką. Wysyła mężowi fałszywą wiadomość o stłuczce samochodu i konieczności dłuższego pobytu u mechanika, aby usprawiedliwić nieobecność. W warsztacie flirtuje z Dawidem, całuje go i podejmuje z nim dobrowolny kontakt seksualny; narratorka wprost odrzuca późniejszą wersję, jakoby została uwiedziona wbrew sobie. Nie odbiera kolejnych telefonów Andrzeja. Wraca do mieszkania przy Konopnickiej po północy, podaje wymijające wyjaśnienia i odmawia podania nazwiska oraz adresu mechanika, po czym zamyka się w sypialni. Rozdział przedstawia zdradę z perspektywy Weroniki, która świadomie kłamie i wie, że Andrzej ma powód do niepokoju.",
+      "characters": [
+        "Weronika",
+        "Dawid",
+        "Andrzej",
+        "Zuzia"
+      ],
+      "dates": [
+        "początek 2024 roku — dokładny dzień spotkania i zdrady niepodany",
+        "późny wieczór i powrót po północy — czas opisanych zdarzeń"
+      ],
+      "locations": [
+        "Cieszyn — warsztat samochodowy Dawida, dokładny adres niepodany",
+        "Cieszyn — mieszkanie rodzinne przy ul. Konopnickiej, przedpokój i sypialnia"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          44,
+          52
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Fałszywa awaria jako alibi"
     },
     {
       "id": "WER-CH04",
       "campaign_id": "weronika",
       "chapter_number": 4,
       "act": "I",
-      "act_title": null,
+      "act_title": "PRÓBA GENERALNA",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -3033,25 +3089,43 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W lutym 2024 Weronika spędza wieczór na lodowisku w Cieszynie z Dawidem, Zuzią i Larą. Obserwuje, jak Dawid pomaga dziewczynkom jeździć na łyżwach, a następnie wręcza Zuzi nowe białe łyżwy z różowym brokatem. Weronika nie odbiera powtarzających się połączeń Andrzeja i nie informuje go, gdzie przebywają. Po powrocie do mieszkania przy Konopnickiej Zuzia opowiada ojcu o „wujku Dawidzie” i nowym prezencie. Andrzej konfrontuje Weronikę z późnym powrotem i obecnością innego mężczyzny; ona odwraca rozmowę, oskarża go o zazdrość i sugeruje, że Dawid lepiej docenia ją oraz poświęca czas dziecku. Gdy Zuzia pyta, czy ojciec gniewa się na nią, Weronika uspokaja ją, lecz jednocześnie opisuje ojca jako będącego w złym humorze. Rozdział kończy się świadomością narratorki, że córka zapamiętała tę wymianę zdań i napięcie między rodzicami.",
+      "characters": [
+        "Weronika",
+        "Dawid",
+        "Andrzej",
+        "Zuzia",
+        "Lara"
+      ],
+      "dates": [
+        "luty 2024 — wieczór na lodowisku i powrót do mieszkania; dokładny dzień niepodany"
+      ],
+      "locations": [
+        "Cieszyn — lodowisko",
+        "Cieszyn — mieszkanie rodzinne przy ul. Konopnickiej, przedpokój, kuchnia i pokój Zuzi",
+        "Cieszyn — samochód użyty w drodze powrotnej; miejsce postoju niepodane"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          53,
+          60
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Łyżwy i nieodebrane połączenia"
     },
     {
       "id": "WER-CH05",
       "campaign_id": "weronika",
       "chapter_number": 5,
       "act": "I",
-      "act_title": null,
+      "act_title": "PRÓBA GENERALNA",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -3064,18 +3138,35 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W lutym 2024 Weronika stoi na balkonie mieszkania przy ul. Konopnickiej z Dawidem, gdy Andrzej wraca z pracy. Nie ukrywa obecności znajomego ani papierosa; po wejściu męża do mieszkania Dawid pozostaje w salonie razem z Weroniką, Larą i Zuzią. Andrzej proponuje przygotowanie spaghetti dla wszystkich i gotuje, lecz nakrywa do stołu wyłącznie dla czworga gości: Weroniki, Dawida i obu dziewczynek. Andrzej pozostaje przy kuchennym blacie, a Weronika nie zaprasza go do wspólnego posiłku. Gdy Lara zwraca się do niej „mamo”, Weronika nie koryguje dziecka, choć rozumie, że Andrzej słyszy to słowo i odczuwa je jako odsunięcie. Po kolacji Weronika zarządza, że mąż ma zostać i posprzątać, podczas gdy ona odwiezie Dawida i Larę. Zuzia żegna ojca, a Weronika w samochodzie rozpoznaje, że kilka drobnych zaniechań zmieniło atmosferę w mieszkaniu. Rozdział pokazuje narastające wykluczanie Andrzeja z rodzinnego rytuału z perspektywy samej Weroniki.",
+      "characters": [
+        "Weronika",
+        "Andrzej",
+        "Dawid",
+        "Zuzia",
+        "Lara"
+      ],
+      "dates": [
+        "luty 2024 — dzień opisany w rozdziale; dokładna data niepodana"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie rodzinne przy ul. Konopnickiej, balkon, salon, kuchnia i przedpokój",
+        "Cieszyn — parking i samochód użyty do odwiezienia Dawida i Lary; dokładne miejsce docelowe niepodane"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          61,
+          70
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Stół z czterema nakryciami"
     },
     {
       "id": "WER-CH06",
@@ -5227,7 +5318,7 @@
       "total_source_chapters": 70
     },
     "weronika": {
-      "chapters_reviewed": 0,
+      "chapters_reviewed": 5,
       "chapters_total": 73
     }
   }
