@@ -1630,16 +1630,31 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Pod koniec maja 2024 Andrzej przebywa w studiu tatuażu u kolegi Tomka. Na plecach ma wykonywany duży tatuaż typu cover-up, który zasłania dawny portret Weroniki; na prawej nodze tatuator przygotowuje projekt taśmy filmowej, której kadry mają zawierać zdjęcia Zuzi od narodzin do ostatniej fotografii z wyjazdu do Żor. W trakcie pracy dzwoni aspirant Szpak z Komendy Powiatowej Policji w Cieszynie, informując o zgłoszeniu Weroniki, jakoby Andrzej próbował staranować ją motocyklem. Andrzej przekazuje telefon Tomkowi, który potwierdza, że od rana przebywa on w studiu wraz z innymi osobami. Policjant przyjmuje wyjaśnienie i kończy rozmowę. Zarzut i alibi są opisane w relacji narratora; rozdział nie przedstawia dalszej weryfikacji zgłoszenia.",
+      "characters": [
+        "Andrzej",
+        "Tomek — tatuator",
+        "aspirant Szpak — Komenda Powiatowa Policji w Cieszynie",
+        "trzy inne osoby obecne w studiu (bez podanych imion)",
+        "Weronika (zgłaszająca; nieobecna)"
+      ],
+      "dates": [
+        "koniec maja 2024 — dokładny dzień niepodany"
+      ],
+      "locations": [
+        "Cieszyn — studio tatuażu (nazwa i adres niepodane)"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          192,
+          195
+        ]
+      },
+      "opening_marker": "Szekspir się mylił"
     },
     {
       "id": "AND-CH41",
@@ -1651,21 +1666,44 @@
       "source_file": "Czlowiek_roku_ebook 14Final.pdf",
       "source_pages_pdf": {
         "start": 196,
-        "end": 202
+        "end": 201
       },
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "4 czerwca 2024, w Dniu Dziecka, Andrzej przygotowuje dla Zuzi wymarzony domek dla lalek, lalki, słodycze i kopertę ze wspólnymi fotografiami. Ponieważ uważa, że nie może sam kontaktować się z córką, dzień wcześniej prosi Monikę, nauczycielkę historii w szkole Zuzi i swoją sąsiadkę, o przekazanie prezentu. Dyrektorka odmawia przyjęcia paczki bez zgody matki i poleca Andrzejowi ją zabrać. Woźny zgadza się zawołać Zuzię, ale nauczycielka świetlicy informuje Weronikę, która przyjeżdża i wzywa policję. Funkcjonariusze pytają Zuzię, z którym rodzicem chce iść; dziewczynka odpowiada, że z matką. Na prośbę Andrzeja policjant przekazuje prezent do świetlicy, a Andrzej opuszcza szkołę w eskorcie policji. Weronika odjeżdża z Zuzią, która wypowiada wobec nauczycielki sformułowanie o ojcu jako „człowieku, który kiedyś był jej ojcem”. Zdarzenie opisane jest z perspektywy Andrzeja.",
+      "characters": [
+        "Andrzej",
+        "Zuzia",
+        "Weronika",
+        "Monika — nauczycielka historii i sąsiadka Andrzeja",
+        "dyrektorka szkoły",
+        "woźny",
+        "nauczycielka świetlicy",
+        "dwaj policjanci"
+      ],
+      "dates": [
+        "3 czerwca 2024 — prośba do Moniki (dzień wcześniej)",
+        "4 czerwca 2024 — Dzień Dziecka i próba przekazania prezentu"
+      ],
+      "locations": [
+        "Cieszyn — szkoła podstawowa Zuzi (nazwa niepodana), gabinet dyrektorki, korytarz i świetlica",
+        "blok naprzeciwko szkoły/miejsca zamieszkania Andrzeja — lokalizacja mieszkania Moniki nie została podana dokładniej"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          196,
+          201
+        ]
+      },
+      "opening_marker": "Dzieci są jak gąbki",
+      "act_transition_pages_pdf": [
+        202
+      ]
     },
     {
       "id": "AND-CH42",
@@ -1682,16 +1720,31 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "5 czerwca 2024, dzień po nieudanej próbie wręczenia Zuzi prezentu, Andrzej odwiedza prawnika Bartka i oświadcza, że wniesie pozew rozwodowy z wyłącznej winy Weroniki. Bartek informuje go, że Weronika złożyła dzień wcześniej wniosek o ograniczenie Andrzejowi władzy rodzicielskiej i o alimenty, a sprawa ma się rozpocząć następnego dnia. Andrzej podkreśla, że od marca dobrowolnie przekazuje Weronice całą swoją czeską wypłatę. Bartek odpowiada, że w postępowaniu znaczenie mają formalne pisma i procedura, nie sama deklaracja dobrowolnych przelewów.",
+      "characters": [
+        "Andrzej",
+        "Bartek — prawnik Andrzeja",
+        "Weronika (strona składająca wnioski; nieobecna w rozmowie)"
+      ],
+      "dates": [
+        "5 czerwca 2024 — spotkanie z Bartkiem",
+        "4 czerwca 2024 — złożenie przez Weronikę wniosków, według informacji Bartka",
+        "marzec 2024 — początek dobrowolnych przelewów wskazanych przez Andrzeja"
+      ],
+      "locations": [
+        "Cieszyn — kancelaria Bartka, miejsce wcześniej opisane jako położone nad Rynkiem"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          203,
+          205
+        ]
+      },
+      "opening_marker": "Kto walczy z potworami"
     },
     {
       "id": "AND-CH43",
@@ -1708,16 +1761,32 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W czerwcu 2024 Andrzej uczestniczy z Bartkiem w posiedzeniu sądu rodzinnego w Cieszynie. Po drugiej stronie sali siedzą Weronika i jej prawnik Wojciech. Sędzia informuje, że sprawa o ograniczenie władzy rodzicielskiej zostanie umorzona i włączona do postępowania rozwodowego. Następnie krytycznie pyta Weronikę o jej pobyt w hostelu, relację z Dawidem i brak prób podjęcia pracy. Weronika odpowiada płaczem i twierdzi, że Andrzej ma dostęp do wszystkich kamer monitoringu w Cieszynie oraz śledzi ją i Zuzię. Sędzia określa te oskarżenia jako paranoiczne, oddala wniosek o ograniczenie władzy rodzicielskiej i informuje, że zaplanowana na następny dzień sprawa alimentacyjna zostaje odwołana oraz będzie rozpatrywana łącznie ze sprawą rozwodową. To relacja Andrzeja z przebiegu posiedzenia, nie niezależna weryfikacja akt sądowych.",
+      "characters": [
+        "Andrzej",
+        "Bartek — prawnik Andrzeja",
+        "Weronika",
+        "Wojciech — prawnik Weroniki",
+        "sędzia rodzinna"
+      ],
+      "dates": [
+        "czerwiec 2024 — posiedzenie; chronologia wskazuje dzień po spotkaniu Andrzeja z Bartkiem 5 czerwca, lecz nagłówek nie podaje dokładnej daty",
+        "następny dzień — pierwotnie zaplanowane, następnie odwołane posiedzenie alimentacyjne"
+      ],
+      "locations": [
+        "Cieszyn — sąd rodzinny, sala rozpraw (dokładna nazwa sądu i adres niepodane)"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          206,
+          210
+        ]
+      },
+      "opening_marker": "System miał mi pomóc"
     },
     {
       "id": "AND-CH44",
@@ -1734,16 +1803,32 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Kilka godzin po posiedzeniu sądu rodzinnego Andrzej wraca do pokoju w Fundacji „Anielski Młyn”. Dzwoni Bartek i informuje, że sąd zasądził od Andrzeja alimenty w wysokości 1500 zł miesięcznie oraz wyrównanie za trzy miesiące wstecz, z natychmiastową wykonalnością. Według relacji Bartka Weronika i Wojciech wrócili do sądu po zakończeniu wcześniejszego posiedzenia i złożyli nowe wnioski, po których sędzia zmieniła decyzję. Andrzej, wstrząśnięty wiadomością, rozłącza się, rzuca telefonem o ścianę i uderza pięścią w ścianę, raniąc rękę. Informacja o decyzji i jej okolicznościach pochodzi z rozmowy telefonicznej relacjonowanej przez Andrzeja; dokumentu sądowego rozdział nie przytacza.",
+      "characters": [
+        "Andrzej",
+        "Bartek — prawnik Andrzeja",
+        "Weronika",
+        "Wojciech — prawnik Weroniki",
+        "sędzia rodzinna (wspomniana)"
+      ],
+      "dates": [
+        "czerwiec 2024 — kilka godzin po posiedzeniu opisanym w rozdziale 43; dokładna data niepodana"
+      ],
+      "locations": [
+        "Cieszyn — Fundacja „Anielski Młyn”, pokój Andrzeja",
+        "Cieszyn — sąd rodzinny (miejsce decyzji, opisane z relacji Bartka)"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          211,
+          214
+        ]
+      },
+      "opening_marker": "Czasem pomoc przychodzi z najbardziej nieoczekiwanych stron"
     },
     {
       "id": "AND-CH45",
@@ -4690,7 +4775,18 @@
       "first_chapter_pdf": 17,
       "last_main_chapter_pdf": 300,
       "first_supplement_pdf": 301,
-      "method": "Located each body heading 'ROZDZIAŁ n' in extracted text; chapter ends at the page before the next heading. Main chapter 70 ends before supplementary section 'AKT OSKARŻENIA'."
+      "method": "Located each body heading 'ROZDZIAŁ n' in extracted text; chapter ends at the page before the next heading. Main chapter 70 ends before supplementary section 'AKT OSKARŻENIA'.",
+      "act_dividers": [
+        {
+          "pdf_page": 202,
+          "title": "AKT III — BEZ PRAWA",
+          "between_chapters": [
+            "AND-CH41",
+            "AND-CH42"
+          ],
+          "classification": "act_separator_not_part_of_chapter_body"
+        }
+      ]
     },
     "weronika": {
       "first_chapter_pdf": 21,
@@ -4700,7 +4796,7 @@
   },
   "review_progress": {
     "andrzej": {
-      "chapters_reviewed": 39,
+      "chapters_reviewed": 44,
       "chapters_total": 70
     },
     "weronika": {
