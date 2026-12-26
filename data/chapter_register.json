@@ -3173,7 +3173,7 @@
       "campaign_id": "weronika",
       "chapter_number": 6,
       "act": "I",
-      "act_title": null,
+      "act_title": "PRÓBA GENERALNA",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -3186,25 +3186,42 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "20 lutego 2024 Weronika siedzi w Kiddy Parku w Cieszynie, obserwując, jak Andrzej bawi się z Zuzią w basenie z kulkami. Dawid przychodzi po wiadomości od Weroniki, siada obok niej i obejmuje ją na oczach męża. Andrzej zauważa gest, podchodzi do stolika i pyta, co się dzieje; Weronika odmawia wyjaśnień i każe mu wrócić do domu. Po jego odejściu Dawid chwali ją za sposób, w jaki go odesłała, co wywołuje u niej niechęć do jego traktowania cudzego bólu jak widowiska. Zuzia pyta o ojca, a Weronika mówi, że musiał już iść, i nie proponuje córce wspólnego poszukania go. Scena jest opowiedziana z perspektywy Weroniki, która rozpoznaje, że jej decyzja i reakcja wciągnęły dziecko w konflikt dorosłych.",
+      "characters": [
+        "Weronika",
+        "Andrzej",
+        "Dawid",
+        "Zuzia",
+        "rodzice i dzieci przebywający w sali zabaw (zbiorowo)",
+        "pracownik obsługi Kiddy Parku"
+      ],
+      "dates": [
+        "20 lutego 2024"
+      ],
+      "locations": [
+        "Cieszyn — Kiddy Park, sala zabaw, basen z kulkami i stoliki dla opiekunów"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          71,
+          77
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Publiczne odsunięcie Andrzeja"
     },
     {
       "id": "WER-CH07",
       "campaign_id": "weronika",
       "chapter_number": 7,
       "act": "I",
-      "act_title": null,
+      "act_title": "PRÓBA GENERALNA",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -3217,25 +3234,42 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "24 lutego 2024 do mieszkania przy ul. Konopnickiej w Cieszynie przyjeżdżają rodzice Andrzeja: Wiesław i ciężko chora Renata, którą przywozi i wspiera pan Marek. Wiesław próbuje dowiedzieć się, co dzieje się w małżeństwie syna; Zuzia z radością wita dziadków, a Renata ogląda jej rysunek przedstawiający trzyosobową rodzinę. Weronika opisuje własny opór wobec rodzinnej interwencji i oczekiwania, że powinna ratować małżeństwo, ale jednocześnie okazuje Renacie drobną pomoc i nie neguje miłości dziadków do wnuczki. Wiesław wyjeżdża wcześniej, natomiast Renata i Marek zostają na noc. Wieczorem Weronika zaczyna decydować o podziale miejsc do spania. Rozdział pokazuje tę wizytę wyłącznie w jej subiektywnej narracji.",
+      "characters": [
+        "Weronika",
+        "Andrzej",
+        "Zuzia",
+        "Wiesław — ojciec Andrzeja, 83 lata według narracji",
+        "Renata — matka Andrzeja, 72 lata według narracji, ciężko chora",
+        "Marek — osoba towarzysząca Renacie i pomagająca jej w podróży"
+      ],
+      "dates": [
+        "24 lutego 2024 — wizyta rodziców Andrzeja i nocleg Renaty z Markiem"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie rodzinne przy ul. Konopnickiej, przedpokój, kuchnia, pokój i sypialnia"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          78,
+          85
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Wizyta rodziców Andrzeja"
     },
     {
       "id": "WER-CH08",
       "campaign_id": "weronika",
       "chapter_number": 8,
       "act": "I",
-      "act_title": null,
+      "act_title": "PRÓBA GENERALNA",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -3248,25 +3282,44 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Pod koniec lutego 2024, po wcześniejszym wyjeździe Wiesława, Andrzej wychodzi z Zuzią i Renatą na spacer po Cieszynie, a Weronika zostaje w mieszkaniu z Markiem. Wspomina wspólne życie z Andrzejem, wcześniejszą bliskość oraz prezenty, które nadal przechowuje, choć nie chce już dzielić z mężem sypialni. Po powrocie rodziny oznajmia, że Renata będzie spać z nią i Zuzią w sypialni, Marek na kanapie w salonie, a Andrzej na podłodze w pokoju córki lub gdziekolwiek indziej, byle nie obok niej. Renata protestuje, wskazując, że Andrzej jest we własnym domu; Weronika odpowiada, że brzydzi się mężem i nie będzie z nim spała. Andrzej ostatecznie układa posłanie na podłodze w korytarzu. W nocy Zuzia pyta matkę, czy tata jest smutny i czy następnego dnia będzie lepiej; Weronika uspokaja ją, nie wyjaśniając przyczyny rozdzielenia rodziców. Scena pokazuje upokorzenie Andrzeja oraz niepewność dziecka w relacji opowiedzianej przez Weronikę.",
+      "characters": [
+        "Weronika",
+        "Andrzej",
+        "Zuzia",
+        "Renata",
+        "Marek",
+        "Wiesław (wspomniany — wyjechał wcześniej)"
+      ],
+      "dates": [
+        "koniec lutego 2024 — dokładna data po wizycie z 24 lutego niepodana",
+        "noc po spacerze; kolejny poranek zapowiedziany, ale nieopisany"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie przy ul. Konopnickiej, sypialnia, salon, pokój Zuzi i korytarz",
+        "Cieszyn — Rynek i trasa spaceru Andrzeja, Zuzi i Renaty"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          86,
+          92
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Podział łóżek i miejsca w domu"
     },
     {
       "id": "WER-CH09",
       "campaign_id": "weronika",
       "chapter_number": 9,
       "act": "I",
-      "act_title": null,
+      "act_title": "PRÓBA GENERALNA",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -3279,25 +3332,56 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Pod koniec lutego 2024 Weronika zestawia aktualny konflikt z wcześniejszym życiem rodziny. Przypomina wyjazd Andrzeja do pracy na Słowację w 2018 roku, swój późniejszy przyjazd z małą Zuzią, okres wspólnego życia, epizod odejścia z domu z córką i powrót do Andrzeja, a także przeprowadzkę do Cieszyna w lipcu 2023. Wspomina własną znajomość z mężczyzną poznanym na siłowni na Słowacji, nie podając jego nazwiska, oraz przyznaje, że wracała do męża również z powodów wygody i bezpieczeństwa finansowego. Następnie rekonstruuje rozwój relacji z Dawidem, wydarzenia lutego 2024 i telefon z 24 lutego: Andrzej dzwoni do Dawida, żąda, by odsunął się od żony i rodziny, a Dawid szydzi z niego i deklaruje, że Weronika go wybrała. Weronika słyszy rozmowę przez telefon Dawida, krytykuje jego satysfakcję z konfliktu i zauważa, że obaj mężczyźni mówią o niej jak o przedmiocie rywalizacji. Dowiaduje się także, że Dawid 25 lutego kontaktował się z policją, a Ewa — jego żona i matka Lary — przekazała informacje o ich spotkaniach. Rozdział zapowiada rozmowę z Moniką 26 lutego. Przytoczone działania Dawida i Ewy są relacjonowane przez Weronikę, która nie była obecna przy wszystkich rozmowach.",
+      "characters": [
+        "Weronika",
+        "Andrzej",
+        "Zuzia",
+        "Dawid",
+        "Ewa — żona Dawida i matka Lary",
+        "Lara",
+        "Monika (wspomniana — proponuje rozmowę)",
+        "Wiesław",
+        "Renata",
+        "Marek",
+        "nienazwany mężczyzna poznany na siłowni na Słowacji"
+      ],
+      "dates": [
+        "2018 — wyjazd Andrzeja do pracy na Słowację i późniejszy przyjazd Weroniki z Zuzią",
+        "lipiec 2023 — powrót rodziny do Cieszyna",
+        "grudzień 2023 — gala Człowieka Roku",
+        "20 lutego 2024 — Kiddy Park",
+        "24 lutego 2024 — przyjazd rodziców Andrzeja i rozmowa telefoniczna Andrzej–Dawid",
+        "25 lutego 2024 — kontakt Dawida z policją według relacji Weroniki",
+        "26 lutego 2024 — planowana rozmowa z Moniką"
+      ],
+      "locations": [
+        "Słowacja — niewielkie miasto, kopalnia i siłownia; nazwy miejscowości niepodane",
+        "Cieszyn — mieszkanie przy ul. Konopnickiej",
+        "Cieszyn — Kiddy Park (wspomnienie)",
+        "Cieszyn — mieszkanie w czasie rozmowy telefonicznej i pobytu rodziców"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          93,
+          99
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Telefon Andrzej–Dawid i spór o wersję wydarzeń"
     },
     {
       "id": "WER-CH10",
       "campaign_id": "weronika",
       "chapter_number": 10,
       "act": "I",
-      "act_title": null,
+      "act_title": "PRÓBA GENERALNA",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -3310,18 +3394,39 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "26 lutego 2024 Weronika spotyka się z Andrzejem i Moniką w kawiarni „Kawa i Ciacho” w Cieszynie. Monika mówi, że po przeczytaniu SMS-ów od Ewy jej mąż potępił Weronikę i Dawida, a następnie ujawnia, że Dawid opowiadał swojej żonie szczegóły ich spotkań. Weronika jest zaskoczona i upokorzona; nie wie, czy wszystkie informacje Ewy są prawdziwe, ale zaczyna podejrzewać, że Dawid traktował ją jak trofeum i wykorzystywał ich relację do przechwałek. Trzy dni później, 29 lutego 2024, Weronika idzie na komisariat w Cieszynie i składa zawiadomienie dotyczące kłótni z 25 lutego. W swojej relacji zarzuca Andrzejowi groźby i przemoc, przedstawia go jako nieprzewidywalnego oraz mówi, że chce odejść i wyprowadzić się z Zuzią. Przyznaje, że dobierała słowa i nie opowiedziała całej historii małżeństwa; funkcjonariusz wyjaśnia jej procedurę Niebieskiej Karty. Rozdział wyraźnie zaznacza, że przyjęcie zawiadomienia nie stanowi stwierdzenia winy, a opis treści zgłoszenia jest relacją Weroniki, nie niezależnym ustaleniem zdarzeń.",
+      "characters": [
+        "Weronika",
+        "Andrzej",
+        "Monika",
+        "Ewa — żona Dawida i matka Lary (źródło wiadomości omawianych przez Monikę)",
+        "Dawid",
+        "mąż Moniki (bez imienia)",
+        "funkcjonariusz policji przyjmujący zawiadomienie"
+      ],
+      "dates": [
+        "26 lutego 2024 — spotkanie w kawiarni",
+        "25 lutego 2024 — kłótnia, której dotyczy zawiadomienie Weroniki",
+        "29 lutego 2024 — złożenie zawiadomienia na komisariacie"
+      ],
+      "locations": [
+        "Cieszyn — kawiarnia „Kawa i Ciacho”",
+        "Cieszyn — komisariat policji, poczekalnia, stanowisko przyjmowania zawiadomień i korytarz"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          100,
+          105
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Wiadomości Ewy i zawiadomienie na policji"
     },
     {
       "id": "WER-CH11",
@@ -5318,7 +5423,7 @@
       "total_source_chapters": 70
     },
     "weronika": {
-      "chapters_reviewed": 5,
+      "chapters_reviewed": 10,
       "chapters_total": 73
     }
   }
