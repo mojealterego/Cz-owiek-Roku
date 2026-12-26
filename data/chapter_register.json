@@ -4426,7 +4426,7 @@
       "campaign_id": "weronika",
       "chapter_number": 31,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -4439,25 +4439,44 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W kwietniu 2024, pięć dni po zajściu podczas wynoszenia rzeczy z mieszkania przy ul. Konopnickiej, Weronika wielokrotnie ogląda nagranie, które sama wykonała telefonem. Zauważa, że zapis zaczyna się dopiero w chwili, gdy zdecydowała się nagrywać: obejmuje fragment kłótni, ruchy i wypowiedzi uczestników, ale nie cały kontekst zdarzenia. Dawid naciska, by materiał został wykorzystany przeciwko Andrzejowi; Weronika odmawia dopisywania intencji i rozdziela to, co rzeczywiście widziała i słyszała, od własnych przypuszczeń. Zuzia pyta o ojca i wspomina dawne, zabawne nagrania, które oglądała z nim w dzieciństwie. Weronika przyznaje, że wspomnienia córki mogą być prawdziwe nawet wtedy, gdy różnią się od jej własnej pamięci. Później udaje się załatwić sprawę przekazania istniejącego pliku: wypełnia formularze, podaje datę i okoliczności, nie montuje ani nie zmienia nagrania. Rozdział nie nazywa jednoznacznie jednostki, która przyjmuje materiał, ani nie przedstawia wyniku dalszego postępowania. Po powrocie Dawid domaga się „przyciśnięcia” Andrzeja; Weronika odmawia eskalacji i wraca do Zuzi. Na pytanie córki, czy sama również odpowiada za swoje zachowanie, przyznaje, że tak, i że nie zna wyniku sprawy.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Dawid",
+        "Andrzej (na nagraniu i we wspomnieniach)",
+        "nieokreślona osoba przyjmująca materiał/dokumenty"
+      ],
+      "dates": [
+        "kwiecień 2024 — pięć dni po zajściu z 5 kwietnia; dokładna data dzienna niepodana"
+      ],
+      "locations": [
+        "Cieszyn — hostel „Być Razem”, pokój Weroniki i Zuzi oraz świetlica",
+        "Cieszyn — miejsce przyjęcia/wyjaśniania sprawy nagrania; instytucja i adres niepodane wprost",
+        "Cieszyn — okolice samochodu Dawida, gdzie czeka po załatwieniu sprawy",
+        "Cieszyn — warsztat Dawida (miejsce rozmowy telefonicznej, sugerowane przez odgłosy w tle; adres niepodany)"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          315,
+          325
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Oglądanie i przekazanie nagrania z Konopnickiej"
     },
     {
       "id": "WER-CH32",
       "campaign_id": "weronika",
       "chapter_number": 32,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -4470,25 +4489,45 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W połowie kwietnia 2024 Weronika wychodzi z hostelu „Być Razem”, przygotowana do rzeczowej rozmowy w budynku pomocy społecznej w Cieszynie. Zuzia ogląda wspólną fotografię rodziców i pyta, czy osoba, do której idzie matka, zna Andrzeja i jego zdjęcia. Pracownica pyta o sytuację mieszkaniową, codzienność i stan córki; Weronika mówi, że Zuzia chodzi do szkoły, miewa lepsze i gorsze dni oraz pyta o dawny dom, ojca i pozostawione rzeczy. Na pytania o kontakty z rodziną Weronika ma opisać konkretne sytuacje, które zna z własnego doświadczenia, i oddzielić je od domysłów o cudzych intencjach. Pracownica przypomina o potrzebie uważnego traktowania dobra i potrzeb dziecka. Po wyjściu Dawid domaga się rozmowy o ich związku i dalszych planach; Weronika nie zgadza się, by jego pomoc lub propozycje decydowały za nią. W świetlicy Zuzia rysuje dwa domy i umieszcza siebie pomiędzy nimi, pytając, gdzie jest jej miejsce i czy u ojca również może być bezpieczna. Weronika nie każe jej wybierać i pozwala dorysować ścieżkę między domami. Wieczorem córka pyta, czy kiedyś wszyscy będą na jednym zdjęciu; Weronika odpowiada „zobaczymy”, nie podając terminu ani obietnicy. Rozdział nie przedstawia formalnego rozstrzygnięcia instytucji ani niezależnej oceny sytuacji rodzinnej.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Andrzej (wspominany i obecny na rodzinnej fotografii)",
+        "Dawid",
+        "pracownica budynku pomocy społecznej (bez imienia)",
+        "kobieta mieszkająca w hostelu (epizodyczna)"
+      ],
+      "dates": [
+        "połowa kwietnia 2024 — dzień rozmowy w pomocy społecznej, dokładna data niepodana"
+      ],
+      "locations": [
+        "Cieszyn — hostel „Być Razem”, pokój Weroniki i Zuzi, świetlica i korytarz",
+        "Cieszyn — budynek pomocy społecznej, poczekalnia, biuro pracownicy i korytarz z tablicą ogłoszeń; konkretna jednostka nie została nazwana",
+        "Cieszyn — ulica i mały sklep, w którym Weronika kupuje wodę",
+        "Cieszyn — okolice samochodu Dawida"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          326,
+          337
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Rozmowa w pomocy społecznej i rysunek dwóch domów"
     },
     {
       "id": "WER-CH33",
       "campaign_id": "weronika",
       "chapter_number": 33,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -4501,25 +4540,45 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W kwietniu 2024 Weronika przygotowuje się do czterdziestych urodzin przypadających 2 maja. W hostelu „Być Razem” analizuje swój wygląd, utratę dawnego komfortu i zależność od pomocy innych, a Zuzia przygotowuje dla niej rysunek z tortem, walizką i postaciami rodziny. Córka pyta, kto jest przedstawiony jako osoba z walizką — tata czy Dawid — a Weronika nie rozstrzyga tej niejednoznaczności. Dawid proponuje kolację i sugeruje, że Lara może zająć się Zuzią; Weronika sprzeciwia się traktowaniu opieki nad dziećmi jako prostego przekazania ich komuś innemu i nie zgadza się na narzucenie planu. Podczas kolejnych formalności w hostelu pracownica pyta, kto pomaga jej w codziennych obowiązkach; Weronika odpowiada, że w części spraw radzi sobie sama, a w innych ma osobę, na którą może liczyć. Zuzia wręcza matce czerwone papierowe serce z napisem „DLA MAMY” i koronowaną postacią o smutnej twarzy. Pyta, czy królowa może sprawić, by tata nie był smutny, a następnie, czy matka odpowiada za jej uczucia. Weronika odpowiada początkowo o bezpieczeństwie i potrzebach materialnych, lecz córka wskazuje, że to nie to samo co troska o emocje. Weronika zachowuje kartkę w notesie, ale nie zmienia jeszcze swoich planów na urodziny.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Dawid",
+        "Lara",
+        "pracownica hostelu (bez imienia)",
+        "kobieta mieszkająca w hostelu (epizodyczna)",
+        "Andrzej (wspominany)"
+      ],
+      "dates": [
+        "kwiecień 2024 — przygotowania urodzinowe",
+        "2 maja 2024 — czterdzieste urodziny Weroniki, data przyszła wobec głównej akcji rozdziału"
+      ],
+      "locations": [
+        "Cieszyn — hostel „Być Razem”, pokój Weroniki i Zuzi, wspólna kuchnia, korytarz i biurko administracyjne",
+        "Cieszyn — miejsce pracy Dawida/warsztat, przywołane podczas rozmowy telefonicznej; dokładna lokalizacja niepodana"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          338,
+          348
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Czterdzieste urodziny i czerwone papierowe serce"
     },
     {
       "id": "WER-CH34",
       "campaign_id": "weronika",
       "chapter_number": 34,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -4532,25 +4591,43 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W kwietniu 2024 Weronika jedzie przez obrzeża Cieszyna do warsztatu Dawida, zabierając ze sobą Zuzię. W małym pomieszczeniu przy warsztacie Zuzia spotyka Larę, a dziewczynki szybko rozpoczynają wspólną zabawę. Weronika chce rozmawiać z Dawidem o planach na jej urodziny, ale sprzeciwia się jego założeniu, że wspólna kolacja i wydany przez niego rachunek dają mu prawo do decydowania za nią. W trakcie zabawy Lara stawia figurkę określaną jako tata, a Zuzia pyta „który tata?”, ujawniając dwuznaczność sytuacji rodzinnej. Weronika nie wyjaśnia dzieciom, że ojcem Zuzi jest Andrzej, ani nie określa roli Dawida; pozostawia pytanie bez odpowiedzi. Dawid interpretuje wspólną zabawę dziewczynek jako dowód, że dzieci szybko przyzwyczają się do „nowego życia”, lecz Weronika zauważa, że ich śmiech nie przesądza o tym, czego naprawdę potrzebują. W rozmowie odrzuca jego nacisk na wspólne plany i mówi, że nie chce, by urządzał jej życie. Zuzia daje jej plastikową figurkę królowej w czerwonej sukience, którą nazywa najważniejszą postacią; druga figurka pozostaje „kimś, kto stoi z boku”. W drodze powrotnej Zuzia zasypia na tylnym siedzeniu. Dawid odwozi Weronikę i córkę do hostelu, prosi, by się już nie kłócili, a Weronika zgadza się bez składania szerszych deklaracji. Figurka królowej trafia później na parapet w pokoju hostelu.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Dawid",
+        "Lara"
+      ],
+      "dates": [
+        "kwiecień 2024 — dzień wizyty w warsztacie i powrotu do hostelu; dokładna data niepodana"
+      ],
+      "locations": [
+        "Cieszyn — obrzeża miasta, trasa do warsztatu Dawida",
+        "Cieszyn — warsztat samochodowy Dawida, główna hala i małe pomieszczenie, w którym bawią się dziewczynki",
+        "Cieszyn — samochód Dawida, w drodze powrotnej",
+        "Cieszyn — hostel „Być Razem”, pokój Weroniki i Zuzi"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          349,
+          359
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Wizyta w warsztacie i pytanie „który tata?”"
     },
     {
       "id": "WER-CH35",
       "campaign_id": "weronika",
       "chapter_number": 35,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -4563,18 +4640,41 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "30 kwietnia 2024 Weronika zauważa przy przystanku w Cieszynie czarny plakat z napisem „PROJEKT W.”, bez fotografii, nazwiska ani objaśnienia. Podejrzewa, że chodzi o wystawę Andrzeja, ale nie wie, czy litera W oznacza ją, Wiktorię, czy coś innego. Zuzia pyta o plakat i zauważa, że W może oznaczać także Wiktorię; matka nie przekazuje córce swoich podejrzeń. W hostelu Zuzia rysuje kilka postaci i stół, a później pyta, czy może mieć w przyszłym domu miejsce dla babci, taty i Lary. Weronika nie umie odpowiedzieć, jak pogodzić te więzi. 1 maja otrzymuje zdjęcie plakatu z wyraźną datą 2 maja, która pokrywa się z jej czterdziestymi urodzinami. Dawid proponuje pomoc w sprawdzeniu wystawy, lecz Weronika nie chce, by współdecydował o jej reakcji; prosi go zamiast tego o przywiezienie kolacji dla Zuzi. Dawid przywozi pizzę do hostelu. Zuzia wspomina, że jej ojciec również bywał zmęczony, i pyta, kiedy będą mieć normalny dom, do którego można zaprosić babcię, tatę lub Larę. Matka odmawia zaproszenia Andrzeja na urodziny, choć Zuzia zauważa, że to przecież dzień Weroniki i powinna móc zdecydować. Weronika przytula córkę, lecz nadal nie zna zawartości ani znaczenia projektu. Rozdział kończy się jej postanowieniem, by 2 maja dowiedzieć się, co kryje się pod literą W; powiązanie plakatu z Andrzejem i własnym wizerunkiem pozostaje podejrzeniem narratorki, nie potwierdzonym faktem.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Andrzej (wspominany jako możliwy autor wystawy)",
+        "Dawid",
+        "Wiktoria (wspomniana jako inna możliwa osoba na literę W)",
+        "Lara (wspominana)",
+        "Renata/babcia (wspominana)"
+      ],
+      "dates": [
+        "30 kwietnia 2024 — pierwsze zauważenie plakatu przy przystanku",
+        "1 maja 2024 — otrzymanie zdjęcia plakatu i rozmowa o jego dacie",
+        "2 maja 2024 — czterdzieste urodziny Weroniki i zapowiedziana data projektu/wystawy"
+      ],
+      "locations": [
+        "Cieszyn — przystanek autobusowy i tablica ogłoszeniowa z plakatem",
+        "Cieszyn — ulica i witryna sklepu, gdzie Weronika widzi swoje odbicie",
+        "Cieszyn — hostel „Być Razem”, pokój Weroniki i Zuzi, świetlica, wspólna kuchnia i stolik",
+        "Cieszyn — miejsce pobytu Dawida/warsztat oraz samochód użyty do przywiezienia pizzy; dokładny adres niepodany"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
         "printed_page_start_source": "canonical table of contents",
         "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          360,
+          372
+        ],
+        "page_boundaries_verified_against_body": true
+      },
+      "opening_marker": "Plakat „PROJEKT W.” i data 2 maja"
     },
     {
       "id": "WER-CH36",
@@ -5807,7 +5907,7 @@
       "total_source_chapters": 70
     },
     "weronika": {
-      "chapters_reviewed": 30,
+      "chapters_reviewed": 35,
       "chapters_total": 73
     }
   }
