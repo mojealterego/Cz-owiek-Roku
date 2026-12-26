@@ -443,15 +443,29 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Po złożeniu wyjaśnień na komisariacie Andrzej wraca do mieszkania i próbuje czytać Zuzi bajkę. Córka pyta, czy gniewa się na matkę, po czym mówi, że Weronika zapowiedziała miłość do Dawida i wyprowadzkę. Andrzej próbuje zapewnić dziecko o swojej miłości, a rozmowa ujawnia, jak silnie konflikt dorosłych obciąża Zuzię.",
+      "characters": [
+        "Andrzej",
+        "Zuzia",
+        "Weronika",
+        "Dawid"
+      ],
+      "dates": [
+        "koniec lutego 2024 — po uruchomieniu procedury Niebieskiej Karty"
+      ],
+      "locations": [
+        "Cieszyn — komisariat policji",
+        "Cieszyn — mieszkanie rodzinne, pokój Zuzi"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          61,
+          64
+        ]
       }
     },
     {
@@ -469,15 +483,28 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "3 marca 2024 Andrzej zabiera Zuzię do aquaparku w Żorach, chcąc spędzić z nią czas bez konfliktu domowego. Podczas pobytu dziewczynka prosi o telefon do matki; brak odpowiedzi prowadzi do pytań o miłość rodziców i o to, czy matka kocha już inną rodzinę. Ojciec zapewnia córkę o trwałości swojej miłości, a dzień przedstawiony jest jako ostatni wspólny dzień przed wyprowadzką i interwencją służb.",
+      "characters": [
+        "Andrzej",
+        "Zuzia",
+        "Weronika"
+      ],
+      "dates": [
+        "3 marca 2024"
+      ],
+      "locations": [
+        "Żory — aquapark",
+        "Żory — park"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          65,
+          70
+        ]
       }
     },
     {
@@ -495,15 +522,27 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Po powrocie z wyjazdu do Żor Andrzej zastaje mieszkanie w trakcie pakowania rzeczy przez Weronikę. W chaosie przeprowadzki Zuzia nagrywa telefonem apel do obojga rodziców, prosząc ich o zaprzestanie kłótni i mówiąc, że kocha ich oboje. Andrzej siedzi obok, pogrążony w odrętwieniu, i nie zauważa nagrania; rozdział pokazuje perspektywę dziecka uwięzionego między rodzicami.",
+      "characters": [
+        "Andrzej",
+        "Weronika",
+        "Zuzia"
+      ],
+      "dates": [
+        "3 marca 2024"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie rodzinne"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          71,
+          73
+        ]
       }
     },
     {
@@ -521,15 +560,29 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Wieczorem 3 marca Andrzej odsłuchuje nagranie Zuzi i próbuje przekonać Weronikę do zakończenia konfliktu oraz rozpoczęcia od nowa. Rozmowa przeradza się w długą kłótnię; narrator relacjonuje wzajemne oskarżenia, zaprzeczanie wcześniejszym zdarzeniom i swoją deklarację, że nie potrafi żyć bez żony. Weronika interpretuje te słowa jako groźbę samobójczą i wzywa służby; policjanci oraz ratownicy przyjeżdżają do mieszkania, a rozdział kończy się początkiem interwencji i przejściem do Aktu II. Opis rozmowy i motywacji uczestników pozostaje perspektywą narratora.",
+      "characters": [
+        "Andrzej",
+        "Weronika",
+        "Zuzia",
+        "dwaj policjanci",
+        "dwaj ratownicy medyczni"
+      ],
+      "dates": [
+        "noc 3 marca 2024"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie rodzinne"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          74,
+          88
+        ]
       }
     },
     {
@@ -4267,7 +4320,7 @@
   },
   "review_progress": {
     "andrzej": {
-      "chapters_reviewed": 10,
+      "chapters_reviewed": 14,
       "chapters_total": 70
     },
     "weronika": {
