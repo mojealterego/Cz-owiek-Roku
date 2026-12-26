@@ -354,6 +354,14 @@ Każdy wiersz to osobny punkt realizowany sekwencyjnie. W obrębie rozdziału ob
 | AND-69 | IV | indeks ID/aktu; adaptacja i scena oczekują | NOT_ACCEPTED |
 | AND-70 | IV | indeks ID/aktu; adaptacja i scena oczekują | NOT_ACCEPTED |
 
+**Bonusy post-game Andrzeja — odblokowanie dopiero po ukończeniu AND-CH01–70:**
+
+| ID | Warunek | Obecny artefakt | Status produkcji |
+|---|---|---|---|
+| AND-BONUS-01 | POST-GAME | autorska treść gry do opracowania; nie jest rozdziałem książki | NOT_ACCEPTED |
+| AND-BONUS-02 | POST-GAME | autorska treść gry do opracowania; nie jest rozdziałem książki | NOT_ACCEPTED |
+| AND-BONUS-03 | POST-GAME | autorska treść gry do opracowania; nie jest rozdziałem książki | NOT_ACCEPTED |
+
 #### 8B. Kampania Weroniki — Oczami Alienatorki (70 rozdziałów głównych + 3 bonusowe post-game)
 
 | ID | Akt | Obecny artefakt | Status produkcji |
