@@ -1413,16 +1413,38 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Przez około dziesięć dni Andrzej tworzy nową wersję „Projektu W.” z portretów Wiktorii, po tym jak bezpowrotnie usunął wcześniejszy cykl zdjęć Weroniki. Sesje odbywają się w mieszkaniu Wiktorii i Julki, które zostaje zaimprowizowanym studiem; Julka pomaga przy świetle i odbiciach. Andrzej obrabia fotografie na pożyczonym laptopie w pokoju Fundacji „Anielski Młyn”, drukuje wielkoformatowe portrety w drukarni w Ustroniu, a następnie z Arturem, Wiktorią i Julką oprawia prace. O świcie 30 kwietnia Andrzej i Artur rozwieszają plakaty „Projekt W.” w Cieszynie; lokalne media i mieszkańcy spekulują, że wystawa pokaże Weronikę. 1 maja czwórka instaluje portrety w restauracji EkoTradycja.",
+      "characters": [
+        "Andrzej",
+        "Wiktoria",
+        "Julka",
+        "Artur",
+        "pracownik drukarni w Ustroniu",
+        "mieszkańcy i użytkownicy lokalnych mediów (zbiorowo)"
+      ],
+      "dates": [
+        "kwiecień 2024 — około dziesięć dni przygotowań",
+        "30 kwietnia 2024 — rozwieszanie plakatów o świcie",
+        "1 maja 2024 — montaż wystawy przed wernisażem 2 maja"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie Wiktorii i Julki, improwizowane studio",
+        "Cieszyn — Fundacja „Anielski Młyn”, pokój Andrzeja",
+        "Ustroń — drukarnia wielkoformatowa (nazwa niepodana)",
+        "Cieszyn — ulice, słupy ogłoszeniowe, przystanki i okolice bloków/warsztatu, gdzie rozwieszono plakaty",
+        "Cieszyn — restauracja EkoTradycja, sala wystawowa"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          172,
+          177
+        ]
+      },
+      "opening_marker": "Sztuka rodzi się z cierpienia"
     },
     {
       "id": "AND-CH36",
@@ -1439,16 +1461,35 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "2 maja 2024, w dniu czterdziestych urodzin Weroniki, odbywa się wernisaż „Projektu W.” w restauracji EkoTradycja. Weronika przychodzi wcześniej sama, ogląda zasłonięte prace i wysyła Andrzejowi wiadomość, że nie zgadza się na publikację swojego wizerunku, po czym wychodzi. Wieczorem Bożena wita gości, a Michał K., prezes Cieszyńskiego Towarzystwa Fotograficznego, przedstawia Andrzeja i oddaje mu głos. Andrzej wyjaśnia, że pierwotny dziesięcioletni cykl dotyczył jego żony, lecz został usunięty; nowa wystawa przedstawia Wiktorię, która pomagała mu po konflikcie na klatce schodowej. Po odsłonięciu czarnych płacht publiczność reaguje zaskoczeniem, a następnie gromkimi brawami. Wiktoria i Julka płaczą ze wzruszenia; Wiesław obserwuje wystąpienie z dumą. Weronika i Dawid nie przychodzą na wieczorny wernisaż; Andrzej przypuszcza, że zobaczyli relację wideo w internecie.",
+      "characters": [
+        "Andrzej",
+        "Weronika",
+        "Dawid (nieobecny na wernisażu)",
+        "Bożena — właścicielka restauracji",
+        "Michał K. — prezes Cieszyńskiego Towarzystwa Fotograficznego",
+        "Wiesław",
+        "Wiktoria",
+        "Julka",
+        "członkowie CTF, znajomi i publiczność"
+      ],
+      "dates": [
+        "2 maja 2024 — czwartek, czterdzieste urodziny Weroniki i wernisaż; Weronika odwiedza lokal wcześniej tego samego dnia"
+      ],
+      "locations": [
+        "Cieszyn — restauracja EkoTradycja, sala wystawowa"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          178,
+          182
+        ]
+      },
+      "opening_marker": "Zemsta jest daniem, które najlepiej smakuje na zimno"
     },
     {
       "id": "AND-CH37",
@@ -1465,16 +1506,31 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Kilka dni po wernisażu Andrzej staje przed sądem w sprawie dotyczącej telefonu i samochodu Jeep. Weronika i jej prawnik Wojciech nie pojawiają się na rozprawie; Andrzej siedzi obok swojego prawnika Bartka. Sąd oddala wniosek o zwrot telefonu, ale nakazuje Weronice niezwłocznie przywrócić Andrzejowi posiadanie Jeepa. Andrzej początkowo odbiera rozstrzygnięcie jako zwycięstwo, lecz Bartek wyjaśnia mu na korytarzu, że orzeczenie jest tylko dokumentem i nie gwarantuje dobrowolnego wydania pojazdu. Narracja nie potwierdza wykonania postanowienia.",
+      "characters": [
+        "Andrzej",
+        "Bartek — prawnik Andrzeja",
+        "sędzia",
+        "Weronika (nieobecna)",
+        "Wojciech — prawnik Weroniki (nieobecny)"
+      ],
+      "dates": [
+        "maj 2024 — kilka dni po wernisażu z 2 maja; dokładna data rozprawy niepodana"
+      ],
+      "locations": [
+        "Cieszyn — sąd, sala rozpraw i korytarz; nazwa sądu niepodana"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          183,
+          186
+        ]
+      },
+      "opening_marker": "Sprawiedliwość jest ślepa"
     },
     {
       "id": "AND-CH38",
@@ -1491,16 +1547,30 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W maju 2024 Andrzej spotyka się z prawnikiem Bartkiem w jego kancelarii położonej nad cieszyńskim Rynkiem. Bartek informuje go, że teściowa Anna otrzymała nakaz eksmisji z mieszkania Andrzeja w Łęcznej, ale go nie wykonała. Według informacji przekazanej prawnikowi Anna nadal zajmuje lokal, a zadłużenie wzrosło do 26 tysięcy złotych. Andrzej zapowiada, że pojedzie do Łęcznej i osobiście zajmie się sprawą.",
+      "characters": [
+        "Andrzej",
+        "Bartek — prawnik",
+        "Anna — teściowa Andrzeja, matka Weroniki"
+      ],
+      "dates": [
+        "maj 2024 — dokładny dzień spotkania niepodany"
+      ],
+      "locations": [
+        "Cieszyn — kancelaria Bartka nad Rynkiem",
+        "Łęczna — mieszkanie Andrzeja, którego dotyczy nakaz eksmisji (omawiane telefonicznie/dokumentowo)"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          187,
+          188
+        ]
+      },
+      "opening_marker": "Ból jest jak tatuaż"
     },
     {
       "id": "AND-CH39",
@@ -1517,16 +1587,33 @@
       "source_pages_printed": null,
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Andrzej odbywa około pięćsetkilometrową podróż pociągiem do Łęcznej, by wykonać nakaz eksmisji dotyczący mieszkania zajmowanego przez Annę. Po przyjeździe zastaje zamknięte drzwi; Anna obserwuje go przez wizjer, lecz nie otwiera. Andrzej wzywa ślusarza i okazuje mu nakaz sądowy. Po otwarciu drzwi obaj zastają lokal w skrajnie zaniedbanym stanie: nagromadzone śmieci, butelki, zepsute jedzenie i robactwo. W mieszkaniu znajduje się lokalny tygodnik z artykułem o odkryciu zbieractwa i robactwa po latach nieobecności właściciela. Rozdział przedstawia sytuację z perspektywy Andrzeja; nie opisuje jeszcze pełnego wykonania eksmisji ani dalszego uporządkowania lokalu.",
+      "characters": [
+        "Andrzej",
+        "Anna",
+        "ślusarz",
+        "sąsiedzi z bloku (obserwują otwieranie drzwi)"
+      ],
+      "dates": [
+        "po spotkaniu z Bartkiem w maju 2024 — dokładna data podróży niepodana"
+      ],
+      "locations": [
+        "trasa kolejowa do Łęcznej — około 500 km (stacja początkowa niepodana w rozdziale)",
+        "Łęczna — dworzec",
+        "Łęczna — blok i klatka schodowa, dawne mieszkanie Andrzeja",
+        "Łęczna — wnętrze mieszkania zajmowanego przez Annę"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
         "page_end_method": "page before next numbered chapter; final chapter ends at last nonblank page 408",
-        "source_status": "canonical text edition confirmed by author"
-      }
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          189,
+          191
+        ]
+      },
+      "opening_marker": "Podróż tysiąca mil zaczyna się od jednego kroku"
     },
     {
       "id": "AND-CH40",
@@ -4613,7 +4700,7 @@
   },
   "review_progress": {
     "andrzej": {
-      "chapters_reviewed": 34,
+      "chapters_reviewed": 39,
       "chapters_total": 70
     },
     "weronika": {
