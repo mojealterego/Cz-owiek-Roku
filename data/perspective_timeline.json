@@ -1,0 +1,1242 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "SRC-003",
+  "status": "IN_PROGRESS",
+  "created_from_commit": "060f72d323eba7956d50c32057705f04ecdf6724",
+  "source_register_path": "data/chapter_register.json",
+  "source_books": {
+    "andrzej": {
+      "campaign_id": "andrzej",
+      "canonical_source": "Czlowiek_roku_ebook 14Final.pdf",
+      "chapter_count": 70
+    },
+    "weronika": {
+      "campaign_id": "weronika",
+      "canonical_source": "OCZAMI ALIENATORKI SZACH MAT.pdf",
+      "chapter_count": 70
+    }
+  },
+  "scope": {
+    "main_chapter_count": 140,
+    "events_registered": 14,
+    "completion_claimed": false,
+    "note": "Pierwszy zestaw zdarzeń wspólnych i rozbieżnych. Nie stanowi kompletnej osi wszystkich 140 rozdziałów."
+  },
+  "canonical_rules": [
+    "Każda kampania zachowuje własną narrację, dostęp do zdarzeń i ograniczenia wiedzy.",
+    "Zbieżność dwóch relacji nie stanowi automatycznie niezależnego potwierdzenia faktu zewnętrznego.",
+    "Brak opisu zdarzenia w jednym rozdziale nie jest dowodem, że zdarzenie nie nastąpiło.",
+    "Zarzuty, zaprzeczenia, opinie, wspomnienia i relacje z drugiej ręki muszą mieć jawnie przypisane źródło.",
+    "Daty nieprecyzyjne pozostają nieprecyzyjne; nie wolno wnioskować dokładnego dnia na podstawie kolejności rozdziałów bez jawnej podstawy.",
+    "Miejsca są ograniczone do poziomu potwierdzonego w źródle; lokalizacja nieznana pozostaje nieznana.",
+    "Rozbieżności zachowujemy jako osobne wersje; rozstrzygnięcie autora jest wymagane tylko wtedy, gdy późniejsza decyzja produkcyjna musi ustalić jedną wersję."
+  ],
+  "date_precision_enum": [
+    "DAY",
+    "MONTH",
+    "SEASON",
+    "RANGE",
+    "NIGHT_WITH_POSSIBLE_CROSSING",
+    "UNKNOWN"
+  ],
+  "classification_enum": [
+    "SHARED_SCENE",
+    "SHARED_EVENT_WITH_CHILD_CREATED_RECORDING",
+    "SHARED_EVENT_WITH_CONFLICTING_INTERPRETATIONS",
+    "PROCEDURAL_EVENT_WITH_DISPUTED_ALLEGATIONS",
+    "SHARED_PROCEDURAL_EVENT",
+    "SHARED_ENCOUNTER_WITH_ASYMMETRIC_OBSERVATION",
+    "SHARED_SCENE_FROM_OPPOSITE_POSITIONS",
+    "SHARED_PROCEDURAL_EVENT_WITH_REPORTED_DETAIL",
+    "SHARED_DOCUMENT_REFERENCED_IN_BOTH_NARRATIVES",
+    "DISPUTED_CLAIM"
+  ],
+  "events": [
+    {
+      "id": "EVT-2023-12-GALA",
+      "date": {
+        "value": "2023-12",
+        "precision": "MONTH",
+        "exact_day": "NOT_STATED"
+      },
+      "location": {
+        "name": "Cieszyn — gala Człowieka Roku; Teatr im. Adama Mickiewicza wskazany w WER-CH01",
+        "precision": "VENUE_CONFIRMED_IN_ONE_PERSPECTIVE"
+      },
+      "classification": "SHARED_SCENE",
+      "source_alignment": "SHARED_CORE_WITH_DIFFERENT_INNER_FRAMING",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH01"
+          ],
+          "account_mode": "FIRST_PERSON_PRESENCE",
+          "summary": "Andrzej opisuje galę i obecność żony oraz córki; wyróżnienie przedstawia jako pusty symbol, a rodzinny obraz jako pozór, pod którym narasta kryzys.",
+          "limitations": [
+            "Ocena pustki nagrody i pozorności rodzinnego szczęścia jest interpretacją narratora."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH01"
+          ],
+          "account_mode": "FIRST_PERSON_PRESENCE",
+          "summary": "Weronika opisuje udział w gali z Zuzią, wzruszenie Andrzeja przy dedykacji dla rodziny i wspólne zdjęcie po ceremonii; przyznaje, że nadal łączyły ją z mężem uczucia, choć pragnęła innego życia.",
+          "limitations": [
+            "Opis emocji Andrzeja jest obserwacją Weroniki, nie dostępem do jego myśli."
+          ]
+        }
+      ],
+      "shared_core": [
+        "Obie narracje lokują galę Człowieka Roku w Cieszynie w grudniu 2023.",
+        "Weronika i Zuzia są obecne na gali, a Andrzej odbiera wyróżnienie i dedykuje je rodzinie."
+      ],
+      "differences": [
+        {
+          "topic": "Znaczenie gali i rodziny",
+          "andrzej": "Wyróżnienie i wspólny wizerunek rodzinny odbiera jako puste lub pozorne.",
+          "weronika": "Dostrzega autentyczne wzruszenie męża i opisuje własne przywiązanie do rodziny.",
+          "assessment": "Różnica perspektywy emocjonalnej; brak sprzeczności co do podstawowego przebiegu gali."
+        }
+      ],
+      "canonical_rule": "PRESERVE_BOTH_PERSPECTIVES_NO_FACT_ADJUDICATION",
+      "unresolved_questions": [
+        "Dokładny dzień gali nie został wskazany w tych rozdziałach."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH01",
+          "source_pdf_pages": [
+            17,
+            20
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_PRESENCE",
+          "account_summary": "Narracja uczestnika gali; przedstawia własną ocenę ceremonii.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH01",
+          "source_pdf_pages": [
+            21,
+            31
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_PRESENCE",
+          "account_summary": "Narracja uczestniczki gali; dokładniej nazywa teatr i opisuje dedykację oraz wspólne zdjęcie.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2024-02-20-KIDDY-PARK",
+      "date": {
+        "value": "2024-02-20",
+        "precision": "DAY",
+        "exact_day": "STATED_IN_BOTH_CHAPTERS"
+      },
+      "location": {
+        "name": "Kiddy Park, Cieszyn",
+        "precision": "VENUE_AND_CITY"
+      },
+      "classification": "SHARED_SCENE",
+      "source_alignment": "SHARED_CORE_WITH_DIFFERENT_INTERPRETATION",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH06"
+          ],
+          "account_mode": "FIRST_PERSON_PRESENCE",
+          "summary": "Andrzej widzi, jak Dawid publicznie okazuje bliskość Weronice. Podchodzi, pyta o sytuację, a Weronika odsyła go do domu i wraca do Dawida.",
+          "limitations": [
+            "Wewnętrzne motywy pozostałych osób są przedstawione przez narratora."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH06"
+          ],
+          "account_mode": "FIRST_PERSON_PRESENCE",
+          "summary": "Weronika opisuje, jak Dawid siada obok niej i obejmuje ją na oczach Andrzeja; po konfrontacji każe mężowi wrócić do domu. Widzi również reakcję Zuzi i późniejszą pochwałę Dawida.",
+          "limitations": [
+            "Komentarze o intencjach Andrzeja i Dawida są ocenami narratorki."
+          ]
+        }
+      ],
+      "shared_core": [
+        "Obie narracje wskazują 20 lutego 2024 i Kiddy Park.",
+        "Andrzej bawi się z Zuzią; Dawid obejmuje Weronikę w obecności Andrzeja.",
+        "Andrzej konfrontuje Weronikę, a ona odsyła go do domu."
+      ],
+      "differences": [
+        {
+          "topic": "Znaczenie zachowania Dawida i decyzji Weroniki",
+          "andrzej": "Scenę interpretuje jako publiczne upokorzenie i rozpad nadziei na uratowanie związku.",
+          "weronika": "Dostrzega, że Dawid traktuje ból Andrzeja jak widowisko, a jej własna decyzja wciąga Zuzię w konflikt.",
+          "assessment": "Wspólny przebieg zdarzenia; odmienne oceny motywów i znaczenia."
+        }
+      ],
+      "canonical_rule": "PRESERVE_SHARED_ACTIONS_AND_SEPARATE_INTERPRETATIONS",
+      "unresolved_questions": [
+        "Nie ustalać jednej obiektywnej motywacji gestu Dawida ani reakcji Weroniki."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH06",
+          "source_pdf_pages": [
+            40,
+            42
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_PRESENCE",
+          "account_summary": "Andrzej uczestniczy w scenie i opisuje konfrontację.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH06",
+          "source_pdf_pages": [
+            71,
+            77
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_PRESENCE",
+          "account_summary": "Weronika uczestniczy w scenie i opisuje zachowanie wszystkich obecnych.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2024-02-24-PARENTS-VISIT",
+      "date": {
+        "value": "2024-02-24",
+        "precision": "DAY",
+        "exact_day": "STATED_IN_BOTH_CHAPTERS"
+      },
+      "location": {
+        "name": "Mieszkanie rodzinne przy ul. Konopnickiej, Cieszyn",
+        "precision": "ADDRESS_STATED_IN_WERONIKA_SOURCE"
+      },
+      "classification": "SHARED_SCENE",
+      "source_alignment": "SHARED_CORE_WITH_ADDITIONAL_DETAILS_IN_ONE_ACCOUNT",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH07"
+          ],
+          "account_mode": "FIRST_PERSON_PRESENCE",
+          "summary": "Andrzej opisuje przyjazd rodziców Wiesława i ciężko chorej Renaty po konflikcie w Kiddy Parku; obecność rodziców ujawnia skalę kryzysu rodzinnego.",
+          "limitations": [
+            "W skróconym opisie nie wymieniono wszystkich osób towarzyszących Renacie."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH07"
+          ],
+          "account_mode": "FIRST_PERSON_PRESENCE",
+          "summary": "Weronika opisuje przyjazd Wiesława, Renaty i Marka, radość Zuzi na widok dziadków, rysunek rodzinny oglądany przez Renatę oraz późniejszy nocleg Renaty i Marka.",
+          "limitations": [
+            "Opis jest subiektywną relacją Weroniki o przebiegu wizyty."
+          ]
+        }
+      ],
+      "shared_core": [
+        "24 lutego 2024 do mieszkania w Cieszynie przyjeżdżają rodzice Andrzeja.",
+        "Renata jest ciężko chora, a Zuzia wita dziadków."
+      ],
+      "differences": [
+        {
+          "topic": "Skład przyjezdnych i szczegóły wizyty",
+          "andrzej": "Koncentruje się na przyjeździe Wiesława i Renaty.",
+          "weronika": "Wymienia również Marka, który przywozi i wspiera Renatę; opisuje rysunek Zuzi oraz podział miejsc do spania.",
+          "assessment": "Dodatkowe szczegóły w jednej narracji; brak bezpośredniej sprzeczności z milczeniem drugiej."
+        }
+      ],
+      "canonical_rule": "DO_NOT_TREAT_OMISSION_AS_CONTRADICTION",
+      "unresolved_questions": [
+        "Nie dopowiadać szczegółów rozmów prywatnych rodziców, których druga perspektywa nie opisuje."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH07",
+          "source_pdf_pages": [
+            43,
+            45
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_PRESENCE",
+          "account_summary": "Andrzej opisuje przyjazd swoich rodziców.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH07",
+          "source_pdf_pages": [
+            78,
+            85
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_PRESENCE",
+          "account_summary": "Weronika opisuje tę samą wizytę z mieszkania rodzinnego.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2024-02-26-CAFE-MONIKA",
+      "date": {
+        "value": "2024-02-26",
+        "precision": "DAY",
+        "exact_day": "STATED_IN_BOTH_CHAPTERS"
+      },
+      "location": {
+        "name": "Kawiarnia „Kawa i Ciacho”, Cieszyn",
+        "precision": "NAMED_VENUE_AND_CITY"
+      },
+      "classification": "SHARED_SCENE",
+      "source_alignment": "SHARED_CORE_WITH_DIFFERENT_EMOTIONAL_RESPONSE",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH10"
+          ],
+          "account_mode": "FIRST_PERSON_PRESENCE",
+          "summary": "Andrzej uczestniczy w spotkaniu z Weroniką i Moniką; Monika przekazuje Weronice informacje o relacji Dawida z Ewą i o szczegółach spotkań z Weroniką.",
+          "limitations": [
+            "Narrator nie jest źródłem pierwotnym wszystkich informacji przekazywanych przez Monikę."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH10"
+          ],
+          "account_mode": "FIRST_PERSON_PRESENCE",
+          "summary": "Weronika opisuje spotkanie z Andrzejem i Moniką, zaskoczenie informacjami o SMS-ach Ewy i swoje poczucie upokorzenia.",
+          "limitations": [
+            "Weronika sama zaznacza, że nie wie, czy wszystkie informacje przekazane przez Monikę są prawdziwe."
+          ]
+        }
+      ],
+      "shared_core": [
+        "Andrzej, Weronika i Monika spotykają się 26 lutego 2024 w kawiarni „Kawa i Ciacho” w Cieszynie.",
+        "Rozmowa dotyczy informacji o relacji Weroniki z Dawidem i tego, co Dawid miał mówić Ewie."
+      ],
+      "differences": [
+        {
+          "topic": "Wiarygodność informacji od Moniki",
+          "andrzej": "Przedstawia rozmowę jako źródło informacji o tym, co Ewa miała otrzymać od Dawida.",
+          "weronika": "Opisuje zaskoczenie i upokorzenie, ale nie potwierdza prawdziwości wszystkich szczegółów.",
+          "assessment": "Wspólny fakt spotkania i przekazania informacji; treść przekazywana przez osoby trzecie pozostaje relacją, nie niezależnym ustaleniem."
+        }
+      ],
+      "canonical_rule": "ATTRIBUTE_THIRD_PARTY_INFORMATION_TO_ITS_SOURCE",
+      "unresolved_questions": [
+        "Nie uznawać treści SMS-ów Ewy ani opowieści Dawida za zweryfikowane tylko dlatego, że zostały przytoczone podczas spotkania."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH10",
+          "source_pdf_pages": [
+            55,
+            60
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_PRESENCE_WITH_THIRD_PARTY_REPORT",
+          "account_summary": "Spotkanie jest opisane z udziałem Andrzeja; informacje o SMS-ach pochodzą od Moniki.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH10",
+          "source_pdf_pages": [
+            100,
+            105
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_PRESENCE_WITH_THIRD_PARTY_REPORT",
+          "account_summary": "Weronika uczestniczy w rozmowie i wyraźnie zaznacza niepewność co do przekazanych informacji.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2024-02-29-POLICE-REPORT",
+      "date": {
+        "value": "2024-02-29",
+        "precision": "DAY",
+        "exact_day": "STATED_IN_WERONIKA_CHAPTER"
+      },
+      "location": {
+        "name": "Komisariat policji w Cieszynie; dokładna jednostka niepodana",
+        "precision": "CITY_ONLY"
+      },
+      "classification": "PROCEDURAL_EVENT_WITH_DISPUTED_ALLEGATIONS",
+      "source_alignment": "FILING_REPORTED_BY_BOTH; ALLEGATIONS_NOT_ADJUDICATED_HERE",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH10"
+          ],
+          "account_mode": "NARRATOR_RECOUNTS_REPORT_AND_DENIAL",
+          "summary": "Andrzej opisuje zawiadomienie Weroniki z 29 lutego, zawierające zarzuty dotyczące gróźb i przemocy; przedstawia własne zaprzeczenie i reakcję na zarzuty.",
+          "limitations": [
+            "Andrzej nie jest przedstawiony jako bezpośredni świadek czynności przyjmowania zawiadomienia."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH10"
+          ],
+          "account_mode": "FIRST_PERSON_REPORTING_PARTY",
+          "summary": "Weronika opisuje złożenie zawiadomienia dotyczącego kłótni z 25 lutego, treść swojej relacji i rozmowę z funkcjonariuszem o procedurze Niebieskiej Karty.",
+          "limitations": [
+            "Samo przyjęcie zawiadomienia nie stanowi stwierdzenia winy; rozdział wskazuje, że narratorka dobierała słowa i nie opowiedziała całej historii małżeństwa."
+          ]
+        }
+      ],
+      "shared_core": [
+        "Oba rozdziały odnotowują złożenie zawiadomienia 29 lutego 2024.",
+        "Zawiadomienie dotyczyło zarzutów związanych z kłótnią z 25 lutego 2024."
+      ],
+      "differences": [
+        {
+          "topic": "Status zarzutów",
+          "andrzej": "Przedstawia zarzuty i własne zaprzeczenie.",
+          "weronika": "Przedstawia własną relację składającej zawiadomienie i procedurę przyjęcia zgłoszenia.",
+          "assessment": "Zarzuty i zaprzeczenia są zapisami perspektyw; nie stanowią ustalenia winy w tym rejestrze."
+        }
+      ],
+      "canonical_rule": "ALLEGATIONS_AND_DENIALS_MUST_REMAIN_ATTRIBUTED",
+      "unresolved_questions": [
+        "Brak podstaw w tych rozdziałach do rozstrzygnięcia prawdziwości zarzutów."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH10",
+          "source_pdf_pages": [
+            55,
+            60
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "NARRATOR_RECOUNTS_PROCEDURAL_EVENT",
+          "account_summary": "Opis zgłoszenia i reakcji Andrzeja.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH10",
+          "source_pdf_pages": [
+            100,
+            105
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_REPORTING_PARTY",
+          "account_summary": "Opis złożenia zawiadomienia przez Weronikę.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2024-03-03-ZUZIA-RECORDING",
+      "date": {
+        "value": "2024-03-03",
+        "precision": "DAY",
+        "exact_day": "STATED_IN_BOTH_CAMPAIGNS"
+      },
+      "location": {
+        "name": "Mieszkanie rodzinne przy ul. Konopnickiej, Cieszyn",
+        "precision": "ADDRESS_STATED_IN_WERONIKA_SOURCE"
+      },
+      "classification": "SHARED_EVENT_WITH_CHILD_CREATED_RECORDING",
+      "source_alignment": "SHARED_CORE; DIFFERENT_ACCESS_TO_RECORDING_AT_CREATION",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH13",
+            "AND-CH14"
+          ],
+          "account_mode": "FIRST_PERSON_PRESENT_BUT_DID_NOT_NOTICE_RECORDING_AT_CREATION",
+          "summary": "Po powrocie z Żor Andrzej zastaje pakowanie. Zuzia nagrywa apel do obojga rodziców; Andrzej nie zauważa nagrania w chwili jego tworzenia, a później je odtwarza.",
+          "limitations": [
+            "Treść nagrania jest przywołana w narracji książki, nie dołączono pierwotnego pliku audio."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH12",
+            "WER-CH13"
+          ],
+          "account_mode": "HEARS_RECORDING_LATER_DURING_PLAYBACK",
+          "summary": "Weronika opisuje, że Zuzia potajemnie nagrała wiadomość o zakończeniu kłótni i miłości do obojga rodziców; matka słyszy ją później odtwarzaną przez Andrzeja.",
+          "limitations": [
+            "Weronika nie była świadkiem samego rozpoczęcia nagrywania; zna nagranie z późniejszego odtworzenia."
+          ]
+        }
+      ],
+      "shared_core": [
+        "Zuzia nagrywa 3 marca 2024 wiadomość skierowaną do obojga rodziców.",
+        "Wiadomość zawiera prośbę o zaprzestanie kłótni i deklarację miłości do obojga rodziców."
+      ],
+      "differences": [
+        {
+          "topic": "Dostęp dorosłych do nagrania",
+          "andrzej": "Nie zauważa nagrania w chwili jego tworzenia, później je odtwarza.",
+          "weronika": "Opisuje własne usłyszenie nagrania podczas późniejszego odtworzenia przez Andrzeja.",
+          "assessment": "Różnica dotyczy momentu dostępu, nie istnienia nagrania."
+        }
+      ],
+      "canonical_rule": "PRESERVE_CHILD_RECORDING_AS_SOURCE_EVENT_WITHOUT_RECONSTRUCTING_UNAVAILABLE_AUDIO",
+      "unresolved_questions": [
+        "Nie tworzyć syntetycznej transkrypcji ani nowych słów dziecka poza tym, co obie książki jawnie przytaczają."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH13",
+          "source_pdf_pages": [
+            71,
+            73
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "PRESENT_BUT_DID_NOT_NOTICE_RECORDING",
+          "account_summary": "Opis powrotu do mieszkania i nagrania Zuzi.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH14",
+          "source_pdf_pages": [
+            74,
+            88
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "PLAYBACK_AND_SUBSEQUENT_ARGUMENT",
+          "account_summary": "Opis odtworzenia nagrania i późniejszej kłótni.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH12",
+          "source_pdf_pages": [
+            113,
+            118
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "LATER_PLAYBACK_HEARD_BY_MOTHER",
+          "account_summary": "Opis nagrania i jego późniejszego odtworzenia.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH13",
+          "source_pdf_pages": [
+            119,
+            128
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "LATER_PLAYBACK_HEARD_BY_MOTHER",
+          "account_summary": "Kontynuacja sceny pakowania i reakcji na nagranie.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2024-03-03-EMERGENCY-INTERVENTION",
+      "date": {
+        "value": "2024-03-03",
+        "precision": "NIGHT_WITH_POSSIBLE_CROSSING_TO_2024-03-04",
+        "exact_day": "NIGHT_OF_3_TO_4_MARCH"
+      },
+      "location": {
+        "name": "Mieszkanie rodzinne przy ul. Konopnickiej, Cieszyn",
+        "precision": "ADDRESS_STATED_IN_WERONIKA_SOURCE"
+      },
+      "classification": "SHARED_EVENT_WITH_CONFLICTING_INTERPRETATIONS",
+      "source_alignment": "SHARED_ACTIONS; INTENT_AND_REASON_FOR_CALL_UNRESOLVED",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH14"
+          ],
+          "account_mode": "FIRST_PERSON_PARTICIPANT",
+          "summary": "Andrzej opisuje kłótnię po odtworzeniu nagrania Zuzi i własną wypowiedź o niemożności życia bez żony. Weronika interpretuje ją jako groźbę samobójczą i wzywa służby; policjanci i ratownicy przyjeżdżają do mieszkania.",
+          "limitations": [
+            "Motywacja Andrzeja i jego zamiar są opisywane wyłącznie przez niego; jego interpretacja reakcji Weroniki nie stanowi niezależnego ustalenia."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH14"
+          ],
+          "account_mode": "FIRST_PERSON_PARTICIPANT_AND_CALLER",
+          "summary": "Weronika opisuje obustronną kłótnię, wypowiedź Andrzeja o niemożności życia bez niej oraz własną obawę, że może on skrzywdzić siebie lub domowników. Wzywa służby i przedstawia funkcjonariuszom wybrany fragment rozmowy.",
+          "limitations": [
+            "Narratorka sama zaznacza, że nie może wiedzieć, co Andrzej naprawdę zamierzał; rozdział nie jest protokołem interwencji."
+          ]
+        }
+      ],
+      "shared_core": [
+        "W nocy z 3 na 4 marca 2024 w mieszkaniu doszło do kłótni po odtworzeniu nagrania Zuzi.",
+        "Wypowiedź Andrzeja o niemożności życia bez Weroniki poprzedza wezwanie służb.",
+        "Policja i ratownicy przyjeżdżają do mieszkania."
+      ],
+      "differences": [
+        {
+          "topic": "Interpretacja wypowiedzi i motywacja wezwania",
+          "andrzej": "Opisuje wypowiedź jako rozpaczliwą deklarację w kontekście próby ratowania małżeństwa.",
+          "weronika": "Interpretuje ją jako potencjalną groźbę samobójczą i obawia się także o bezpieczeństwo domowników.",
+          "assessment": "Nie rozstrzygać rzeczywistego zamiaru Andrzeja ani prawidłowości zgłoszenia na podstawie dwóch narracji."
+        }
+      ],
+      "canonical_rule": "KEEP_INTENT_UNRESOLVED_AND_ATTRIBUTE_EACH_INTERPRETATION",
+      "unresolved_questions": [
+        "Końcowe ustalenia służb i formalny wynik interwencji nie są przedstawione w tych rozdziałach."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH14",
+          "source_pdf_pages": [
+            74,
+            88
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_PARTICIPANT",
+          "account_summary": "Andrzej opisuje własne słowa i przyjazd służb.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH14",
+          "source_pdf_pages": [
+            129,
+            143
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_PARTICIPANT_AND_CALLER",
+          "account_summary": "Weronika opisuje własną decyzję o wezwaniu służb i przebieg interwencji.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2025-05-GALA-SPEECH",
+      "date": {
+        "value": "2025-05",
+        "precision": "MONTH",
+        "exact_day": "NOT_STATED"
+      },
+      "location": {
+        "name": "Cieszyn — gala Człowieka Roku 2024; dokładna sala niepodana",
+        "precision": "CITY_ONLY"
+      },
+      "classification": "SHARED_PUBLIC_EVENT_AND_MEDIA_PLAYBACK",
+      "source_alignment": "SPEECH_SHARED; CLAIMS_REMAIN_ATTRIBUTED_TO_SPEAKER",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH56"
+          ],
+          "account_mode": "FIRST_PERSON_PRESENCE",
+          "summary": "Andrzej odbiera wyróżnienie i wygłasza przemówienie o sytuacji rodzinnej oraz długim braku kontaktu z córką; zaprasza publiczność do protestu przeciw alienacji rodzicielskiej.",
+          "limitations": [
+            "Twierdzenia o liczbie dni bez kontaktu i przyczynie sytuacji są wypowiedziami przemawiającego, nie niezależnym potwierdzeniem."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH56"
+          ],
+          "account_mode": "REMOTE_VIEWER_OF_PUBLIC_PHOTO_AND_RECORDING",
+          "summary": "Weronika pozostaje w mieszkaniu, ogląda publiczne zdjęcie i później nagranie przemówienia. Rejestruje wypowiedzianą przez Andrzeja liczbę 436 dni jako jego twierdzenie.",
+          "limitations": [
+            "Weronika nie uczestniczy w gali i nie widzi całej ceremonii na miejscu."
+          ]
+        }
+      ],
+      "shared_core": [
+        "W maju 2025 w Cieszynie odbywa się gala Człowieka Roku 2024, na której Andrzej odbiera wyróżnienie i wygłasza przemówienie.",
+        "Przemówienie dotyczy jego sytuacji jako ojca i zaprasza do udziału w proteście."
+      ],
+      "differences": [
+        {
+          "topic": "Dostęp do wydarzenia i treści",
+          "andrzej": "Opisuje galę jako uczestnik oraz własne przemówienie.",
+          "weronika": "Poznaje wydarzenie z publicznego zdjęcia i nagrania; nie uczestniczy na miejscu.",
+          "assessment": "Nie porównywać obserwacji z nagrania z pełnym przebiegiem gali."
+        },
+        {
+          "topic": "Liczba 436 dni",
+          "andrzej": "Wypowiada twierdzenie o 436 dniach bez widzenia córki.",
+          "weronika": "Odtwarza tę liczbę jako treść nagrania; nie potwierdza jej niezależnie.",
+          "assessment": "Liczba pozostaje przypisaną Andrzejowi deklaracją, nie wyliczoną osią czasu."
+        }
+      ],
+      "canonical_rule": "ATTRIBUTE_PUBLIC_STATEMENTS_TO_SPEAKER_AND_PRESERVE_MEDIA_ACCESS_MODE",
+      "unresolved_questions": [
+        "Dokładny dzień gali nie został podany; twierdzenie o 436 dniach nie jest w tych rozdziałach niezależnie audytowane."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH56",
+          "source_pdf_pages": [
+            249,
+            252
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_PRESENCE_AND_SPEECH",
+          "account_summary": "Opis gali i przemówienia Andrzeja.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH56",
+          "source_pdf_pages": [
+            580,
+            585
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "REMOTE_VIEWER_OF_RECORDING",
+          "account_summary": "Opis zdjęcia publicznego i późniejszego odtworzenia nagrania.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2025-06-19-CORPUS-ICECREAM-ENCOUNTER",
+      "date": {
+        "value": "2025-06-19",
+        "precision": "DAY",
+        "exact_day": "STATED_IN_BOTH_CHAPTERS"
+      },
+      "location": {
+        "name": "Cieszyn — okolice Rynku, lodziarni i ruchliwej ulicy",
+        "precision": "CITY_AND_AREA; EXACT_POINT_UNRESOLVED"
+      },
+      "classification": "SHARED_ENCOUNTER_WITH_ASYMMETRIC_OBSERVATION",
+      "source_alignment": "ANDRZEJ_DIRECT; WERONIKA_DID_NOT_SEE_ENCOUNTER",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH59"
+          ],
+          "account_mode": "FIRST_PERSON_DIRECT_OBSERVATION",
+          "summary": "Andrzej kupuje lody i po wyjściu widzi po drugiej stronie ruchliwej ulicy Zuzię i Larę. Gdy Zuzia go zauważa, odchodzą; Andrzej nie podchodzi ani nie woła córki, powołując się na obowiązujący zakaz.",
+          "limitations": [
+            "Interpretacja reakcji Zuzi jako strachu jest percepcją narratora."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH59"
+          ],
+          "account_mode": "MOTHER_DID_NOT_WITNESS; CHILD_REPORT_AND_LATER_ANDRZEJ_ACCOUNT",
+          "summary": "Weronika opisuje wyjście na lody i późniejszy powrót córek. Sama nie widzi Andrzeja; o jego obecności oraz szczegółach spotkania dowiaduje się z późniejszej relacji, a Zuzia mówi, że widziała tatę.",
+          "limitations": [
+            "Odległość około 30 metrów oraz opis upuszczenia lodów pochodzą z późniejszej relacji Andrzeja, nie z obserwacji Weroniki."
+          ]
+        }
+      ],
+      "shared_core": [
+        "Obie narracje wiążą zdarzenie z 19 czerwca 2025, w Boże Ciało, w okolicy Rynku w Cieszynie.",
+        "Zuzia i Andrzej widzą się po przeciwnych stronach ulicy; nie dochodzi do bezpośredniego kontaktu."
+      ],
+      "differences": [
+        {
+          "topic": "Dostęp do zdarzenia",
+          "andrzej": "Jest bezpośrednim obserwatorem spotkania i opisuje reakcję córki.",
+          "weronika": "Nie widzi spotkania; rekonstruuje je z późniejszej relacji Andrzeja i wypowiedzi Zuzi.",
+          "assessment": "Poziomy dostępu są różne; szczegóły z drugiej ręki muszą pozostać oznaczone."
+        },
+        {
+          "topic": "Opieka nad dziewczynkami",
+          "andrzej": "Opisuje dziewczynki przy krawężniku bez widocznej opieki dorosłych.",
+          "weronika": "Opisuje Dawida zajętego telefonem w pobliżu sklepu, gdy dziewczynki są kilka kroków dalej.",
+          "assessment": "Nie rozstrzygać, czy dzieci były całkowicie bez opieki; opisyują różne punkty obserwacji."
+        }
+      ],
+      "canonical_rule": "DISTINGUISH_DIRECT_OBSERVATION_FROM_LATER_REPORT; DO_NOT_EQUALIZE_SOURCE_ACCESS",
+      "unresolved_questions": [
+        "Dokładne miejsce na ulicy i dokładna odległość nie są potwierdzone z obu perspektyw.",
+        "Nie wyprowadzać intencji Zuzi wyłącznie z opisu Andrzeja."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH59",
+          "source_pdf_pages": [
+            259,
+            261
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_DIRECT_OBSERVATION",
+          "account_summary": "Andrzej opisuje spotkanie z córką po drugiej stronie ulicy.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH59",
+          "source_pdf_pages": [
+            600,
+            606
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "SECONDARY_ACCOUNT_AND_CHILD_REPORT",
+          "account_summary": "Weronika wprost przyznaje, że nie widziała samego spotkania.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2025-06-END-OF-SCHOOL-YEAR",
+      "date": {
+        "value": "2025-06",
+        "precision": "MONTH",
+        "exact_day": "NOT_STATED; END_OF_SCHOOL_YEAR"
+      },
+      "location": {
+        "name": "Szkoła podstawowa Zuzi, Cieszyn; Andrzej po drugiej stronie ulicy",
+        "precision": "CITY_AND_RELATIVE_POSITION"
+      },
+      "classification": "SHARED_SCENE_FROM_OPPOSITE_POSITIONS",
+      "source_alignment": "SHARED_SPATIAL_CORE; GEST_INTENTION_UNRESOLVED",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH62"
+          ],
+          "account_mode": "FIRST_PERSON_DIRECT_OBSERVATION_FROM_DISTANCE",
+          "summary": "Andrzej stoi około stu metrów od szkoły z aparatem i widzi Zuzię w białej sukience. Odczytuje uniesienie jej dłoni jako możliwe rozpoznanie lub próbę przywitania, ale sam dopuszcza, że to może być projekcja jego pragnienia. Dawid obraca dziewczynkę i zasłania widok; Andrzej opuszcza aparat i odchodzi.",
+          "limitations": [
+            "Narrator przyznaje, że nie zna znaczenia gestu Zuzi."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH62"
+          ],
+          "account_mode": "FIRST_PERSON_DIRECT_OBSERVATION_FROM_EVENT_SIDE",
+          "summary": "Weronika widzi Andrzeja z aparatem około stu metrów od szkoły. Zuzia lekko unosi dłoń, lecz matka nie wie, czy to przywitanie, czy próba rozpoznania. Dawid obraca córkę, zasłaniając jej widok; Weronika każe mu zdjąć rękę.",
+          "limitations": [
+            "Nie ustalono, co fotografował Andrzej ani co oznaczał gest Zuzi."
+          ]
+        }
+      ],
+      "shared_core": [
+        "Obie perspektywy umieszczają zdarzenie przy zakończeniu roku szkolnego w czerwcu 2025.",
+        "Andrzej znajduje się około stu metrów od szkoły z aparatem.",
+        "Zuzia unosi dłoń; Dawid obraca ją i zasłania widok.",
+        "Nie dochodzi do bezpośredniego kontaktu."
+      ],
+      "differences": [
+        {
+          "topic": "Znaczenie uniesionej dłoni",
+          "andrzej": "Rozważa, czy córka go rozpoznała i chciała przywitać, ale nie jest pewien.",
+          "weronika": "Nie potrafi stwierdzić, czy córka chciała pomachać, czy tylko sprawdzała, kogo widzi.",
+          "assessment": "Obie narracje utrzymują niepewność; nie zamieniać gestu w potwierdzony kontakt."
+        }
+      ],
+      "canonical_rule": "PRESERVE_AMBIGUOUS_GESTURE_AND_NO_CONTACT",
+      "unresolved_questions": [
+        "Dokładna data zakończenia roku szkolnego nie została podana w rozdziałach.",
+        "Nie ustalać, czy Andrzej wykonał zdjęcie."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH62",
+          "source_pdf_pages": [
+            269,
+            271
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_DIRECT_OBSERVATION_FROM_DISTANCE",
+          "account_summary": "Andrzej opisuje scenę z miejsca obserwacji po przeciwnej stronie ulicy.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH62",
+          "source_pdf_pages": [
+            635,
+            641
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_DIRECT_OBSERVATION_FROM_EVENT_SIDE",
+          "account_summary": "Weronika opisuje uroczystość i własną obserwację Andrzeja z odległości.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2025-07-JEEP-POSSESSION-HEARING",
+      "date": {
+        "value": "2025-07",
+        "precision": "MONTH",
+        "exact_day": "NOT_STATED"
+      },
+      "location": {
+        "name": "Sąd Rejonowy w Cieszynie, sala posiedzeń",
+        "precision": "COURT_AND_CITY"
+      },
+      "classification": "SHARED_PROCEDURAL_EVENT",
+      "source_alignment": "SAME_HEARING; INCOMPLETE_TRANSCRIPT_AND_NO_OUTCOME",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH60"
+          ],
+          "account_mode": "FIRST_PERSON_COURT_PARTICIPANT",
+          "summary": "Andrzej opisuje rozprawę o wydanie Jeepa i odpowiedzi Weroniki oraz jej pełnomocnika o miejscu przechowywania auta, naprawie i osobie zajmującej się pojazdem.",
+          "limitations": [
+            "Interpretacja odpowiedzi jako unikania wykonania orzeczenia należy do narratora; rozdział nie zawiera niezależnego potwierdzenia lokalizacji pojazdu."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH60"
+          ],
+          "account_mode": "FIRST_PERSON_COURT_PARTICIPANT_WITH_INCOMPLETE_TRANSCRIPT",
+          "summary": "Weronika opisuje posiedzenie dotyczące przywrócenia Andrzejowi posiadania Jeepa. Przytacza niepełną transkrypcję, w której nie potrafi podać aktualnego miejsca pojazdu ani zakończenia naprawy.",
+          "limitations": [
+            "Transkrypcja jest niekompletna i urywa się; narratorka nie dopisuje brakujących zeznań. Posiedzenie nie ma w rozdziale opisanego rozstrzygnięcia."
+          ]
+        }
+      ],
+      "shared_core": [
+        "Oboje opisują posiedzenie w lipcu 2025 dotyczące Jeepa.",
+        "Pytania sądu dotyczą miejsca pojazdu i powodów, dla których nie został przekazany Andrzejowi.",
+        "Rozdziały nie podają końcowego rozstrzygnięcia z tego posiedzenia."
+      ],
+      "differences": [
+        {
+          "topic": "Przedstawienie stanu pojazdu i odpowiedzi Weroniki",
+          "andrzej": "Eksponuje sprzeczności w odpowiedziach oraz interpretuje je jako uchylanie się od zwrotu auta.",
+          "weronika": "Przytacza niepełną transkrypcję, początkową informację o parkingu i późniejsze przyznanie, że nie zna aktualnego miejsca pojazdu.",
+          "assessment": "Nie wyciągać wniosku o własności ani końcowym wyniku postępowania; sprawa w tych rozdziałach dotyczy posiadania."
+        }
+      ],
+      "canonical_rule": "PRESERVE_INCOMPLETE_TRANSCRIPT; DO_NOT_INFER_OWNERSHIP_OR_OUTCOME",
+      "unresolved_questions": [
+        "Aktualna lokalizacja Jeepa pozostaje nieustalona w obu opisach.",
+        "Brak rozstrzygnięcia z lipcowego posiedzenia w obu rozdziałach."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH60",
+          "source_pdf_pages": [
+            262,
+            266
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_COURT_PARTICIPANT",
+          "account_summary": "Opis uczestnictwa Andrzeja w rozprawie.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH60",
+          "source_pdf_pages": [
+            607,
+            629
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_COURT_PARTICIPANT_WITH_INCOMPLETE_TRANSCRIPT",
+          "account_summary": "Opis uczestnictwa Weroniki i niepełnej transkrypcji.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2025-10-OZSS-SESSION",
+      "date": {
+        "value": "2025-10",
+        "precision": "MONTH",
+        "exact_day": "NOT_STATED"
+      },
+      "location": {
+        "name": "Placówka OZSS w Cieszynie",
+        "precision": "INSTITUTION_AND_CITY"
+      },
+      "classification": "SHARED_PROCEDURAL_EVENT_WITH_REPORTED_DETAIL",
+      "source_alignment": "BOTH_PRESENT; ROOM_LOCKING_DETAIL_HAS_ASYMMETRIC_SOURCE",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH65"
+          ],
+          "account_mode": "FIRST_PERSON_DIRECT_PARTICIPANT",
+          "summary": "Andrzej opisuje przyjazd na badanie OZSS, odprowadzenie do małego pomieszczenia bez okien i zamknięcie drzwi na klucz; słyszy, że ma to związek z zakazem zbliżania i obecnością córki w placówce.",
+          "limitations": [
+            "Interpretacja procedury jako potraktowania go jak zagrożenia jest oceną narratora."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH65"
+          ],
+          "account_mode": "DIRECT_PRESENCE; ROOM_DETAIL_RELAYED_LATER",
+          "summary": "Weronika przyjeżdża z Zuzią, widzi Andrzeja na korytarzu i obserwuje rozdzielenie dróg rodziców. O zamknięciu go w pomieszczeniu dowiaduje się później z jego relacji; nie widzi samego zdarzenia.",
+          "limitations": [
+            "Nie opisuje przebiegu badania Andrzeja ani prywatnej rozmowy Zuzi."
+          ]
+        }
+      ],
+      "shared_core": [
+        "Oboje opisują badanie OZSS w październiku 2025 w Cieszynie.",
+        "Andrzej i Weronika przebywają w tym samym obiekcie, a Zuzia jest badana osobno."
+      ],
+      "differences": [
+        {
+          "topic": "Zamknięcie Andrzeja w osobnym pomieszczeniu",
+          "andrzej": "Opisuje je jako bezpośrednie doświadczenie.",
+          "weronika": "Nie obserwuje zamknięcia; przytacza je jako późniejszą relację Andrzeja.",
+          "assessment": "Zdarzenie ma bezpośredni opis tylko w narracji Andrzeja; wersja Weroniki nie jest niezależnym potwierdzeniem."
+        }
+      ],
+      "canonical_rule": "MARK_SECONDARY_ACCOUNT_EXPLICITLY; DO_NOT_COUNT_AS_INDEPENDENT_CORROBORATION",
+      "unresolved_questions": [
+        "Nie ma pełnego protokołu badania ani końcowej opinii w tych rozdziałach.",
+        "Treść osobnej rozmowy Zuzi nie jest ujawniona."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH65",
+          "source_pdf_pages": [
+            279,
+            281
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_DIRECT_PARTICIPANT",
+          "account_summary": "Andrzej opisuje własne oczekiwanie i pomieszczenie.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH65",
+          "source_pdf_pages": [
+            655,
+            660
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "DIRECT_PRESENCE_WITH_LATER_RELAYED_DETAIL",
+          "account_summary": "Weronika widzi obecność Andrzeja, ale opis zamknięcia przypisuje jego późniejszej relacji.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2025-10-OZSS-OPINION",
+      "date": {
+        "value": "2025-10",
+        "precision": "MONTH",
+        "exact_day": "NOT_STATED"
+      },
+      "location": {
+        "name": "Mieszkania narratorów; sam dokument OZSS dotyczy badania w Cieszynie",
+        "precision": "DOCUMENT_LOCATION_NOT_ESTABLISHED"
+      },
+      "classification": "SHARED_DOCUMENT_REFERENCED_IN_BOTH_NARRATIVES",
+      "source_alignment": "SAME_REPORTED_OPINION; SELECTED_EXCERPTS_ONLY",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH67"
+          ],
+          "account_mode": "DOCUMENT_READER_QUOTING_SELECTED_EXCERPTS",
+          "summary": "Andrzej czyta opinię OZSS i przytacza fragmenty oceniające wypowiedź Zuzi, wpływ matki oraz zalecenie stopniowego wprowadzania kontaktów pod nadzorem po zniesieniu zakazu.",
+          "limitations": [
+            "Nie ma pełnego dokumentu OZSS; są to fragmenty relacjonowane przez narratora."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH67"
+          ],
+          "account_mode": "DOCUMENT_READER_QUOTING_SELECTED_EXCERPTS",
+          "summary": "Weronika czyta opinię i opisuje wnioski o prawdopodobnym wpływie matki, dewaluowaniu ojca, podtrzymywaniu lęku oraz rekomendacji nadzorowanych kontaktów po zniesieniu zakazu.",
+          "limitations": [
+            "Nie przytacza całego dokumentu ani pełnego kontekstu każdego wniosku."
+          ]
+        }
+      ],
+      "shared_core": [
+        "Obie narracje opisują lekturę opinii OZSS w październiku 2025.",
+        "Obie przytaczają ocenę wypowiedzi dziecka i rekomendację stopniowych kontaktów pod nadzorem, warunkowaną zniesieniem zakazu."
+      ],
+      "differences": [
+        {
+          "topic": "Akcenty i interpretacja opinii",
+          "andrzej": "Koncentruje się na zakwestionowaniu zarzutu szarpania i na możliwości wznowienia kontaktów.",
+          "weronika": "Konfrontuje opinię z własną rozmową z córką i reaguje na ocenę wpływu matki.",
+          "assessment": "Dwa odczytania wybranych fragmentów tego samego dokumentu; bez pełnego dokumentu nie wolno dopowiadać zakresu ani kontekstu."
+        }
+      ],
+      "canonical_rule": "TREAT_AS_ONE_UNAVAILABLE_PRIMARY_DOCUMENT_WITH_TWO_NARRATIVE_EXCERPTS",
+      "unresolved_questions": [
+        "Brak kompletnego, niezależnie dołączonego dokumentu OZSS.",
+        "Nie wiadomo, czy poza cytowanymi fragmentami istniały zastrzeżenia lub dodatkowe zalecenia."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH67",
+          "source_pdf_pages": [
+            285,
+            287
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "DOCUMENT_READER_QUOTING_SELECTED_EXCERPTS",
+          "account_summary": "Andrzej przytacza fragmenty opinii.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH67",
+          "source_pdf_pages": [
+            669,
+            674
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "DOCUMENT_READER_QUOTING_SELECTED_EXCERPTS",
+          "account_summary": "Weronika przytacza wybrane fragmenty opinii.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2025-10-APPEAL-ORDER",
+      "date": {
+        "value": "2025-10",
+        "precision": "MONTH",
+        "exact_day": "NOT_STATED"
+      },
+      "location": {
+        "name": "Sąd Apelacyjny — siedziba i miejscowość nieustalone w tych rozdziałach",
+        "precision": "COURT_LEVEL_ONLY"
+      },
+      "classification": "SHARED_PROCEDURAL_DECISION_REPORTED_BY_COUNSEL",
+      "source_alignment": "SAME_OUTCOME_REPORTED; DIFFERENT_CHANNEL_AND_INTERPRETATION",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH68"
+          ],
+          "account_mode": "OUTCOME_RELAYED_BY_HIS_LAWYER_BY_PHONE",
+          "summary": "Andrzej otrzymuje telefon od pełnomocnika, który informuje o oddaleniu apelacji i czyta wybrane fragmenty uzasadnienia; Andrzej zaprzecza przytoczonym zarzutom.",
+          "limitations": [
+            "Narrator nie ma w tym rozdziale pełnego egzemplarza uzasadnienia."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH68"
+          ],
+          "account_mode": "OUTCOME_RELAYED_TO_HER_BY_MESSAGE_OR_COUNSEL",
+          "summary": "Weronika otrzymuje wiadomość o nieuwzględnieniu żądania Andrzeja i utrzymaniu zakazu; przytacza wybrane fragmenty uzasadnienia i opisuje własną reakcję.",
+          "limitations": [
+            "Nie przedstawia pełnego pisemnego rozstrzygnięcia ani wszystkich motywów sądu."
+          ]
+        }
+      ],
+      "shared_core": [
+        "Obie narracje podają, że w październiku 2025 apelacja Andrzeja nie została uwzględniona, a zakaz pozostał w mocy.",
+        "Obie przytaczają fragmenty uzasadnienia odnoszące się do zarzutów inwigilacji, nagrywania i gróźb."
+      ],
+      "differences": [
+        {
+          "topic": "Sposób otrzymania decyzji i jej znaczenie",
+          "andrzej": "Otrzymuje informację telefonicznie od swojego pełnomocnika i kwestionuje zarzuty.",
+          "weronika": "Otrzymuje wiadomość o wyniku i reaguje ulgą, lecz konfrontuje ją z treścią opinii OZSS.",
+          "assessment": "Wspólny raportowany wynik; kanał i emocjonalna interpretacja różne. Nie zastępować pełnego uzasadnienia streszczeniami narratorów."
+        }
+      ],
+      "canonical_rule": "RECORD_REPORTED_OUTCOME; DO_NOT_RECONSTRUCT_MISSING_JUDGMENT",
+      "unresolved_questions": [
+        "Dokładny dzień decyzji, pełne uzasadnienie i pełny zakres rozstrzygnięcia nie są dostępne w tych rozdziałach."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH68",
+          "source_pdf_pages": [
+            288,
+            290
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "OUTCOME_RELAYED_BY_COUNSEL",
+          "account_summary": "Andrzej otrzymuje telefoniczny przekaz od swojego pełnomocnika.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH68",
+          "source_pdf_pages": [
+            675,
+            681
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "OUTCOME_RELAYED_TO_HER",
+          "account_summary": "Weronika otrzymuje wiadomość i czyta wybrane fragmenty uzasadnienia.",
+          "limitations": []
+        }
+      ]
+    }
+  ],
+  "disputed_claims": [
+    {
+      "id": "CLM-2024-03-19-ALLEGED-DEATH-THREAT",
+      "claimed_date": {
+        "value": "2024-03-19",
+        "precision": "DAY",
+        "status": "DATE_OF_ALLEGED_EVENT_AS_REPORTED"
+      },
+      "claim_summary": "Anonimowy świadek miał według oświadczenia przedstawionego na posiedzeniu w czerwcu 2025 słyszeć groźbę pozbawienia Weroniki życia ze strony Andrzeja.",
+      "appearing_in_event": "EVT-2025-06-COURT-RESTRICTION-HEARING",
+      "source_chapters": [
+        "AND-CH58",
+        "WER-CH58"
+      ],
+      "status": "ALLEGATION_REPORTED_NOT_INDEPENDENTLY_ESTABLISHED",
+      "handling_rule": "Do not add this as an established event. Preserve anonymity and source attribution; the books do not provide the underlying statement or the witness identity."
+    }
+  ]
+}
