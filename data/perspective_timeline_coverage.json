@@ -11,20 +11,20 @@
     "bonus_slots_excluded": 6
   },
   "summary": {
-    "chapters_with_at_least_one_event_link": 61,
-    "chapters_pending_cross_campaign_alignment": 79,
+    "chapters_with_at_least_one_event_link": 70,
+    "chapters_pending_cross_campaign_alignment": 70,
     "exact_date_overlap_candidates": 51,
     "candidates_not_yet_linked": 28,
     "by_campaign": {
       "andrzej": {
         "total": 70,
-        "linked": 31,
-        "pending": 39
+        "linked": 36,
+        "pending": 34
       },
       "weronika": {
         "total": 70,
-        "linked": 30,
-        "pending": 40
+        "linked": 34,
+        "pending": 36
       }
     }
   },
@@ -217,8 +217,10 @@
       "exact_dates": [
         "2024-03-03"
       ],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-03-03-AQUAPARK-OUTING"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "AND-CH13",
@@ -346,8 +348,10 @@
       "exact_dates": [
         "2024-03-27"
       ],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-03-27-PARALLEL-RELOCATION"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "AND-CH21",
@@ -416,8 +420,10 @@
       "exact_dates": [
         "2024-04-01"
       ],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-04-01-PARALLEL-HEALTH-CRISIS-AND-CHILD-QUESTION"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "AND-CH26",
@@ -432,8 +438,10 @@
       "exact_dates": [
         "2024-04-01"
       ],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-04-01-PARALLEL-HEALTH-CRISIS-AND-CHILD-QUESTION"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "AND-CH27",
@@ -467,7 +475,8 @@
         "2024-04-03"
       ],
       "linked_event_ids": [
-        "EVT-2024-04-03-MEDIATION"
+        "EVT-2024-04-03-MEDIATION",
+        "EVT-2024-04-03-EVENING-PARALLEL-AFTERMATH"
       ],
       "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
@@ -704,8 +713,10 @@
         "2024-06-04",
         "2024-06-05"
       ],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-06-05-PARALLEL-LEGAL-AND-FAMILY-DAY"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "AND-CH43",
@@ -1356,7 +1367,8 @@
         "2024-03-03"
       ],
       "linked_event_ids": [
-        "EVT-2024-03-03-ZUZIA-RECORDING"
+        "EVT-2024-03-03-ZUZIA-RECORDING",
+        "EVT-2024-03-03-AQUAPARK-OUTING"
       ],
       "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
@@ -1489,8 +1501,10 @@
       "exact_dates": [
         "2024-03-27"
       ],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-03-27-PARALLEL-RELOCATION"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "WER-CH21",
@@ -1569,8 +1583,10 @@
       "exact_dates": [
         "2024-04-01"
       ],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-04-01-PARALLEL-HEALTH-CRISIS-AND-CHILD-QUESTION"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "WER-CH26",
@@ -1623,8 +1639,10 @@
       "exact_dates": [
         "2024-04-03"
       ],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-04-03-EVENING-PARALLEL-AFTERMATH"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "WER-CH29",
@@ -1849,8 +1867,10 @@
       "exact_dates": [
         "2024-06-05"
       ],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-06-05-PARALLEL-LEGAL-AND-FAMILY-DAY"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "WER-CH43",
@@ -2903,6 +2923,6 @@
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach."
     }
   ],
-  "timeline_event_count": 28,
+  "timeline_event_count": 33,
   "last_recalculated_from_timeline_commit": "pending-current-timeline-update"
 }
