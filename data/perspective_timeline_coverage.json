@@ -11,8 +11,8 @@
     "bonus_slots_excluded": 6
   },
   "summary": {
-    "chapters_with_at_least_one_event_link": 70,
-    "chapters_pending_cross_campaign_alignment": 70,
+    "chapters_with_at_least_one_event_link": 71,
+    "chapters_pending_cross_campaign_alignment": 69,
     "exact_date_overlap_candidates": 51,
     "candidates_not_yet_linked": 28,
     "by_campaign": {
@@ -23,8 +23,8 @@
       },
       "weronika": {
         "total": 70,
-        "linked": 34,
-        "pending": 36
+        "linked": 35,
+        "pending": 35
       }
     }
   },
@@ -236,7 +236,8 @@
         "2024-03-03"
       ],
       "linked_event_ids": [
-        "EVT-2024-03-03-ZUZIA-RECORDING"
+        "EVT-2024-03-03-ZUZIA-RECORDING",
+        "EVT-2024-03-03-RETURN-FROM-ZORY-AND-PACKING"
       ],
       "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
@@ -1308,8 +1309,11 @@
         "2024-02-26"
       ],
       "linked_event_ids": [
+        "EVT-2024-02-20-KIDDY-PARK",
+        "EVT-2024-02-24-PARENTS-VISIT",
         "EVT-2024-02-24-ANDRZEJ-DAWID-PHONE-CALL",
-        "EVT-2024-02-25-DAWID-POLICE-CALL"
+        "EVT-2024-02-25-DAWID-POLICE-CALL",
+        "EVT-2024-02-26-CAFE-MONIKA"
       ],
       "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
@@ -1387,7 +1391,8 @@
         "2024-03-03"
       ],
       "linked_event_ids": [
-        "EVT-2024-03-03-ZUZIA-RECORDING"
+        "EVT-2024-03-03-ZUZIA-RECORDING",
+        "EVT-2024-03-03-RETURN-FROM-ZORY-AND-PACKING"
       ],
       "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
@@ -1676,8 +1681,10 @@
       "exact_dates": [
         "2024-04-05"
       ],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-04-05-MOVING-AND-ALTERCATION"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "WER-CH31",
@@ -2923,6 +2930,6 @@
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach."
     }
   ],
-  "timeline_event_count": 33,
+  "timeline_event_count": 34,
   "last_recalculated_from_timeline_commit": "pending-current-timeline-update"
 }
