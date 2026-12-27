@@ -41,7 +41,7 @@ def _validate_date(value: Any, precision: Any, where: str) -> list[str]:
         return errors
 
     if precision == "DAY" or precision == "NIGHT_WITH_POSSIBLE_CROSSING":
-        if not re.fullmatch(r"\\d{4}-\\d{2}-\\d{2}", value):
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
             errors.append(f"{where}.value must use YYYY-MM-DD for {precision}")
         else:
             try:
@@ -49,14 +49,14 @@ def _validate_date(value: Any, precision: Any, where: str) -> list[str]:
             except ValueError:
                 errors.append(f"{where}.value is not a valid calendar date")
     elif precision == "MONTH":
-        if not re.fullmatch(r"\\d{4}-\\d{2}", value):
+        if not re.fullmatch(r"\d{4}-\d{2}", value):
             errors.append(f"{where}.value must use YYYY-MM for MONTH precision")
         else:
             year, month = (int(part) for part in value.split("-"))
             if not 1 <= month <= 12 or year < 1:
                 errors.append(f"{where}.value is not a valid month")
     elif precision == "RANGE":
-        if not re.fullmatch(r"\\d{4}-\\d{2}-\\d{2}/\\d{4}-\\d{2}-\\d{2}", value):
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}/\d{4}-\d{2}-\d{2}", value):
             errors.append(f"{where}.value must use YYYY-MM-DD/YYYY-MM-DD for RANGE precision")
         else:
             left, right = value.split("/")
@@ -67,7 +67,7 @@ def _validate_date(value: Any, precision: Any, where: str) -> list[str]:
             except ValueError:
                 errors.append(f"{where}.value contains an invalid date")
     elif precision == "SEASON":
-        if not re.fullmatch(r"(?:wiosna|lato|jesie[nń]|zima) 20\\d{2}", value, re.IGNORECASE):
+        if not re.fullmatch(r"(?:wiosna|lato|jesie[nń]|zima) 20\d{2}", value, re.IGNORECASE):
             errors.append(f"{where}.value must name a Polish season and year")
     elif precision == "UNKNOWN" and value.upper() not in {"UNKNOWN", "NIEUSTALONA", "NIEUSTALONE"}:
         errors.append(f"{where}.value must explicitly state an unknown date")
@@ -151,7 +151,7 @@ def validate_timeline(timeline: dict[str, Any], register: dict[str, Any]) -> lis
         else:
             errors.extend(_validate_date(date_data.get("value"), date_data.get("precision"), f"{where}.date"))
             date_value = date_data.get("value")
-            if isinstance(date_value, str) and re.match(r"^20\\d{2}-\\d{2}", date_value):
+            if isinstance(date_value, str) and re.match(r"^20\d{2}-\d{2}", date_value):
                 seen_months.append(date_value[:7])
 
         location = event.get("location")
