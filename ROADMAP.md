@@ -6,7 +6,7 @@
 **Gałąź wykonawcza:** main — jedyna dozwolona  
 **Źródło prawdy:** ten plik.  
 **Stan planu:** BASELINE USTALONY; PRODUKT NIEUKOŃCZONY.  
-**Aktualny punkt:** SRC-002 — przegląd treści źródłowych; stan: Andrzej 70/70, Weronika 50/70 rozdziałów głównych.
+**Aktualny punkt:** SRC-002 — przegląd treści źródłowych; stan: Andrzej 70/70, Weronika 55/70 rozdziałów głównych.
 
 ---
 
@@ -666,7 +666,7 @@ GOV-001 i GOV-002 są zamykane przez commit dodający ten plik i wskazanie go w 
 
 Bieżący punkt wykonawczy: **SRC-002 — ukończenie źródłowego przeglądu metadanych 70 rozdziałów głównych każdej kampanii oraz walidacja sześciu bonusów post-game.**
 
-Aktualny postęp przeglądu treści: Andrzej 70/70, Weronika 50/70 (łącznie 120/140 rozdziałów głównych). Sześć slotów bonusowych ma osobne identyfikatory, warunki odblokowania i status źródła; nie oznacza to ukończenia ich adaptacji ani produkcji.
+Aktualny postęp przeglądu treści: Andrzej 70/70, Weronika 55/70 (łącznie 125/140 rozdziałów głównych). Sześć slotów bonusowych ma osobne identyfikatory, warunki odblokowania i status źródła; nie oznacza to ukończenia ich adaptacji ani produkcji.
 
 Zakres bieżącego punktu:
 1. przejrzeć WER-CH41–70 na podstawie kanonicznego PDF, zapisując osobno fakty, relację narratorki i nierozstrzygnięte kwestie;
@@ -682,4 +682,4 @@ Zakres bieżącego punktu:
 | Wersja | Zmiana |
 |---|---|
 | 1.0 | Utworzenie nadrzędnej roadmapy; objęcie dwóch książek, 143 rekordów indeksu źródłowego, 140 rozdziałów głównych, sześciu bonusów post-game (146 slotów grywalnych), 82 rekordów dodatków i trzech DLC |
-| 1.1 | Ujednolicenie liczby grywalnych rozdziałów i indeksu źródeł; doprecyzowanie kryteriów QA/release; aktualizacja postępu SRC-002 do 120/140 rozdziałów głównych po przeglądzie WER-CH36–50 |
+| 1.1 | Ujednolicenie liczby grywalnych rozdziałów i indeksu źródeł; doprecyzowanie kryteriów QA/release; aktualizacja postępu SRC-002 do 125/140 rozdziałów głównych po przeglądzie WER-CH36–55 |
