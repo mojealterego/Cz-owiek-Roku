@@ -4931,7 +4931,7 @@
       "campaign_id": "weronika",
       "chapter_number": 36,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -4944,26 +4944,45 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "2 maja 2024 roku, w swoje czterdzieste urodziny, Weronika otrzymuje od Zuzi papierowe serce. Przed wieczornym wernisażem Andrzeja odwiedza restaurację „EkoTradycja”, gdzie pod czarnymi płachtami przygotowano wystawę, i wysyła Andrzejowi wiadomość, że nie zgadza się na publikację swojego wizerunku. Po zaproszeniu jej i Dawida na otwarcie odmawia udziału, obawiając się publicznej konfrontacji. Później ogląda nagranie z wernisażu: Andrzej opowiada o zmianie dziesięcioletniego projektu portretowego i odsłania nową serię zdjęć Wiktorii, która spotyka się z aplauzem. Weronika prywatnie uznaje talent byłego męża, lecz nie mówi tego Dawidowi. Nie pozwala Zuzi obejrzeć nagrania; córka zwraca się do czerwonej figurki słowami, że tata także potrafi robić piękne rzeczy. Wydarzenia i komentarze są przedstawione z subiektywnej perspektywy Weroniki.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Dawid",
+        "Andrzej",
+        "Wiktoria"
+      ],
+      "dates": [
+        "2 maja 2024 — czterdzieste urodziny Weroniki i dzień wernisażu"
+      ],
+      "locations": [
+        "Cieszyn — restauracja „EkoTradycja”",
+        "Cieszyn — hostel, nazwa niepodana w rozdziale"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          373,
+          385
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_EXPLICITLY_STATED_IN_CHAPTER"
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Wernisaż Projekt W w dniu czterdziestych urodzin Weroniki",
+      "date_status": "DATE_EXPLICITLY_STATED_IN_CHAPTER"
     },
     {
       "id": "WER-CH37",
       "campaign_id": "weronika",
       "chapter_number": 37,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -4976,26 +4995,44 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Kilka dni po wernisażu prawnik Wojciech informuje Weronikę o postanowieniu: wniosek dotyczący telefonu został oddalony, natomiast sąd nakazał jej niezwłocznie przywrócić Andrzejowi posiadanie Jeepa. Jest to informacja o posiadaniu pojazdu, a nie rozstrzygnięcie w tym rozdziale o jego własności. Weronika przekazuje wiadomość Dawidowi; on chce konfrontacji z Andrzejem, ale ona woli najpierw skontaktować się z prawnikiem. Rozmowa z Zuzią ujawnia, że córka pamięta obietnicę ojca wspólnej jazdy Jeepem. Zuzia przygotowuje różową gwiazdkę z napisem „DLA TATY”. Weronika jej nie wysyła, lecz zachowuje kartkę i odwraca napis do ściany. Rozdział nie podaje nazwy sądu ani dalszego wyniku sporu o samochód.",
+      "characters": [
+        "Weronika",
+        "Wojciech (prawnik)",
+        "Dawid",
+        "Zuzia",
+        "Andrzej"
+      ],
+      "dates": [
+        "maj 2024 — kilka dni po wernisażu; dokładna data postanowienia nie została podana w rozdziale"
+      ],
+      "locations": [
+        "Cieszyn — hostel, nazwa niepodana w rozdziale"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          386,
+          398
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_CONTEXT_ONLY; EXACT_DATE_NOT_STATED"
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Postanowienie dotyczące telefonu i posiadania Jeepa; gwiazdka „DLA TATY”",
+      "date_status": "DATE_CONTEXT_ONLY; EXACT_DATE_NOT_STATED"
     },
     {
       "id": "WER-CH38",
       "campaign_id": "weronika",
       "chapter_number": 38,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -5008,26 +5045,46 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W maju 2024 Weronika odbiera telefon od matki Anny dotyczący mieszkania w Łęcznej. Anna twierdzi, że Andrzej uruchomił działania związane z lokalem, wspomina o zadłużeniu w wysokości 26 000 zł i obawia się utraty mieszkania, ale nie przekazuje Weronice dokumentów pozwalających sprawdzić te informacje. Weronika prosi o zdjęcia pism i szczegóły, a następnie omawia sprawę z Dawidem w jego warsztacie; rozmowa ujawnia, że oboje oczekują od siebie innego rodzaju wsparcia. Zuzia ponownie pokazuje gwiazdkę „DLA TATY” i pyta, czy matka przekaże ją ojcu. Weronika odkłada decyzję, odpowiadając „zobaczymy”, a w notatniku zapisuje sprawy dotyczące Jeepa i Łęcznej, po czym skreśla imię Zuzi, zaznaczając, że córka nie jest kolejną sprawą do załatwienia. Informacje o długu i sytuacji mieszkaniowej pozostają na tym etapie relacją Anny, niezweryfikowaną dokumentami w rozdziale.",
+      "characters": [
+        "Weronika",
+        "Anna",
+        "Zuzia",
+        "Dawid",
+        "Andrzej (wspominany)"
+      ],
+      "dates": [
+        "maj 2024 — dokładna data niepodana"
+      ],
+      "locations": [
+        "Cieszyn — hostel, nazwa niepodana w rozdziale",
+        "Cieszyn — warsztat samochodowy Dawida",
+        "Łęczna — mieszkanie Anny, którego sytuacja jest relacjonowana telefonicznie"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          399,
+          412
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_CONTEXT_ONLY; EXACT_DATE_NOT_STATED"
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Telefon Anny w sprawie mieszkania w Łęcznej i notatnik Weroniki",
+      "date_status": "DATE_CONTEXT_ONLY; EXACT_DATE_NOT_STATED"
     },
     {
       "id": "WER-CH39",
       "campaign_id": "weronika",
       "chapter_number": 39,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -5040,26 +5097,46 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W maju 2024 Anna przekazuje Weronice kolejne, niespójne informacje o sytuacji w mieszkaniu w Łęcznej: najpierw mówi, że Andrzej stoi pod drzwiami, a później twierdzi, że wszedł do środka. Weronika nie widzi zdarzenia ani dokumentów; prosi matkę o zdjęcia pism lub numer sprawy, ale ich nie otrzymuje. Anna zarzuca córce, że opowiada się po stronie Andrzeja. Zuzia rysuje dom z czterema postaciami, po czym jedną skreśla i nie chce jednoznacznie powiedzieć, kogo usunęła z rysunku. Podczas wizyty w cukierni wspomina brązowy fotel babci i rzeczy stojące przy drzwiach mieszkania, które tata miał wcześniej zapowiadać posprzątać. Później Anna ponownie nagrywa wiadomość głosową, przedstawiając własną wersję wydarzeń. Weronika dzwoni do Dawida, ale nie uzyskuje od niego deklaracji wyjazdu do Łęcznej. Rozdział kończy się obrazem rysunku Zuzi, na którym kwiaty przykrywają wcześniejsze ślady; sama narratorka pozostaje bez potwierdzonych informacji o tym, co faktycznie wydarzyło się w mieszkaniu.",
+      "characters": [
+        "Weronika",
+        "Anna",
+        "Zuzia",
+        "Andrzej (wspominany)",
+        "Dawid"
+      ],
+      "dates": [
+        "maj 2024 — dokładna data niepodana"
+      ],
+      "locations": [
+        "Cieszyn — hostel, nazwa niepodana w rozdziale",
+        "Cieszyn — cukiernia, nazwa niepodana",
+        "Łęczna — mieszkanie Anny, miejsce zdarzeń opisywanych wyłącznie w relacjach telefonicznych"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          413,
+          425
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_CONTEXT_ONLY; EXACT_DATE_NOT_STATED"
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Sprzeczne wiadomości Anny o obecności Andrzeja w mieszkaniu w Łęcznej",
+      "date_status": "DATE_CONTEXT_ONLY; EXACT_DATE_NOT_STATED"
     },
     {
       "id": "WER-CH40",
       "campaign_id": "weronika",
       "chapter_number": 40,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -5072,19 +5149,43 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Pod koniec maja 2024, po rozmowie z Dawidem w jego warsztacie o kolejnych wiadomościach Anny dotyczących Łęcznej, Weronika wyjeżdża samochodem i widzi motocyklistę. Rozdział przedstawia dwie alternatywne rekonstrukcje: w jednej narratorka świadomie chce przypisać zdarzenie Andrzejowi, by ponownie ściągnąć na niego kłopoty; w drugiej bierze anonimowego motocyklistę za męża, choć sama przyznaje, że nie rozpoznała twarzy i nie potrafi ocenić wiarygodności wspomnienia. Dzwoni na policję i zgłasza, że Andrzej próbował staranować jej samochód, jednocześnie stwierdzając, że nie doszło do zderzenia i nie ma potwierdzenia, kto prowadził motocykl. Dawid pyta ją wprost, czy widziała Andrzeja; Weronika odpowiada, że widziała motocyklistę. W rozmowie z Zuzią pojawia się temat tatuażu z portretem matki na plecach ojca. Dopiero z późniejszej relacji Andrzeja Weronika dowiaduje się, że tego dnia od rana przebywał w studiu tatuażu Tomka, gdzie zakrywał jej portret; według odczytanej przez nią relacji Tomek potwierdził jego obecność policjantowi, a w studiu były jeszcze trzy osoby. Weronika nie była świadkiem tej rozmowy. Rozdział celowo nie rozstrzyga, która rekonstrukcja zdarzenia drogowego jest prawdziwa; narratorka przyznaje, że żadna nie potwierdza obecności Andrzeja na motocyklu, choć samo zgłoszenie na policję pozostaje faktem.",
+      "characters": [
+        "Weronika",
+        "Dawid",
+        "Zuzia",
+        "Lara",
+        "Andrzej (wspominany)",
+        "Anna (wspominana)",
+        "Tomek",
+        "aspirant Szpak"
+      ],
+      "dates": [
+        "koniec maja 2024"
+      ],
+      "locations": [
+        "Cieszyn — warsztat samochodowy Dawida",
+        "Cieszyn — droga i skrzyżowanie, dokładne miejsce niepodane",
+        "Cieszyn — sklep, w którym Weronika robi zakupy; nazwa niepodana",
+        "Studio tatuażu Tomka — miejsce pobytu Andrzeja według później odczytanej przez Weronikę relacji"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          426,
+          439
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_CONTEXT_ONLY; END_OF_MAY_2024_EXPLICITLY_STATED"
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Dwie rekonstrukcje spotkania z motocyklistą i zgłoszenie na policję",
+      "date_status": "DATE_CONTEXT_ONLY; END_OF_MAY_2024_EXPLICITLY_STATED"
     },
     {
       "id": "WER-CH41",
@@ -6203,10 +6304,12 @@
       "bonus_chapters_reviewed": 0
     },
     "weronika": {
-      "chapters_reviewed": 35,
+      "chapters_reviewed": 40,
       "chapters_total": 70,
       "bonus_chapters_total": 3,
-      "bonus_chapters_reviewed": 0
+      "bonus_chapters_reviewed": 0,
+      "completed_source_chapters": 40,
+      "total_source_chapters": 70
     }
   },
   "postgame_bonus": [
