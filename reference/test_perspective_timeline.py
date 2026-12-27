@@ -6,7 +6,7 @@ import json
 import unittest
 from pathlib import Path
 
-from perspective_timeline import validate_timeline
+from perspective_timeline import validate_coverage, validate_timeline
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -19,6 +19,9 @@ class PerspectiveTimelineTests(unittest.TestCase):
     def setUpClass(cls) -> None:
         cls.timeline = json.loads(TIMELINE_PATH.read_text(encoding="utf-8"))
         cls.register = json.loads(REGISTER_PATH.read_text(encoding="utf-8"))
+        cls.coverage = json.loads(
+            (ROOT / "data" / "perspective_timeline_coverage.json").read_text(encoding="utf-8")
+        )
 
     def assert_rejected(self, timeline: dict, expected_fragment: str) -> None:
         errors = validate_timeline(timeline, self.register)
@@ -29,6 +32,36 @@ class PerspectiveTimelineTests(unittest.TestCase):
 
     def test_current_source_timeline_passes(self) -> None:
         self.assertEqual(validate_timeline(self.timeline, self.register), [])
+
+    def test_current_chapter_coverage_passes(self) -> None:
+        self.assertEqual(
+            validate_coverage(self.coverage, self.timeline, self.register),
+            [],
+        )
+
+    def test_missing_main_chapter_coverage_is_rejected(self) -> None:
+        candidate = copy.deepcopy(self.coverage)
+        candidate["chapters"] = candidate["chapters"][1:]
+        errors = validate_coverage(candidate, self.timeline, self.register)
+        self.assertTrue(any("coverage is missing main chapters" in error for error in errors))
+
+    def test_stale_event_link_is_rejected(self) -> None:
+        candidate = copy.deepcopy(self.coverage)
+        row = next(item for item in candidate["chapters"] if item["linked_event_ids"])
+        row["linked_event_ids"].append("EVT-NOT-REGISTERED")
+        errors = validate_coverage(candidate, self.timeline, self.register)
+        self.assertTrue(any("unknown linked event ids" in error for error in errors))
+
+    def test_date_candidate_cannot_link_unrelated_event(self) -> None:
+        candidate = copy.deepcopy(self.coverage)
+        row = next(
+            item for item in candidate["exact_date_overlap_candidates"]
+            if item["status"] == "PENDING_SOURCE_PASSAGE_COMPARISON"
+        )
+        row["status"] = "LINKED_TO_REGISTERED_EVENT"
+        row["linked_event_id"] = self.timeline["events"][0]["id"]
+        errors = validate_coverage(candidate, self.timeline, self.register)
+        self.assertTrue(any("does not connect both chapters" in error for error in errors))
 
     def test_duplicate_event_id_is_rejected(self) -> None:
         candidate = copy.deepcopy(self.timeline)
