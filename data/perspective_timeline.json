@@ -18,7 +18,7 @@
   },
   "scope": {
     "main_chapter_count": 140,
-    "events_registered": 14,
+    "events_registered": 15,
     "completion_claimed": false,
     "note": "Pierwszy zestaw zdarzeń wspólnych i rozbieżnych. Nie stanowi kompletnej osi wszystkich 140 rozdziałów."
   },
@@ -723,6 +723,98 @@
           "account_mode": "REMOTE_VIEWER_OF_RECORDING",
           "account_summary": "Opis zdjęcia publicznego i późniejszego odtworzenia nagrania.",
           "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2025-06-COURT-RESTRICTION-HEARING",
+      "date": {
+        "value": "2025-06",
+        "precision": "MONTH",
+        "exact_day": "NOT_STATED"
+      },
+      "location": {
+        "name": "Sąd Rejonowy w Cieszynie, sala posiedzeń i korytarz",
+        "precision": "COURT_AND_CITY"
+      },
+      "classification": "PROCEDURAL_EVENT_WITH_DISPUTED_ALLEGATIONS",
+      "source_alignment": "ORAL_RULING_REPORTED_IN_BOTH; FULL_WRITTEN_ORDER_NOT_INCLUDED",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH58"
+          ],
+          "account_mode": "FIRST_PERSON_COURT_PARTICIPANT",
+          "summary": "Andrzej opisuje posiedzenie dotyczące zakazu zbliżania i kontaktowania. Pełnomocnik Weroniki przedstawia oświadczenie anonimowego świadka odnoszące się do rzekomej groźby z 19 marca 2024; sąd ogłasza zakaz zbliżania na dziesięć metrów i zakaz kontaktowania.",
+          "limitations": [
+            "Nie ma pełnego pisemnego orzeczenia ani danych świadka; zarzut pozostaje relacją z oświadczenia."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH58"
+          ],
+          "account_mode": "FIRST_PERSON_COURT_PARTICIPANT",
+          "summary": "Weronika opisuje udział w posiedzeniu, przedstawienie oświadczenia anonimowego świadka przez jej pełnomocnika i odczytanie zakazu zbliżania na dziesięć metrów oraz zakazu kontaktowania.",
+          "limitations": [
+            "Rozdział nie podaje pełnego pisemnego brzmienia, okresu obowiązywania ani szczegółowych wyjątków."
+          ]
+        }
+      ],
+      "shared_core": [
+        "Obie narracje opisują posiedzenie w Sądzie Rejonowym w Cieszynie w czerwcu 2025.",
+        "W toku posiedzenia przedstawione zostaje oświadczenie anonimowego świadka dotyczące rzekomej groźby z 19 marca 2024.",
+        "Oba rozdziały podają, że ogłoszono zakaz zbliżania na dziesięć metrów i zakaz kontaktowania."
+      ],
+      "differences": [
+        {
+          "topic": "Oświadczenie anonimowego świadka",
+          "andrzej": "Przedstawia zarzut jako element posiedzenia i nie zna tożsamości świadka.",
+          "weronika": "Przytacza treść oświadczenia w relacji pełnomocnika i również nie zna tożsamości świadka.",
+          "assessment": "Zarzut pozostaje twierdzeniem anonimowego świadka przytoczonym w postępowaniu; nie jest tu niezależnie ustalonym faktem."
+        },
+        {
+          "topic": "Reakcja na orzeczenie",
+          "andrzej": "Odczuwa decyzję jako odcięcie od córki.",
+          "weronika": "Odczuwając ulgę, chce wrócić do normalnego życia; zaznacza też, że należy poznać treść pisemną.",
+          "assessment": "Emocjonalne interpretacje pozostają odrębne; zakres formalny ograniczamy do tego, co odczytano według narracji."
+        }
+      ],
+      "canonical_rule": "ATTRIBUTE_TESTIMONY; RECORD_ONLY_REPORTED_ORAL_ORDER; DO_NOT_INFER_FULL_WRITTEN_TERMS",
+      "unresolved_questions": [
+        "Dokładny dzień posiedzenia, okres obowiązywania i wyjątki od zakazu nie są podane w tych rozdziałach.",
+        "Nie ma dokumentu źródłowego oświadczenia anonimowego świadka."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH58",
+          "source_pdf_pages": [
+            256,
+            258
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_COURT_PARTICIPANT",
+          "account_summary": "Andrzej opisuje posiedzenie i treść ogłoszonego zakazu.",
+          "limitations": [
+            "Brak pełnego pisemnego orzeczenia i danych świadka."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH58",
+          "source_pdf_pages": [
+            593,
+            599
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_COURT_PARTICIPANT",
+          "account_summary": "Weronika opisuje posiedzenie, oświadczenie przedstawione przez jej pełnomocnika i ustne ogłoszenie zakazu.",
+          "limitations": [
+            "Brak pełnego pisemnego brzmienia, okresu i wyjątków."
+          ]
         }
       ]
     },
