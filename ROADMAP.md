@@ -1,6 +1,6 @@
 # THE BETTER NARATIVE — MASTER ROADMAP
 
-**Wersja:** 1.5  
+**Wersja:** 1.6  
 **Data bazowa:** 2026-12-25  
 **Repozytorium:** mojealterego/Cz-owiek-Roku  
 **Gałąź wykonawcza:** main — jedyna dozwolona  
@@ -694,5 +694,12 @@ P02 pozostaje zablokowane. P01 trwa do ukończenia SRC-003…SRC-008 oraz spełn
 | 1.1 | Ujednolicenie liczby grywalnych rozdziałów i indeksu źródeł; doprecyzowanie kryteriów QA/release; aktualizacja postępu SRC-002 do 135/140 rozdziałów głównych po przeglądzie WER-CH36–65 |
 | 1.2 | Zamknięcie SRC-002 po przeglądzie 140/140 rozdziałów głównych; walidacja sześciu slotów post-game; aktywacja SRC-003 jako jedynego bieżącego punktu P01 |
 | 1.3 | Rozbudowa SRC-003 do 23 zdarzeń i 56 referencji źródłowych; dodanie walidatora oraz 11 testów regresyjnych; 9 scenariuszy mutacyjnych PASS; dalsza praca nad pełnym pokryciem obu kampanii |
-| 1.5 | Rozszerzenie walidatora o kontrolę indeksu 140 rozdziałów; dodanie testów pokrycia, aktualności referencji i ochrony przed fałszywym scaleniem kandydatów; łącznie 15 przypadków testowych |
 | 1.4 | Rozszerzenie SRC-003 do 34 zdarzeń i aktualizacja raportu mapowania 140 rozdziałów; rozdzielenie scen wspólnych i zdarzeń równoległych; daty kandydatów bez auto-scalania |
+| 1.5 | Rozszerzenie walidatora o kontrolę indeksu 140 rozdziałów; dodanie testów pokrycia, aktualności referencji i ochrony przed fałszywym scaleniem kandydatów; łącznie 15 przypadków testowych |
+| 1.6 | Ręczne rozstrzygnięcie 14 kandydatów datowych: 1 dopasowany do istniejącej sceny, 1 powiązana sekwencja bez scalania i 12 odrzuconych jako wspólna scena; rozszerzenie walidatora i testów o stany rozstrzygnięcia |
+
+
+
+
+
+
