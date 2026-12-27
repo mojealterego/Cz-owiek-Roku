@@ -62,6 +62,26 @@ class PerspectiveTimelineTests(unittest.TestCase):
         row["linked_event_id"] = self.timeline["events"][0]["id"]
         errors = validate_coverage(candidate, self.timeline, self.register)
         self.assertTrue(any("does not connect both chapters" in error for error in errors))
+ 
+    def test_resolved_no_shared_scene_requires_evidence_note(self) -> None:
+        candidate = copy.deepcopy(self.coverage)
+        row = next(
+            item for item in candidate["exact_date_overlap_candidates"]
+            if item["status"] == "RESOLVED_NO_SHARED_SCENE"
+        )
+        row["resolution_note"] = ""
+        errors = validate_coverage(candidate, self.timeline, self.register)
+        self.assertTrue(any("resolution_note is required" in error for error in errors))
+
+    def test_related_sequence_must_not_be_merged_as_same_scene(self) -> None:
+        candidate = copy.deepcopy(self.coverage)
+        row = next(
+            item for item in candidate["exact_date_overlap_candidates"]
+            if item["status"] == "RELATED_SEQUENCE_NOT_SAME_SCENE"
+        )
+        row["linked_event_id"] = self.timeline["events"][0]["id"]
+        errors = validate_coverage(candidate, self.timeline, self.register)
+        self.assertTrue(any("must have null linked_event_id" in error for error in errors))
 
     def test_duplicate_event_id_is_rejected(self) -> None:
         candidate = copy.deepcopy(self.timeline)
