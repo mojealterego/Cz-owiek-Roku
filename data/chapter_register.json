@@ -6571,7 +6571,7 @@
       "campaign_id": "weronika",
       "chapter_number": 66,
       "act": "IV",
-      "act_title": null,
+      "act_title": "OSTATNIA KURTYNA",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -6584,26 +6584,50 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W październiku 2025, po zakończeniu osobnej rozmowy Zuzi ze specjalistką OZSS, Weronika czeka na korytarzu placówki w Cieszynie. Nie słyszy pytań ani odpowiedzi córki. Po wyjściu dziewczynki specjalistka prosi, by dać jej odpocząć. W domu Weronika pyta Zuzię o przebieg spotkania. Córka mówi, że rozmawiały o rodzinie i że powiedziała, iż nie chce kontaktu z ojcem z powodu kłótni oraz sytuacji związanej ze szkołą. Na pytanie o szarpanie odpowiada, że nie pamięta dokładnie. Mówi także, że pamięta zdjęcia robione przez ojca, że były ładne, że kiedyś lubiła się do niego przytulać i że dawniej się go nie bała; obecnie czasami się boi, że rodzice znów będą się kłócić. Weronika przyznaje, że zna tylko urywki rozmowy córki. Dalszy, znacznie obszerniejszy zapis wypowiedzi Zuzi pojawia się w rozdziale jako relacja Andrzeja z jego książki, a nie jako coś, co Weronika słyszała w gabinecie. W tej relacji pojawiają się między innymi twierdzenia o tym, że Zuzia była świadkiem szarpania, krzyków, ukrywania się za biurkiem i znalezienia urządzenia w samochodzie; nie są to bezpośrednie obserwacje Weroniki z tego spotkania. Rozdział nie zawiera opinii OZSS ani pełnego protokołu rozmowy Zuzi.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Dawid",
+        "Andrzej (wspominany; późniejsza relacja o rozmowie córki pochodzi z jego książki)",
+        "specjalistka OZSS rozmawiająca z Zuzią (bez imienia)",
+        "pracownicy OZSS (bez imion)"
+      ],
+      "dates": [
+        "październik 2025 — bezpośrednio po osobnej rozmowie Zuzi ze specjalistką OZSS; dokładny dzień niepodany"
+      ],
+      "locations": [
+        "Cieszyn — placówka OZSS, korytarz i poczekalnia",
+        "Cieszyn — mieszkanie Dawida, kuchnia i pokój Zuzi",
+        "Cieszyn — ulica w pobliżu placówki, bez dokładnej nazwy"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading or distinct post-game supplement; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          661,
+          668
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED",
+        "source_limitations": [
+          "The detailed version of Zuzia's interview is quoted from Andrzej's later account; Weronika did not hear that conversation."
+        ]
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Oczekiwanie na zakończenie rozmowy Zuzi ze specjalistką OZSS i późniejsza rozmowa matki z córką",
+      "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED"
     },
     {
       "id": "WER-CH67",
       "campaign_id": "weronika",
       "chapter_number": 67,
       "act": "IV",
-      "act_title": null,
+      "act_title": "OSTATNIA KURTYNA",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -6616,26 +6640,49 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W październiku 2025 Weronika otrzymuje opinię OZSS i czyta ją w mieszkaniu Dawida. Z przytoczonych fragmentów dowiaduje się, że autorzy opinii uznali wypowiedź Zuzi o szarpaniu matki za mało wiarygodną i prawdopodobnie zaindukowaną przez matkę; opisali całkowitą dewaluację ojca, podtrzymywanie lęku dziecka przez matkę oraz przekazywanie dziecku informacji o rozprawach niedostosowanych do jego wieku. W przytoczonej części opinii zapisano też, że obraz ojca przedstawiany przez matkę jest zniekształcony i wyłącznie negatywny, a dziecko nie słyszy, że ojciec stara się o kontakt i tęskni. Weronika zestawia te fragmenty z tym, co Zuzia mówiła jej po badaniu, w tym z dawnymi dobrymi wspomnieniami o ojcu. W opinii, w przytoczonym przez Weronikę fragmencie, rekomenduje się stopniowe wprowadzanie kontaktów z ojcem po zniesieniu zakazu zbliżania się, w specjalistycznym ośrodku pod nadzorem psychologa. Przywołana cena 262,85 zł za godzinę nadzorowanego spotkania pochodzi z cennika cytowanego w relacji Andrzeja; według tej relacji opłata miałaby być wnoszona z góry. Rozdział przedstawia wybrane fragmenty opinii, a nie pełny dokument ani prawomocne rozstrzygnięcie sądu. Nie podaje także, by zakaz zbliżania został w tym momencie zniesiony. W rozmowie z Zuzią dziewczynka pyta, czy może mówić prawdę również wtedy, gdy pamięta coś dobrego; Weronika odpowiada, że może, a córka przypomina, że matka czasem złości się po takich wypowiedziach.",
+      "characters": [
+        "Weronika",
+        "Dawid",
+        "Zuzia",
+        "Andrzej (wspominany i cytowany w późniejszym opisie cennika)",
+        "autorzy opinii OZSS (bez imion)",
+        "specjaliści OZSS (bez imion)"
+      ],
+      "dates": [
+        "październik 2025 — udostępnienie i lektura opinii OZSS; dokładny dzień niepodany"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie Dawida, kuchnia i salon",
+        "Cieszyn — pokój Zuzi"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading or distinct post-game supplement; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          669,
+          674
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED",
+        "source_limitations": [
+          "The register records selected passages from the OZSS opinion as quoted in the narrative, not the complete underlying document or a judicial finding."
+        ]
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Lektura opinii OZSS, określenie wypowiedzi dziecka jako prawdopodobnie zaindukowanej i rekomendacja stopniowych kontaktów pod nadzorem",
+      "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED"
     },
     {
       "id": "WER-CH68",
       "campaign_id": "weronika",
       "chapter_number": 68,
       "act": "IV",
-      "act_title": null,
+      "act_title": "OSTATNIA KURTYNA",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -6648,26 +6695,50 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W październiku 2025 Weronika otrzymuje wiadomość, że Sąd Apelacyjny nie uwzględnił żądania Andrzeja i utrzymał obowiązujący zakaz. W pierwszej chwili odczuwa ulgę, ponieważ ograniczenie nadal obowiązuje, a kontakt Zuzi z ojcem nie zostaje w tym rozdziale wznowiony. Dawid zwraca uwagę, że opinia OZSS nie przedstawia Andrzeja jako osobę całkowicie obcą córce; Weronika reaguje złością i próbuje sprowadzić wynik do informacji, że zakaz pozostaje w mocy. Rozdział przytacza fragmenty uzasadnienia, w których Sąd Apelacyjny podziela obawy sądu pierwszej instancji i wymienia zarzuty dotyczące inwigilacji, śledzenia, nagrywania, urządzeń w samochodzie, publikacji internetowych oraz gróźb wobec wnioskodawczyń. Narracja zaznacza, że są to sformułowania i zarzuty cytowane z uzasadnienia lub relacji Andrzeja o rozmowie z pełnomocnikiem; Andrzej je kwestionował, a Weronika nie przedstawia ich jako własnych, bezpośrednich obserwacji. Później Zuzia pyta, czy ojciec przyjdzie na jej urodziny. Weronika odpowiada wymijająco, że do urodzin jest jeszcze daleko, a następnie kupuje córce kredki. W domu Dawid pyta, czy decyzja jest dobra dla wszystkich; Weronika unika odpowiedzi. Wieczorem Zuzia mówi: „To, że nie chcę teraz widzieć taty, nie znaczy, że nie chcę go pamiętać”. Weronika odpowiada, że córka nie musi zapominać. Nie dochodzi jednak do pojednania, przeprosin ani zmiany decyzji o zakazie. Rozdział nie podaje pełnych motywów sądu ani szczegółowego zakresu pisemnego rozstrzygnięcia.",
+      "characters": [
+        "Weronika",
+        "Dawid",
+        "Zuzia",
+        "Andrzej (wspominany)",
+        "Sąd Apelacyjny (instytucja; skład niepodany)",
+        "pełnomocnik Andrzeja (wspominany, bez imienia w scenie)"
+      ],
+      "dates": [
+        "październik 2025 — wiadomość o rozstrzygnięciu Sądu Apelacyjnego; dokładny dzień niepodany"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie Dawida, kuchnia, salon i pokój Zuzi",
+        "Cieszyn — sklep papierniczy",
+        "Sąd Apelacyjny — siedziba i miejscowość nieokreślone w rozdziale"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading or distinct post-game supplement; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          675,
+          681
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED",
+        "source_limitations": [
+          "The chapter reports the appellate decision and selected passages of its reasoning but does not reproduce the full written decision."
+        ]
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Wiadomość o utrzymaniu zakazu przez Sąd Apelacyjny i rozmowa Zuzi o prawie do pamiętania ojca",
+      "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED"
     },
     {
       "id": "WER-CH69",
       "campaign_id": "weronika",
       "chapter_number": 69,
       "act": "IV",
-      "act_title": null,
+      "act_title": "OSTATNIA KURTYNA",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -6680,26 +6751,50 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Jesienią 2025 Weronika próbuje skupić się na codzienności i zakupach, lecz rozmowy o Andrzeju wracają przez komentarze znajomych, jego publikacje internetowe i pytania Zuzi. Część informacji o stanie Andrzeja, w tym o wizycie u psychiatry, zna jedynie z jego późniejszej relacji lub z wypowiedzi osób trzecich; nie była świadkiem tej wizyty. Podczas spaceru z Zuzią w parku córka rozpoznaje niebieską huśtawkę, na której kiedyś bawiła się z ojcem. Wspomina, że Andrzej mówił jej, by dotknęła chmur, a gdy matka sugeruje, że mógł mieć aparat, odpowiada, że miał obie ręce zajęte. Zuzia podkreśla, że na zdjęciach ojca było widać, jak się śmieje, i że nie chodziło o koszt sprzętu. Weronika zaczyna czytać kolejny tekst Andrzeja, ale nie potrafi go po prostu wyśmiać, ponieważ wspomnienie Zuzi nie zależy od jej własnej wersji wydarzeń. W nocy znajduje rysunek trzech postaci — dziecka pomiędzy dwiema dorosłymi osobami — obok domu i huśtawki; nie niszczy go. Opis miasta, mieszkania i samotności Andrzeja pochodzi z jego własnych tekstów, a nie z bezpośredniej obserwacji Weroniki. Rozdział nie prowadzi do pojednania ani zmiany stanowiska narratorki, ale pokazuje, że wspomnienia Zuzi o ojcu pozostają żywe mimo zakazów i zmian w codziennym układzie rodziny.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Dawid",
+        "Andrzej (wspominany i jako autor tekstu internetowego)",
+        "osoby trzecie przekazujące informacje o Andrzeju (bez imion)",
+        "matka z wózkiem w parku (bez imienia)"
+      ],
+      "dates": [
+        "jesień 2025 — spacer w parku i późniejsze sceny w mieszkaniu; dokładny dzień niepodany"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie Dawida",
+        "Cieszyn — park i plac zabaw z niebieską huśtawką",
+        "Cieszyn — kawiarnia lub punkt, w którym Weronika kupuje gorącą czekoladę i kawę; nazwa niepodana"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading or distinct post-game supplement; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          682,
+          687
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "SEASON_ONLY_EXACT_DATE_NOT_STATED",
+        "source_limitations": [
+          "Information about Andrzej's psychiatric consultation and parts of his later life comes from third-party statements or his own later account, not Weronika's direct observation."
+        ]
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Wspomnienie Zuzi o niebieskiej huśtawce i zabawie z ojcem w dotykanie chmur",
+      "date_status": "SEASON_ONLY_EXACT_DATE_NOT_STATED"
     },
     {
       "id": "WER-CH70",
       "campaign_id": "weronika",
       "chapter_number": 70,
       "act": "IV",
-      "act_title": null,
+      "act_title": "OSTATNIA KURTYNA",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -6712,19 +6807,44 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W listopadzie 2025 Weronika przygotowuje się do wyjścia, a na komodzie zauważa starą fotografię z dzieciństwa Zuzi: córka i Andrzej siedzą razem na podłodze, a na brzegu kadru widać kolano Weroniki. Zuzia prosi o zabranie zdjęcia do szkoły na zadanie dotyczące fotografii z dzieciństwa. Weronika wskazuje inne, bardziej korzystne zdjęcie, lecz córka wybiera tę odbitkę, ponieważ pamięta tamten dzień i nie chce być na fotografii sama. Trzyma ją ostrożnie za krawędzie, zgodnie z gestem, którego nauczył ją ojciec. Dawid nie sprzeciwia się zabraniu zdjęcia i mówi, że Andrzej nie zniknie z pamięci córki tylko dlatego, że rodzina mieszka teraz razem. Po odwiezieniu Zuzi Weronika i Dawid mijają teatr, w którym odbywała się wcześniejsza gala. W szkole nauczycielka uznaje fotografię za piękną, a Zuzia przekazuje przez telefon, że pokazała klasie, jak tata nauczył ją trzymać odbitki. Po południu córka odkłada fotografię z powrotem na komodzie. Weronika kilkakrotnie przechodzi obok niej, ale jej nie zabiera. Narratorka wyraźnie zastrzega, że nie oznacza to przemiany, pojednania ani przeprosin; nie kontaktuje się z Andrzejem i nadal nie przyznaje mu racji w sporze o wspólne życie. Rozdział kończy się pozostawieniem zdjęcia na komodzie, bez jego odwracania ani chowania. Po zakończeniu rozdziału głównego tekst przechodzi do osobnej sekcji „Akt Łaski — Ułaskawiam samą siebie”, która jest materiałem bonusowym, a nie częścią WER-CH70.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Dawid",
+        "Andrzej (na fotografii i we wspomnieniach)",
+        "nauczycielka Zuzi (bez imienia)",
+        "uczniowie z klasy Zuzi (bez imion)"
+      ],
+      "dates": [
+        "listopad 2025 — dokładny dzień niepodany"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie Dawida, sypialnia i komoda",
+        "Cieszyn — szkoła Zuzi i sala lekcyjna",
+        "Cieszyn — teatr, w którym odbywała się gala",
+        "Cieszyn — trasa samochodowa i parking przy sklepie"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading or distinct post-game supplement; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          688,
+          695
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED",
+        "source_limitations": [
+          "The section 'Akt Łaski — Ułaskawiam samą siebie' begins after this chapter and is not included in the 70 main chapters."
+        ]
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Stara rodzinna fotografia z dzieciństwa Zuzi; córka prosi o zabranie jej do szkoły",
+      "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED"
     },
     {
       "id": "WER-CH71",
@@ -6883,11 +7003,11 @@
       "bonus_chapters_reviewed": 0
     },
     "weronika": {
-      "chapters_reviewed": 65,
+      "chapters_reviewed": 70,
       "chapters_total": 70,
       "bonus_chapters_total": 3,
       "bonus_chapters_reviewed": 0,
-      "completed_source_chapters": 65,
+      "completed_source_chapters": 70,
       "total_source_chapters": 70
     }
   },
