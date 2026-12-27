@@ -18,9 +18,9 @@
   },
   "scope": {
     "main_chapter_count": 140,
-    "events_registered": 28,
+    "events_registered": 33,
     "completion_claimed": false,
-    "note": "SRC-003 nadal IN_PROGRESS. Oś czasu zawiera potwierdzone wspólne i rozbieżne zdarzenia; pełne pokrycie wszystkich zdarzeń 140 rozdziałów nadal wymaga weryfikacji."
+    "note": "SRC-003 nadal IN_PROGRESS. Oś czasu obejmuje potwierdzone sceny wspólne oraz jawnie rozdzielone zdarzenia równoległe; pokrycie wszystkich wydarzeń 140 rozdziałów nadal wymaga przeglądu."
   },
   "canonical_rules": [
     "Każda kampania zachowuje własną narrację, dostęp do zdarzeń i ograniczenia wiedzy.",
@@ -819,6 +819,94 @@
       ]
     },
     {
+      "id": "EVT-2024-03-03-AQUAPARK-OUTING",
+      "date": {
+        "value": "2024-03-03",
+        "precision": "DAY",
+        "exact_day": "EXPLICIT_IN_BOTH_CHAPTER_CONTEXTS"
+      },
+      "location": {
+        "name": "Żory — aquapark; Cieszyn — mieszkanie przy ul. Konopnickiej, w którym Weronika pakuje rzeczy",
+        "precision": "TWO_SEPARATE_SITES"
+      },
+      "classification": "PARALLEL_EVENTS_SAME_DATE",
+      "source_alignment": "Same-day parallel activity; Andrzej and Zuzia are at the aquapark while Weronika remains at the family home",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH12"
+          ],
+          "account_mode": "FIRST_PERSON_PARENT_AND_CHILD_OUTING",
+          "summary": "3 marca 2024 Andrzej zabiera Zuzię do aquaparku w Żorach, chcąc spędzić z nią dzień poza domowym konfliktem. Dziewczynka prosi o telefon do matki; po braku odpowiedzi pyta o miłość rodziców i możliwość istnienia dwóch rodzin. Andrzej zapewnia ją, że zawsze będzie ją kochał.",
+          "limitations": [
+            "Opis rozmowy ojca z córką pochodzi z perspektywy Andrzeja; Weronika nie była obecna w aquaparku."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH12"
+          ],
+          "account_mode": "FIRST_PERSON_AT_HOME_DURING_ABSENCE",
+          "summary": "Weronika opisuje wyjście Andrzeja z Zuzią z mieszkania przy Konopnickiej i wykorzystuje ich nieobecność do pakowania rzeczy. Dzwoni do Dawida po kartony i rozważa, co zabrać; nie uczestniczy w wycieczce i nie słyszy rozmów ojca z córką.",
+          "limitations": [
+            "Nie opisuje przebiegu wycieczki ani rozmowy w aquaparku; jej wiedza ogranicza się do wyjścia i powrotu."
+          ]
+        }
+      ],
+      "shared_core": [
+        "3 marca 2024 Andrzej wychodzi z Zuzią z mieszkania; tego dnia dziewczynka spędza czas z ojcem w aquaparku w Żorach.",
+        "Weronika pozostaje w mieszkaniu i wykorzystuje nieobecność ojca z córką do pakowania.",
+        "To dwie równoległe aktywności, nie wspólna scena."
+      ],
+      "differences": [
+        {
+          "topic": "Dostęp do wycieczki",
+          "andrzej": "Opisuje bezpośrednio pobyt w aquaparku i rozmowę z córką.",
+          "weronika": "Opisuje jedynie wyjście ojca z córką i własne pakowanie.",
+          "assessment": "Nie przypisywać Weronice wiedzy o szczegółach wycieczki."
+        },
+        {
+          "topic": "Znaczenie nieobecności",
+          "andrzej": "Przedstawia dzień jako próbę spokojnego kontaktu z córką.",
+          "weronika": "Opisuje nieobecność jako okazję do pakowania rzeczy.",
+          "assessment": "Nie łączyć motywów obu narratorów w jedną przyczynę."
+        }
+      ],
+      "canonical_rule": "PARALLEL_SAME_DATE_NOT_A_SHARED_SCENE; KEEP_SEPARATE_LOCATIONS_AND_KNOWLEDGE",
+      "unresolved_questions": [
+        "Nie ustalać dokładnych godzin wycieczki i pakowania.",
+        "Nie rekonstruować treści rozmowy matki z córką na podstawie relacji ojca."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH12",
+          "source_pdf_pages": [
+            65,
+            70
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_PARENT_AND_CHILD_OUTING",
+          "account_summary": "Andrzej opisuje wyjazd i pobyt z Zuzią w aquaparku.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH12",
+          "source_pdf_pages": [
+            113,
+            118
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_AT_HOME_DURING_ABSENCE",
+          "account_summary": "Weronika opisuje wyjście ojca z córką i własne pakowanie.",
+          "limitations": []
+        }
+      ]
+    },
+    {
       "id": "EVT-2024-03-04-ESCORTED-MOVE-OUT",
       "date": {
         "value": "2024-03-04",
@@ -1013,6 +1101,195 @@
       ]
     },
     {
+      "id": "EVT-2024-03-27-PARALLEL-RELOCATION",
+      "date": {
+        "value": "2024-03-27",
+        "precision": "DAY",
+        "exact_day": "EXPLICIT_IN_BOTH_CHAPTER_CONTEXTS"
+      },
+      "location": {
+        "name": "Cieszyn — chodnik przy ul. Konopnickiej i Fundacja „Anielski Młyn”; hostel dla ofiar przemocy i warsztat Dawida",
+        "precision": "MULTIPLE_SITES_IN_CIESZYN"
+      },
+      "classification": "PARALLEL_EVENTS_SAME_DATE",
+      "source_alignment": "Same-date parallel relocation: Andrzej loses access to the flat and goes to the foundation; Weronika remains in the hostel and organizes Zuzia's daily life",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH20"
+          ],
+          "account_mode": "FIRST_PERSON_EVICTION_AND_RELOCATION",
+          "summary": "27 marca Andrzej zostaje usunięty z mieszkania przy Konopnickiej po telefonie właścicielki, która powtarza zarzuty o bezrobociu, alkoholu i przemocy — przedstawione przez niego jako oskarżenia przekazane jej przez Weronikę. Z walizką i workami stoi na chodniku, po czym dzwoni do Artura. Artur zabiera go do Fundacji „Anielski Młyn”, która staje się jego tymczasowym schronieniem.",
+          "limitations": [
+            "Zarzuty właścicielki i ich źródło są przedstawione przez Andrzeja; rozdział nie zawiera niezależnego protokołu eksmisji ani decyzji sądu."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH20"
+          ],
+          "account_mode": "FIRST_PERSON_HOSTEL_RESIDENT_AND_CAREGIVER",
+          "summary": "Tego samego dnia Weronika budzi się w hostelu dla ofiar przemocy w Cieszynie, organizuje Zuzi rzeczy do szkoły i wypełnia hostelowe formularze. Jedzie do warsztatu Dawida i rozmawia o sprawach codziennych oraz o Andrzeju, ale nie opisuje jego usunięcia z mieszkania ani nie uczestniczy w nim.",
+          "limitations": [
+            "Weronika nie jest świadkiem rozmowy właścicielki z Andrzejem, jego wyjścia ani przyjazdu do fundacji."
+          ]
+        }
+      ],
+      "shared_core": [
+        "27 marca 2024 jest datą zarówno wyjścia Andrzeja z mieszkania i przejścia do fundacji, jak i dnia Weroniki oraz Zuzi w hostelu.",
+        "Obie relacje lokują bohaterów w Cieszynie, ale opisują osobne miejsca i działania.",
+        "Rozdziały nie potwierdzają bezpośredniego kontaktu między narratorami tego dnia."
+      ],
+      "differences": [
+        {
+          "topic": "Miejsce pobytu i czynności",
+          "andrzej": "Przechodzi z mieszkania przy Konopnickiej do Fundacji „Anielski Młyn”.",
+          "weronika": "Przebywa z Zuzią w hostelu i później jedzie do warsztatu Dawida.",
+          "assessment": "To równoległe przejścia do odrębnych miejsc; nie należy przedstawiać ich jako jednej wspólnej sceny."
+        },
+        {
+          "topic": "Powód utraty mieszkania",
+          "andrzej": "Przytacza zarzuty właścicielki i przypisuje je informacjom od Weroniki.",
+          "weronika": "Nie opisuje rozmowy ani decyzji właścicielki w tym rozdziale.",
+          "assessment": "Przyczyna pozostaje relacją Andrzeja; milczenie Weroniki nie stanowi potwierdzenia ani zaprzeczenia."
+        }
+      ],
+      "canonical_rule": "PARALLEL_SAME_DATE_NOT_A_SHARED_SCENE; ATTRIBUTE_EVICTION_ALLEGATIONS",
+      "unresolved_questions": [
+        "Brak dokumentu właścicielki, protokołu przekazania lokalu i dokumentów fundacji.",
+        "Nie wiadomo, czy Weronika wiedziała 27 marca o przeniesieniu Andrzeja do fundacji."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH20",
+          "source_pdf_pages": [
+            109,
+            112
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_EVICTION_AND_RELOCATION",
+          "account_summary": "Andrzej opisuje opuszczenie mieszkania i przyjęcie do fundacji.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH20",
+          "source_pdf_pages": [
+            194,
+            204
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_HOSTEL_RESIDENT_AND_CAREGIVER",
+          "account_summary": "Weronika opisuje swój dzień w hostelu i warsztacie Dawida.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2024-04-01-PARALLEL-HEALTH-CRISIS-AND-CHILD-QUESTION",
+      "date": {
+        "value": "2024-04-01",
+        "precision": "DAY",
+        "exact_day": "EXPLICIT_IN_BOTH_CHAPTER_CONTEXTS"
+      },
+      "location": {
+        "name": "Fundacja „Anielski Młyn”, Cieszyn — pokój Andrzeja i wezwanie 112; hostel „Być Razem”, Cieszyn — pokój Weroniki i Zuzi",
+        "precision": "MULTIPLE_SITES_IN_CIESZYN"
+      },
+      "classification": "PARALLEL_EVENTS_SAME_DATE",
+      "source_alignment": "Same-date parallel events: Andrzej collapses and is hospitalized; Weronika discusses a call to father and mediation preparations with Zuzia",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH25",
+            "AND-CH26"
+          ],
+          "account_mode": "FIRST_PERSON_HEALTH_EVENT_AND_HOSPITALIZATION",
+          "summary": "1 kwietnia 2024 Andrzej doświadcza silnego bólu głowy, traci równowagę i upada w pokoju fundacji. Artur słyszy huk, otwiera pokój, znajduje Andrzeja nieprzytomnego i bez oddechu i dzwoni pod 112. W następnym rozdziale Andrzej opisuje reanimację i hospitalizację; lekarz mówi mu o zatrzymaniu akcji serca i zdarzeniu określonym jako „zawał mózgu”.",
+          "limitations": [
+            "Określenia diagnozy i przyczyny stresowej są relacjonowane przez Andrzeja; brak dokumentacji medycznej w przytoczonym materiale."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH25"
+          ],
+          "account_mode": "FIRST_PERSON_HOSTEL_SCENE_WITH_CHILD",
+          "summary": "1 kwietnia Weronika przebywa z Zuzią w hostelu „Być Razem”. Córka pyta, czy może zadzwonić do taty; Weronika odkłada decyzję, odpowiada „zobaczymy” i kontynuuje dokumenty oraz przygotowania do planowanej mediacji. Rozmawia również telefonicznie z Dawidem, który proponuje przyjazd.",
+          "limitations": [
+            "Weronika nie wie o zasłabnięciu Andrzeja; jej rozdział nie łączy rozmowy z córką z wydarzeniem medycznym."
+          ]
+        }
+      ],
+      "shared_core": [
+        "1 kwietnia 2024 Andrzej traci przytomność w Fundacji „Anielski Młyn” i zostaje zabrany do szpitala.",
+        "Tego samego dnia Weronika i Zuzia przebywają w hostelu; córka pyta o możliwość zadzwonienia do ojca.",
+        "Rozdziały opisują dwa oddzielne miejsca i nie wskazują, by którakolwiek strona wiedziała wówczas o zdarzeniu drugiej."
+      ],
+      "differences": [
+        {
+          "topic": "Wzajemna wiedza",
+          "andrzej": "Opisuje zasłabnięcie, akcję ratunkową i hospitalizację.",
+          "weronika": "Opisuje pytanie Zuzi o telefon do ojca, nie wspominając o jego stanie zdrowia.",
+          "assessment": "Brak informacji u jednej strony nie jest zaprzeczeniem zdarzenia drugiej."
+        },
+        {
+          "topic": "Kontakt dziecka z ojcem",
+          "andrzej": "W tym zdarzeniu nie uczestniczy w rozmowie z Zuzią.",
+          "weronika": "Odkłada możliwość telefonu i nie podejmuje go w opisanej scenie.",
+          "assessment": "Nie dopisywać, że Zuzia dowiedziała się o hospitalizacji ani że Andrzej znał jej prośbę."
+        }
+      ],
+      "canonical_rule": "PARALLEL_SAME_DATE_NOT_A_SHARED_SCENE; DO_NOT_INFER_MUTUAL_KNOWLEDGE",
+      "unresolved_questions": [
+        "Brak dokumentacji szpitalnej i dokładnych godzin.",
+        "Nie ustalać, kiedy Weronika i Zuzia dowiedziały się o hospitalizacji."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH25",
+          "source_pdf_pages": [
+            127,
+            129
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_HEALTH_EVENT",
+          "account_summary": "Andrzej opisuje zasłabnięcie i interwencję Artura.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH26",
+          "source_pdf_pages": [
+            130,
+            135
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_HOSPITALIZATION",
+          "account_summary": "Andrzej opisuje odzyskanie świadomości, reanimację i hospitalizację.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH25",
+          "source_pdf_pages": [
+            249,
+            259
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_HOSTEL_SCENE_WITH_CHILD",
+          "account_summary": "Weronika opisuje pytanie Zuzi o telefon do ojca i własną odpowiedź.",
+          "limitations": []
+        }
+      ]
+    },
+    {
       "id": "EVT-2024-04-03-MEDIATION",
       "date": {
         "value": "2024-04-03",
@@ -1121,6 +1398,95 @@
           "source_status": "canonical text edition confirmed by author",
           "account_mode": "FIRST_PERSON_NONATTENDANCE",
           "account_summary": "Weronika opisuje dzień mediacji spędzony w hostelu.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2024-04-03-EVENING-PARALLEL-AFTERMATH",
+      "date": {
+        "value": "2024-04-03",
+        "precision": "DAY",
+        "exact_day": "EXPLICIT_IN_BOTH_CHAPTER_CONTEXTS"
+      },
+      "location": {
+        "name": "Fundacja „Anielski Młyn”, Cieszyn — pokój Andrzeja; hostel „Być Razem”, Cieszyn — pokój Weroniki i Zuzi",
+        "precision": "MULTIPLE_SITES_IN_CIESZYN"
+      },
+      "classification": "PARALLEL_EVENTS_SAME_DATE",
+      "source_alignment": "Same-evening parallel events after mediation: Andrzej calls his mother; Weronika receives a missed call and discusses Renata and a drawing with Zuzia",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH28"
+          ],
+          "account_mode": "FIRST_PERSON_PHONE_CALL_TO_MOTHER",
+          "summary": "Wieczorem 3 kwietnia Andrzej, wyczerpany po mediacji i niedawnym pobycie w szpitalu, dzwoni z pokoju fundacji do matki Renaty. Przekazuje jej, że Weronika nie przyszła na spotkanie i nie odbierała telefonu. Renata mówi o tęsknocie za Zuzią i obawie, że nie zdąży jej ponownie zobaczyć; Andrzej obiecuje, że zrobi wszystko, by do spotkania doszło.",
+          "limitations": [
+            "Rozmowa jest relacją Andrzeja; nie ma niezależnego zapisu połączenia."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH28"
+          ],
+          "account_mode": "FIRST_PERSON_HOSTEL_SCENE_AND_UNANSWERED_CALL",
+          "summary": "Wieczorem Weronika wraca myślami do nieobecności na mediacji i otrzymuje nieodebrane połączenie z numeru, który kojarzy ze sprawą spotkania. Zuzia pyta o chorą babcię Renatę i chce przekazać jej rysunek; mówi też, że ojciec powinien wiedzieć, że córka o nim pamięta. Weronika przyjmuje kartkę, ale nie wysyła jej ani nie przekazuje wiadomości Andrzejowi.",
+          "limitations": [
+            "Weronika nie wie, czy nieodebrane połączenie pochodziło bezpośrednio od mediatora, Andrzeja czy innego uczestnika sprawy, dopóki nie ma potwierdzenia numeru."
+          ]
+        }
+      ],
+      "shared_core": [
+        "3 kwietnia 2024 wieczorem, po mediacji, oboje narratorzy pozostają w Cieszynie, ale w różnych miejscach.",
+        "Andrzej dzwoni do Renaty i informuje ją o nieobecności Weroniki na mediacji.",
+        "Weronika otrzymuje nieodebrane połączenie i rozmawia z Zuzią o Renacie oraz rysunku dla babci.",
+        "Brak potwierdzenia, że telefon Andrzeja do matki lub jego rozmowa z Renatą były znane Weronice tego wieczoru."
+      ],
+      "differences": [
+        {
+          "topic": "Kontakt z Renatą",
+          "andrzej": "Bezpośrednio rozmawia z matką i relacjonuje jej nieudaną mediację.",
+          "weronika": "Rozmawia z córką o chorobie Renaty i prośbie o przekazanie rysunku.",
+          "assessment": "To dwa równoległe kontakty, nie wspólna rozmowa ani potwierdzona wymiana informacji."
+        },
+        {
+          "topic": "Nieodebrane połączenie",
+          "andrzej": "Opisuje własny telefon do matki, a nie do Weroniki.",
+          "weronika": "Otrzymuje nieodebrane połączenie z numeru kojarzonego ze sprawą mediacji.",
+          "assessment": "Nie utożsamiać tych połączeń; ich związek nie jest potwierdzony."
+        }
+      ],
+      "canonical_rule": "PARALLEL_SAME_DATE_NOT_A_SHARED_CALL; DO_NOT_MERGE_UNRELATED_PHONE_CONTACTS",
+      "unresolved_questions": [
+        "Brak identyfikacji numeru nieodebranego połączenia w rozdziale Weroniki.",
+        "Nie wiadomo, czy rysunek Zuzi dotarł kiedykolwiek do Renaty."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH28",
+          "source_pdf_pages": [
+            140,
+            143
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_PHONE_CALL_TO_MOTHER",
+          "account_summary": "Andrzej opisuje rozmowę telefoniczną z matką Renatą.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH28",
+          "source_pdf_pages": [
+            283,
+            292
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_HOSTEL_SCENE_AND_UNANSWERED_CALL",
+          "account_summary": "Weronika opisuje nieodebrane połączenie i prośbę Zuzi o rysunek dla babci.",
           "limitations": []
         }
       ]
@@ -1643,6 +2009,94 @@
           "source_status": "canonical text edition confirmed by author",
           "account_mode": "FIRST_PERSON_RESPONSE_AND_POLICE_CALL",
           "account_summary": "Weronika opisuje telefon ze szkoły, przyjazd i interwencję policji.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2024-06-05-PARALLEL-LEGAL-AND-FAMILY-DAY",
+      "date": {
+        "value": "2024-06-05",
+        "precision": "DAY",
+        "exact_day": "EXPLICIT_IN_BOTH_CHAPTER_CONTEXTS"
+      },
+      "location": {
+        "name": "Cieszyn — kancelaria Bartka; hostel/ miejsce pobytu Zuzi; punkt ksero i warsztat Dawida",
+        "precision": "MULTIPLE_SITES_IN_CIESZYN"
+      },
+      "classification": "PARALLEL_EVENTS_SAME_DATE",
+      "source_alignment": "Same-date parallel events: Andrzej consults his lawyer; Weronika discusses the school incident with Zuzia and copies court documents",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH42"
+          ],
+          "account_mode": "FIRST_PERSON_MEETING_WITH_COUNSEL",
+          "summary": "5 czerwca 2024 Andrzej spotyka się z prawnikiem Bartkiem i deklaruje, że wniesie pozew rozwodowy z wyłącznej winy Weroniki. Bartek informuje go, że Weronika dzień wcześniej złożyła wniosek o ograniczenie władzy rodzicielskiej i alimenty; podaje też, że rozprawa ma się rozpocząć następnego dnia. Andrzej mówi o dobrowolnych przelewach z czeskiej wypłaty.",
+          "limitations": [
+            "Informacja o wnioskach Weroniki pochodzi od pełnomocnika Andrzeja; rozdział nie zawiera kopii pism."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH42"
+          ],
+          "account_mode": "FIRST_PERSON_FAMILY_AND_DOCUMENT_PREPARATION",
+          "summary": "5 czerwca Weronika rozmawia z Zuzią o poprzednim dniu w szkole, robi kopie dokumentów w punkcie ksero i jedzie do warsztatu Dawida. Zuzia mówi, że czuła na sobie spojrzenia innych i nie wiedziała, co powiedzieć; po południu pyta o możliwość kochania dwóch rodzin. Weronika nie relacjonuje spotkania Andrzeja z Bartkiem.",
+          "limitations": [
+            "Weronika nie jest świadkiem konsultacji Andrzeja z jego pełnomocnikiem."
+          ]
+        }
+      ],
+      "shared_core": [
+        "5 czerwca 2024 Andrzej spotyka się z pełnomocnikiem w sprawie prawnej.",
+        "Tego samego dnia Weronika rozmawia z Zuzią o szkolnym zdarzeniu z 4 czerwca, kopiuje dokumenty i jedzie do warsztatu Dawida.",
+        "Rozdziały nie przedstawiają spotkania ani bezpośredniej wymiany informacji między narratorami tego dnia."
+      ],
+      "differences": [
+        {
+          "topic": "Dostęp do informacji o dokumentach",
+          "andrzej": "O wnioskach złożonych przez Weronikę dowiaduje się od swojego prawnika.",
+          "weronika": "Opisuje własne kopiowanie dokumentów, lecz nie zna rozmowy Andrzeja z Bartkiem.",
+          "assessment": "Nie łączyć relacji pełnomocnika z bezpośrednią wiedzą Weroniki."
+        },
+        {
+          "topic": "Temat rozmowy o Zuzi",
+          "andrzej": "W rozdziale skupia się na konsultacji prawnej i zamiarze wniesienia pozwu.",
+          "weronika": "Opisuje reakcję córki na poprzedni dzień i pytanie o dwie rodziny.",
+          "assessment": "To równoległe wątki tego samego dnia, nie jedna rozmowa rodzinna."
+        }
+      ],
+      "canonical_rule": "PARALLEL_SAME_DATE_NOT_A_SHARED_SCENE; ATTRIBUTE_COUNSEL_INFORMATION",
+      "unresolved_questions": [
+        "Brak kopii pism i pełnomocnictw w tych rozdziałach.",
+        "Nie ustalać, że Andrzej znał przebieg rozmowy Weroniki z Zuzią."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH42",
+          "source_pdf_pages": [
+            203,
+            205
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_MEETING_WITH_COUNSEL",
+          "account_summary": "Andrzej opisuje konsultację z Bartkiem.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH42",
+          "source_pdf_pages": [
+            457,
+            469
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_FAMILY_AND_DOCUMENT_PREPARATION",
+          "account_summary": "Weronika opisuje rozmowę z córką, kopiowanie dokumentów i wizytę w warsztacie.",
           "limitations": []
         }
       ]
