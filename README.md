@@ -8,12 +8,13 @@ Repozytorium produkcyjne gry opartej na dwóch książkach Andrzeja Mikulskiego.
 
 ## Roadmapa realizacji
 
-Kompletna, nadrzędna roadmapa projektu, rejestr wszystkich 143 pozycji rozdziałowych, dodatków, testów, zależności i kryteriów 100% odbioru znajduje się w [ROADMAP.md](ROADMAP.md). Realizacja wyłącznie na main, punkt po punkcie, bez przeskakiwania.
+Kompletna, nadrzędna roadmapa projektu oraz rejestr źródeł znajdują się w [ROADMAP.md](ROADMAP.md) i [data/chapter_register.json](data/chapter_register.json). Liczby są rozdzielone: 143 rekordy indeksu źródłowego (70 rozdziałów Andrzeja + 70 głównych Weroniki + 3 źródłowe rozdziały Aktu Łaski), 140 rozdziałów głównych gry oraz 6 bonusów post-game, łącznie 146 grywalnych slotów. Realizacja wyłącznie na main, punkt po punkcie, bez przeskakiwania.
 
 ## Dwie kampanie narracyjne
 
 - **ANDRZEJ** — adaptacja książki *Człowiek Roku*. Istniejący grywalny CH01 pozostaje punktem wyjścia tej kampanii.
-- **WERONIKA** — adaptacja książki *Oczami Alienatorki*. Książka zawiera 70 rozdziałów w czterech aktach oraz dodatkowy Akt Łaski (rozdziały 71–73). Otwarcie kampanii to „Próba generalna”, Cieszyn, grudzień 2023, Teatr im. Adama Mickiewicza. Indeks rozdziałów znajduje się w [data/weronika_chapter_index.json](data/weronika_chapter_index.json); opis pierwszego pionowego wycinka w [data/weronika_ch01.json](data/weronika_ch01.json).
+- **WERONIKA** — adaptacja książki *Oczami Alienatorki*. Książka zawiera 70 rozdziałów głównych w czterech aktach. Dodatkowy Akt Łaski (źródłowe rozdziały 71–73) mapuje się na trzy bonusy post-game, odblokowywane dopiero po ukończeniu 70 rozdziałów kampanii. Otwarcie kampanii to „Próba generalna”, Cieszyn, grudzień 2023, Teatr im. Adama Mickiewicza. Indeks źródłowy znajduje się w [data/weronika_chapter_index.json](data/weronika_chapter_index.json), a rejestr grywalnych slotów i mapowanie bonusów w [data/chapter_register.json](data/chapter_register.json). Opis pierwszego pionowego wycinka w [data/weronika_ch01.json](data/weronika_ch01.json).
+- Kampania Andrzeja ma dodatkowo trzy oryginalne bonusy gry, odblokowywane dopiero po ukończeniu jej 70 rozdziałów głównych. Razem obie kampanie mają 140 rozdziałów głównych i 6 bonusów post-game (146 grywalnych slotów). Bonusy nie wchodzą do liczby rozdziałów głównych.
 - Zapisy kampanii są rozdzielone (`moty.andrzej.save.json` i `moty.weronika.save.json`). Starszy zapis `moty.save.json` jest odczytywany jako zapis Andrzeja i migruje do nowego formatu przy następnym zapisie.
 - **Nie oznacza to ukończenia obu kampanii.** Obecna implementacja pozostaje greyboxem rozdziału 1; dalsze rozdziały i pełne assety produkcyjne wymagają osobnej realizacji i odbioru.
 ## Bezwzględny wymóg: WORLD 1:1
