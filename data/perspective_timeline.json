@@ -18,7 +18,7 @@
   },
   "scope": {
     "main_chapter_count": 140,
-    "events_registered": 38,
+    "events_registered": 40,
     "completion_claimed": false,
     "note": "SRC-003 nadal IN_PROGRESS. Oś czasu obejmuje potwierdzone sceny wspólne oraz jawnie rozdzielone zdarzenia równoległe; pokrycie wszystkich wydarzeń 140 rozdziałów nadal wymaga przeglądu."
   },
@@ -1008,6 +1008,184 @@
           "source_status": "canonical text edition confirmed by author",
           "account_mode": "FIRST_PERSON_REPORTING_PARTY",
           "account_summary": "Opis złożenia zawiadomienia przez Weronikę.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2024-03-REKOLEKCJE-GRANDPARENTS",
+      "date": {
+        "value": "2024-03",
+        "precision": "MONTH",
+        "exact_day": "NOT_STATED"
+      },
+      "location": {
+        "name": "Cieszyn — wyjście z kościoła po rekolekcjach szkolnych, chodnik i drzewo przy furtce",
+        "precision": "CITY_AND_CHURCH_EXIT"
+      },
+      "classification": "SHARED_INCIDENT_WITH_DIRECT_AND_SECONDHAND_ACCOUNTS",
+      "source_alignment": "Weronika directly describes the encounter; Andrzej's chapter reports his parents' account and his earlier warning call",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH17"
+          ],
+          "account_mode": "SECONDHAND_REPORT_FROM_PARENTS",
+          "summary": "Andrzej opisuje, że uprzedzał Renatę i Wiesława przed wyjazdem pod kościół, lecz rodzice pojechali zobaczyć Zuzię po rekolekcjach. O samym spotkaniu i reakcji Weroniki dowiaduje się z późniejszej relacji rodziców; nie był na miejscu.",
+          "limitations": [
+            "Nie przedstawiać relacji Andrzeja jako jego bezpośredniej obserwacji sceny pod kościołem."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH17"
+          ],
+          "account_mode": "FIRST_PERSON_DIRECT_PARTICIPANT",
+          "summary": "Weronika opisuje, że po rekolekcjach Zuzia zauważa dziadków Renatę i Wiesława, uśmiecha się i biegnie w ich stronę. Weronika zatrzymuje córkę, krzyczy o porwaniu i przedstawia dziadków jako zagrożenie. Zuzia płacze; dziadkowie odchodzą bez spotkania z wnuczką.",
+          "limitations": [
+            "Jej oceny intencji dziadków i interpretacja sytuacji pozostają subiektywną relacją."
+          ]
+        }
+      ],
+      "shared_core": [
+        "Renata i Wiesław przyjeżdżają pod kościół w Cieszynie po rekolekcjach, aby zobaczyć Zuzię.",
+        "Zuzia rozpoznaje dziadków i biegnie w ich kierunku.",
+        "Weronika zatrzymuje córkę i dochodzi do głośnej konfrontacji.",
+        "Dziadkowie odchodzą bez spotkania z wnuczką."
+      ],
+      "differences": [
+        {
+          "topic": "Dostęp do sceny",
+          "andrzej": "Opisuje wcześniejszy telefon z matką i późniejszą relację rodziców.",
+          "weronika": "Jest na miejscu i bezpośrednio obserwuje reakcję Zuzi oraz zachowanie dziadków.",
+          "assessment": "Wszystkie szczegóły sceny na miejscu należy przypisywać bezpośredniej relacji Weroniki; Andrzej zna ją z drugiej ręki."
+        },
+        {
+          "topic": "Wezwanie policji",
+          "andrzej": "Przedstawia obawę, że Weronika może wezwać policję.",
+          "weronika": "Pisze, że obawiała się, iż ktoś z obserwatorów może zadzwonić; nie potwierdza faktycznego przyjazdu policji.",
+          "assessment": "Nie twierdzić, że policja przyjechała — oba rozdziały nie potwierdzają interwencji na miejscu."
+        }
+      ],
+      "canonical_rule": "KEEP_ANDRZEJ_ACCOUNT_SECONDHAND; DO_NOT_INFER_POLICE_ATTENDANCE",
+      "unresolved_questions": [
+        "Nie podano dokładnego dnia ani nazwy kościoła.",
+        "Brak niezależnego protokołu lub relacji osoby postronnej."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH17",
+          "source_pdf_pages": [
+            96,
+            98
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "SECONDHAND_REPORT_FROM_PARENTS",
+          "account_summary": "Andrzej opisuje rozmowę z Renatą i późniejszą relację rodziców o spotkaniu.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH17",
+          "source_pdf_pages": [
+            165,
+            173
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_DIRECT_PARTICIPANT",
+          "account_summary": "Weronika opisuje bezpośrednio scenę pod kościołem.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2024-03-SCHOOL-PICKUP-DOOR",
+      "date": {
+        "value": "2024-03",
+        "precision": "MONTH",
+        "exact_day": "NOT_STATED"
+      },
+      "location": {
+        "name": "Cieszyn — szkoła podstawowa, główne wejście, boczne wyjście i samochód Weroniki",
+        "precision": "CITY_AND_SCHOOL"
+      },
+      "classification": "SHARED_SCHOOL_PICKUP_INCIDENT_WITH_ASYMMETRIC_OBSERVATION",
+      "source_alignment": "Both narrators describe the same school pickup; Weronika arrives after the initial exchange with the caretaker",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH19"
+          ],
+          "account_mode": "FIRST_PERSON_PARENT_AT_SCHOOL",
+          "summary": "Andrzej przychodzi po Zuzię po lekcjach. Woźny odmawia mu wejścia na polecenie przekazane przez Weronikę; drzwi uderzają go w nogę. Weronika wyprowadza córkę bocznym wyjściem. Andrzej podbiega z żółtą czapką Pikachu i przekazuje ją Zuzi, po czym rozmawia z dyrektorką i woźnym.",
+          "limitations": [
+            "Opis uderzenia drzwiami i polecenia woźnego pochodzi od Andrzeja; nie ma niezależnego protokołu szkoły."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH19"
+          ],
+          "account_mode": "FIRST_PERSON_PARENT_ARRIVING_AFTER_INITIAL_EXCHANGE",
+          "summary": "Weronika przyjeżdża do szkoły i zastaje Andrzeja przy wejściu. Nie widziała początku jego rozmowy z woźnym ani dokładnego momentu, w którym drzwi uderzyły go w nogę. Po wejściu do budynku odbiera Zuzię; zauważa Andrzeja po drugiej stronie drzwi i przyznaje, że nie wie, jak silny był jego ból. Następnie odjeżdża z córką.",
+          "limitations": [
+            "Nie przedstawiać Weroniki jako świadka początkowej odmowy wejścia ani uderzenia drzwiami."
+          ]
+        }
+      ],
+      "shared_core": [
+        "Andrzej przychodzi do szkoły po Zuzię pod koniec marca 2024.",
+        "Weronika przyjeżdża do szkoły i odbiera córkę.",
+        "Andrzej pozostaje na zewnątrz, a Weronika i Zuzia opuszczają szkołę.",
+        "Andrzej próbuje przekazać córce żółtą czapkę Pikachu."
+      ],
+      "differences": [
+        {
+          "topic": "Początek zdarzenia i drzwi",
+          "andrzej": "Opisuje odmowę wejścia, polecenie przekazane woźnemu i uderzenie drzwiami w nogę.",
+          "weronika": "Nie widziała początku rozmowy ani dokładnego momentu uderzenia; przyjechała później.",
+          "assessment": "Nie zlewać różnic w dostępie do sceny; szczegóły urazu przypisać relacji Andrzeja."
+        },
+        {
+          "topic": "Reakcja Zuzi",
+          "andrzej": "Opisuje, że córka chciała coś powiedzieć, lecz Weronika szybko wsadziła ją do samochodu.",
+          "weronika": "Opisuje, że Zuzia chciała coś powiedzieć, a ona koncentrowała się na wyjściu i utrzymaniu kontroli nad sytuacją.",
+          "assessment": "Zachować rozbieżne odczytanie zachowania dziecka i nie przypisywać mu trwałej decyzji o relacji z rodzicem."
+        }
+      ],
+      "canonical_rule": "PRESERVE_ASYMMETRIC_WITNESS_ACCESS; ATTRIBUTE_DOOR_INJURY_TO_ANDRZEJ_ACCOUNT",
+      "unresolved_questions": [
+        "Nie podano dokładnego dnia ani nazwy szkoły.",
+        "Brak niezależnego zapisu monitoringu i dokumentacji urazu."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH19",
+          "source_pdf_pages": [
+            103,
+            108
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_PARENT_AT_SCHOOL",
+          "account_summary": "Andrzej opisuje próbę odebrania Zuzi, odmowę woźnego i późniejszą rozmowę z dyrektorką.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH19",
+          "source_pdf_pages": [
+            184,
+            193
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_PARENT_ARRIVING_AFTER_INITIAL_EXCHANGE",
+          "account_summary": "Weronika opisuje przyjazd do szkoły i końcową część zajścia.",
           "limitations": []
         }
       ]
