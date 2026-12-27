@@ -6289,7 +6289,7 @@
       "campaign_id": "weronika",
       "chapter_number": 61,
       "act": "III",
-      "act_title": null,
+      "act_title": "PROTOKÓŁ WŁADZY",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -6302,26 +6302,48 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Latem 2025, podczas nocnego czuwania w mieszkaniu Dawida w Cieszynie, Weronika nie może zasnąć i około 2:47 schodzi do kuchni. Zuzia wychodzi z pokoju po wodę. Przy kubku pyta, czy zdjęcie należy do osoby, która je ma, a następnie — czy można pamiętać fotografię, której nie ma już w telefonie. Mówi, że pamięta, jak tata robił jej zdjęcia nad wodą. Nie podaje miejsca ani daty. Weronika odpowiada, że ludzie pamiętają różne rzeczy i mogą pamiętać je źle, lecz na pytanie córki, skąd wiadomo, kto pamięta źle, nie daje odpowiedzi. Dawid budzi się i pyta, czy Zuzia znów mówiła o Andrzeju; sugeruje, że trzeba ją oduczyć tych historii. Weronika nie podejmuje z nim tego planu. Około 4:06 uruchamia się alarm w telefonie Dawida. Przed wyjściem do łazienki Weronika widzi zamknięte drzwi pokoju córki, lecz nie zagląda do środka ani nie pyta o fotografię znad wody. Rozdział nie identyfikuje miejsca wspomnianego przez Zuzię ani nie przedstawia fotografii — istnieje ona w pamięci dziewczynki, nie jako pokazany przedmiot.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Dawid",
+        "Andrzej (wspominany jako osoba robiąca zdjęcia córce)"
+      ],
+      "dates": [
+        "lato 2025 — noc w mieszkaniu Dawida; godziny 2:47 i 4:06 wskazane w narracji, dokładna data niepodana"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie Dawida, kuchnia, salon i korytarz",
+        "Cieszyn — pokój Zuzi",
+        "miejsce nad wodą, gdzie Andrzej robił Zuzi zdjęcia — nieokreślone przez narratorkę"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading or act divider; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          630,
+          634
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "SEASON_ONLY_EXACT_DATE_NOT_STATED",
+        "source_limitations": [
+          "The location and date of the remembered photographs by the water are not specified."
+        ]
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Nocna rozmowa o zdjęciu, którego nie ma już w telefonie, i wspomnieniu zdjęć robionych nad wodą",
+      "date_status": "SEASON_ONLY_EXACT_DATE_NOT_STATED"
     },
     {
       "id": "WER-CH62",
       "campaign_id": "weronika",
       "chapter_number": 62,
       "act": "III",
-      "act_title": null,
+      "act_title": "PROTOKÓŁ WŁADZY",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -6334,26 +6356,52 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Pod koniec czerwca 2025 Weronika, Dawid i Zuzia uczestniczą w szkolnym zakończeniu roku. Zuzia ma na sobie białą sukienkę i trzyma kwiaty. Podczas uroczystości patrzy w stronę bramy, a po odebraniu świadectwa nie podchodzi od razu do matki i Dawida. Weronika dostrzega po drugiej stronie ulicy, około stu metrów dalej, Andrzeja z aparatem i długim obiektywem. Zuzia lekko unosi dłoń, lecz nie wiadomo, czy zamierzała pomachać, czy tylko sprawdzała, czy rozpoznała ojca. Dawid kładzie jej ciężką dłoń na ramieniu i obraca ją ku sobie, zasłaniając własnymi plecami widok w stronę Andrzeja. Weronika każe mu zdjąć rękę. Zuzia nie chce pozować do rodzinnego zdjęcia przy samochodzie. Przy odjeździe odwraca się jeszcze raz w stronę miejsca, gdzie stał fotograf, lecz autobus zasłania drzewo. Wieczorem odmawia oglądania zdjęć szkolnych, mówiąc: „Nie. Pamiętam”. Rozdział potwierdza, że Weronika rozpoznała Andrzeja z aparatem z dużej odległości; nie ustala, co dokładnie fotografował ani czy zdjęcia zostały wykonane. Nie dochodzi do rozmowy ani bezpośredniego kontaktu między nim a rodziną.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Dawid",
+        "Andrzej (fotografujący z odległości)",
+        "Lara (wspomniana na tle rodzinnego układu)",
+        "dyrektorka szkoły (bez imienia)",
+        "nauczycielka w żółtej marynarce (bez imienia)",
+        "uczniowie i rodzice (bez imion)"
+      ],
+      "dates": [
+        "koniec czerwca 2025 — zakończenie roku szkolnego; dokładny dzień niepodany"
+      ],
+      "locations": [
+        "Cieszyn — szkoła Zuzi, plac uroczystości i okolice wejścia",
+        "Cieszyn — ulica po drugiej stronie placu, przy drzewie, gdzie stał Andrzej",
+        "Cieszyn — samochód Weroniki i Dawida"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading or act divider; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          635,
+          641
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "PERIOD_EXPLICITLY_STATED_END_OF_JUNE_2025",
+        "source_limitations": [
+          "The chapter does not confirm whether Andrzej actually took photographs; the narrative records that he was seen with a camera."
+        ]
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Zakończenie roku szkolnego, biała sukienka Zuzi i Andrzej z aparatem około stu metrów od placu",
+      "date_status": "PERIOD_EXPLICITLY_STATED_END_OF_JUNE_2025"
     },
     {
       "id": "WER-CH63",
       "campaign_id": "weronika",
       "chapter_number": 63,
       "act": "IV",
-      "act_title": null,
+      "act_title": "OSTATNIA KURTYNA",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -6366,26 +6414,51 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Jesienią 2025 Weronika przygotowuje się do opiniowania w Opiniodawczym Zespole Sądowych Specjalistów (OZSS). Po zakupach w Cieszynie wraca do mieszkania Dawida i rozmawia z nim o badaniu oraz o tym, że specjaliści mogą pytać Zuzię o ojca. Córka pyta, co powinna powiedzieć; Weronika odpowiada, że to, co pamięta, ale jednocześnie przypomina jej o kłótniach i przestrzega, by nie uznała czegoś za przyjemne tylko dlatego, że ktoś inny tak twierdzi. Zuzia mówi, że pamięta również dobre rzeczy i że „to nie była katastrofa”. Weronika nie przyjmuje tej korekty i próbuje ją podważyć. Dawid zwraca uwagę, że matka mogła odpuścić. Później Weronika dowiaduje się z relacji Andrzeja, że po ponad roku pobytu w fundacji Artura wynajął on mieszkanie na obrzeżach miasta i przygotował jeden pokój dla Zuzi: z białym biurkiem, szafą i łóżkiem z pościelą w motyle. Weronika nie widziała tego mieszkania ani pokoju; szczegóły zna wyłącznie z późniejszej relacji Andrzeja. Następnego ranka przygotowuje dokumenty i wychodzi z Zuzią na badanie, nie wiedząc, co córka zdecyduje się powiedzieć bez jej obecności. Rozdział nie zawiera wyniku OZSS ani opinii specjalistów.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Dawid",
+        "Andrzej (wspominany; opis jego mieszkania pochodzi z późniejszej relacji)",
+        "Wojciech (pełnomocnik, wspominany jako osoba, od której Weronika oczekuje informacji)"
+      ],
+      "dates": [
+        "jesień 2025 — przygotowania do opiniowania w OZSS",
+        "następny poranek — wyjście Weroniki z Zuzią na badanie; dokładny dzień niepodany"
+      ],
+      "locations": [
+        "Cieszyn — sklepy i drogeria, nazwy niepodane",
+        "Cieszyn — autobus miejski",
+        "Cieszyn — mieszkanie Dawida, kuchnia i pokój Zuzi",
+        "obrzeża Cieszyna — wynajęte mieszkanie Andrzeja, znane Weronice wyłącznie z jego późniejszej relacji"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading or act divider; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          642,
+          647
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "SEASON_ONLY_EXACT_DATE_NOT_STATED",
+        "source_limitations": [
+          "The room prepared by Andrzej for Zuzia is known only from his later account; Weronika did not see it."
+        ]
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Przygotowanie Zuzi do badania OZSS i rozmowa o tym, czy pamięta również dobre chwile z ojcem",
+      "date_status": "SEASON_ONLY_EXACT_DATE_NOT_STATED"
     },
     {
       "id": "WER-CH64",
       "campaign_id": "weronika",
       "chapter_number": 64,
       "act": "IV",
-      "act_title": null,
+      "act_title": "OSTATNIA KURTYNA",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -6398,26 +6471,50 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W lipcu 2025, kilka dni po ósmych urodzinach Zuzi przypadających 7 lipca, Weronika odbiera telefon z nieznanego numeru. Dzwoni Marcin, ojciec chrzestny Zuzi, który stoi pod blokiem z urodzinowym prezentem — lalką — i prosi o pięć minut spotkania albo możliwość zostawienia prezentu pod drzwiami. Weronika odmawia, każe mu odejść i grozi zgłoszeniem nękania na policję. Uzasadnia odmowę tym, że Marcin jest po stronie Andrzeja; Marcin odpowiada, że jest po stronie Zuzi. Dawid sugeruje później, że Marcin mógł po prostu zostawić prezent, ale Weronika odrzuca tę możliwość. Zuzia zdaje się słyszeć przynajmniej fragment rozmowy, ponieważ pyta o lalkę, którą ktoś przyniósł. Mówi, że Marcin jest jej chrzestnym; Weronika odpowiada, że jest jej matką. Nie przekazuje dziecku prezentu ani nie potwierdza, że Marcin rzeczywiście odjechał — po rozmowie nie widzi go już spod okna. Później z relacji Andrzeja dowiaduje się, że Marcin spotkał się z nim przy Rynku w restauracji; Weronika nie była świadkiem tego spotkania i w chwili rozmowy mogła jedynie przypuszczać, że Marcin skontaktuje się z Andrzejem. Wieczorem zauważa na rysunku Zuzi nową, małą postać mężczyzny z wyciągniętą ręką, ale nie pyta córki, kogo narysowała. Tożsamość tej postaci pozostaje nieustalona.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Dawid",
+        "Marcin (ojciec chrzestny Zuzi)",
+        "Andrzej (wspominany; spotkanie Marcina z nim znane z późniejszej relacji)"
+      ],
+      "dates": [
+        "7 lipca 2025 — ósme urodziny Zuzi",
+        "lipiec 2025 — kilka dni po urodzinach telefon Marcina; dokładny dzień niepodany"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie Weroniki i Dawida",
+        "Cieszyn — blok mieszkalny, pod którym stał Marcin; dokładny adres niepodany",
+        "Cieszyn — Rynek i restauracja, w której Marcin spotkał się później z Andrzejem według jego relacji"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading or act divider; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          648,
+          654
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "MONTH_ONLY_BIRTHDAY_DATE_EXPLICITLY_STATED",
+        "source_limitations": [
+          "Marcin's later meeting with Andrzej is known only from Andrzej's account; the identity of the new figure in Zuzia's drawing is not stated."
+        ]
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Telefon Marcina spod bloku z prośbą o przekazanie Zuzi urodzinowej lalki",
+      "date_status": "MONTH_ONLY_BIRTHDAY_DATE_EXPLICITLY_STATED"
     },
     {
       "id": "WER-CH65",
       "campaign_id": "weronika",
       "chapter_number": 65,
       "act": "IV",
-      "act_title": null,
+      "act_title": "OSTATNIA KURTYNA",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -6430,19 +6527,44 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W październiku 2025 Weronika przyjeżdża z Zuzią do OZSS w Cieszynie na badanie dotyczące sytuacji rodzinnej. Dawid nie jedzie z nimi. Zuzia pyta, czy będzie pytana o ojca i czy matka pozostanie obok niej. W poczekalni Weronika rozpoznaje Andrzeja, który pojawia się na korytarzu w towarzystwie pracownika placówki. Zuzia również go dostrzega i pyta, czy to tata; Weronika potwierdza. Andrzej zostaje poprowadzony w inną stronę, a Weronika później dowiaduje się z jego relacji, że pracownik miał zamknąć go na klucz w małym pomieszczeniu bez okna, powołując się na sądowy zakaz zbliżania i obecność córki na terenie obiektu. Weronika nie widziała pomieszczenia ani samego zamknięcia. W swojej części badania odpowiada na pytania o codzienność, szkołę, relacje i konflikt. Nie pamięta dokładnych słów specjalistów, ale opisuje ich sposób pracy jako pozbawiony oczekiwanego przez nią przytakiwania. Na pytanie, jak Zuzia odnosi się do wspomnień o ojcu, odpowiada, że to trudny temat; gdy specjalistka pyta, czy trudny dla dziecka, czy dla niej, Weronika nie rozwija odpowiedzi. Po zakończeniu własnej rozmowy spotyka Zuzię na korytarzu. Dziewczynka zostaje wezwana do osobnego pokoju przez pracownicę OZSS, bez matki. Rozdział nie ujawnia treści rozmowy Zuzi, przebiegu badania Andrzeja ani końcowej opinii OZSS.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Andrzej",
+        "Dawid (wspominany; nie jedzie z nimi)",
+        "pracownik placówki eskortujący Andrzeja (bez imienia)",
+        "pracownica OZSS zapraszająca Zuzię do osobnego pokoju (bez imienia)",
+        "specjaliści OZSS (bez imion)",
+        "kobieta w recepcji (bez imienia)"
+      ],
+      "dates": [
+        "październik 2025 — dzień badania w OZSS; dokładny dzień niepodany"
+      ],
+      "locations": [
+        "Cieszyn — placówka OZSS, recepcja, poczekalnia, korytarz i pokoje badań",
+        "Cieszyn — trasa do placówki, bez dokładnej nazwy ulicy"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading or act divider; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          655,
+          660
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED",
+        "source_limitations": [
+          "The account of Andrzej being locked in a separate room comes from his later account; Weronika did not witness it. The chapter does not disclose Zuzia's interview or the final OZSS opinion."
+        ]
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Badanie OZSS; spotkanie rodziców na korytarzu i oddzielne zaproszenie Zuzi do rozmowy",
+      "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED"
     },
     {
       "id": "WER-CH66",
@@ -6761,11 +6883,11 @@
       "bonus_chapters_reviewed": 0
     },
     "weronika": {
-      "chapters_reviewed": 60,
+      "chapters_reviewed": 65,
       "chapters_total": 70,
       "bonus_chapters_total": 3,
       "bonus_chapters_reviewed": 0,
-      "completed_source_chapters": 60,
+      "completed_source_chapters": 65,
       "total_source_chapters": 70
     }
   },
