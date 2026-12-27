@@ -52,11 +52,11 @@ class PerspectiveTimelineTests(unittest.TestCase):
         errors = validate_coverage(candidate, self.timeline, self.register)
         self.assertTrue(any("unknown linked event ids" in error for error in errors))
 
-    def test_date_candidate_cannot_link_unrelated_event(self) -> None:
+    def test_resolved_candidate_cannot_be_relinked_without_source_evidence(self) -> None:
         candidate = copy.deepcopy(self.coverage)
         row = next(
             item for item in candidate["exact_date_overlap_candidates"]
-            if item["status"] == "PENDING_SOURCE_PASSAGE_COMPARISON"
+            if item["status"] == "RESOLVED_NO_SHARED_SCENE"
         )
         row["status"] = "LINKED_TO_REGISTERED_EVENT"
         row["linked_event_id"] = self.timeline["events"][0]["id"]
