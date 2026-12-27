@@ -318,7 +318,154 @@ def validate_timeline(timeline: dict[str, Any], register: dict[str, Any]) -> lis
     return errors
 
 
-def validate_files(timeline_path: Path, register_path: Path) -> list[str]:
+def validate_coverage(coverage: dict[str, Any], timeline: dict[str, Any], register: dict[str, Any]) -> list[str]:
+    """Validate all 140 chapter coverage rows and links against source files."""
+    errors: list[str] = []
+    chapters = coverage.get("chapters")
+    if not isinstance(chapters, list):
+        return ["coverage.chapters must be an array"]
+    source_rows, source_errors = _index_source_chapters(register)
+    errors.extend(source_errors)
+    main_rows = {key: value for key, value in source_rows.items()
+                 if value.get("content_role") == "MAIN_CAMPAIGN_CHAPTER"}
+    if len(main_rows) != 140:
+        errors.append("chapter register must contain exactly 140 main campaign chapters")
+    coverage_by_id: dict[str, dict[str, Any]] = {}
+    for index, row in enumerate(chapters):
+        where = f"coverage.chapters[{index}]"
+        if not isinstance(row, dict):
+            errors.append(f"{where} must be an object")
+            continue
+        chapter_id = row.get("chapter_id")
+        if not _is_nonempty_string(chapter_id):
+            errors.append(f"{where}.chapter_id must be non-empty")
+            continue
+        if chapter_id in coverage_by_id:
+            errors.append(f"duplicate coverage chapter id {chapter_id}")
+            continue
+        coverage_by_id[chapter_id] = row
+        source = main_rows.get(chapter_id)
+        if source is None:
+            errors.append(f"coverage references unknown or non-main chapter {chapter_id}")
+            continue
+        if row.get("campaign_id") != source.get("campaign_id"):
+            errors.append(f"coverage campaign mismatch for {chapter_id}")
+        expected_pages = [(source.get("source_pages_pdf") or {}).get("start"),
+                          (source.get("source_pages_pdf") or {}).get("end")]
+        if row.get("pdf_pages") != expected_pages:
+            errors.append(f"coverage PDF range mismatch for {chapter_id}")
+        if not isinstance(row.get("date_strings"), list) or not isinstance(row.get("exact_dates"), list):
+            errors.append(f"coverage date fields must be arrays for {chapter_id}")
+    if set(coverage_by_id) != set(main_rows):
+        missing = sorted(set(main_rows) - set(coverage_by_id))
+        extra = sorted(set(coverage_by_id) - set(main_rows))
+        if missing:
+            errors.append("coverage missing main chapters: " + ", ".join(missing))
+        if extra:
+            errors.append("coverage has non-main chapters: " + ", ".join(extra))
+
+    events = timeline.get("events") if isinstance(timeline.get("events"), list) else []
+    event_ids = {event.get("id") for event in events if isinstance(event, dict)}
+    expected_links: dict[str, set[str]] = {chapter_id: set() for chapter_id in main_rows}
+    for event in events:
+        if not isinstance(event, dict):
+            continue
+        event_id = event.get("id")
+        for perspective in event.get("perspectives", []):
+            if not isinstance(perspective, dict):
+                continue
+            for chapter_id in perspective.get("source_chapters", []):
+                if chapter_id in expected_links and isinstance(event_id, str):
+                    expected_links[chapter_id].add(event_id)
+    for chapter_id, row in coverage_by_id.items():
+        links = row.get("linked_event_ids")
+        if not isinstance(links, list) or any(not _is_nonempty_string(x) for x in links):
+            errors.append(f"linked_event_ids must be an array of strings for {chapter_id}")
+            continue
+        if len(links) != len(set(links)):
+            errors.append(f"duplicate linked event id for {chapter_id}")
+        if set(links) - event_ids:
+            errors.append(f"unknown linked event ids for {chapter_id}")
+        if set(links) != expected_links.get(chapter_id, set()):
+            errors.append(f"stale linked_event_ids for {chapter_id}")
+        expected_status = ("PARTIAL_EVENT_ALIGNMENT_REVIEWED" if expected_links.get(chapter_id)
+                           else "PENDING_CROSS_CAMPAIGN_ALIGNMENT")
+        if row.get("alignment_status") != expected_status:
+            errors.append(f"alignment_status mismatch for {chapter_id}")
+
+    summary = coverage.get("summary")
+    if not isinstance(summary, dict):
+        errors.append("coverage.summary must be an object")
+        summary = {}
+    linked_count = sum(bool(links) for links in expected_links.values())
+    expected_summary = {
+        "chapters_with_at_least_one_event_link": linked_count,
+        "chapters_pending_cross_campaign_alignment": 140 - linked_count,
+    }
+    for key, value in expected_summary.items():
+        if summary.get(key) != value:
+            errors.append(f"coverage.summary.{key} must equal {value}")
+    if coverage.get("timeline_event_count") != len(events):
+        errors.append("coverage.timeline_event_count must match timeline.events")
+
+    candidates = coverage.get("exact_date_overlap_candidates")
+    if not isinstance(candidates, list):
+        errors.append("exact_date_overlap_candidates must be an array")
+        candidates = []
+    candidate_ids: set[str] = set()
+    for index, candidate in enumerate(candidates):
+        where = f"exact_date_overlap_candidates[{index}]"
+        if not isinstance(candidate, dict):
+            errors.append(f"{where} must be an object")
+            continue
+        candidate_id = candidate.get("candidate_id")
+        if not _is_nonempty_string(candidate_id) or candidate_id in candidate_ids:
+            errors.append(f"{where}.candidate_id must be non-empty and unique")
+        else:
+            candidate_ids.add(candidate_id)
+        pair = candidate.get("source_chapters")
+        if not isinstance(pair, list) or len(pair) != 2:
+            errors.append(f"{where}.source_chapters must contain two chapter ids")
+            continue
+        left, right = pair
+        if left not in main_rows or right not in main_rows:
+            errors.append(f"{where} references unknown or non-main chapters")
+            continue
+        if main_rows[left].get("campaign_id") == main_rows[right].get("campaign_id"):
+            errors.append(f"{where} must compare different campaigns")
+        status = candidate.get("status")
+        linked_to = candidate.get("linked_event_id")
+        if status == "LINKED_TO_REGISTERED_EVENT":
+            matching = [
+                event for event in events
+                if any(left in p.get("source_chapters", []) for p in event.get("perspectives", [])
+                       if isinstance(p, dict))
+                and any(right in p.get("source_chapters", []) for p in event.get("perspectives", [])
+                        if isinstance(p, dict))
+            ]
+            if linked_to not in {event.get("id") for event in matching}:
+                errors.append(f"{where}.linked_event_id does not connect both chapters")
+        elif status == "PENDING_SOURCE_PASSAGE_COMPARISON":
+            if linked_to is not None:
+                errors.append(f"{where} pending candidate must have null linked_event_id")
+        else:
+            errors.append(f"{where}.status is unsupported")
+    expected_candidate_summary = {
+        "exact_date_overlap_candidates": len(candidates),
+        "candidates_linked": sum(x.get("status") == "LINKED_TO_REGISTERED_EVENT" for x in candidates),
+        "candidates_pending_source_review": sum(x.get("status") == "PENDING_SOURCE_PASSAGE_COMPARISON" for x in candidates),
+    }
+    for key, value in expected_candidate_summary.items():
+        if summary.get(key) != value:
+            errors.append(f"coverage.summary.{key} must equal {value}")
+    return errors
+
+
+def validate_files(
+    timeline_path: Path,
+    register_path: Path,
+    coverage_path: Path | None = None,
+) -> list[str]:
     try:
         timeline = json.loads(timeline_path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as exc:
@@ -327,14 +474,22 @@ def validate_files(timeline_path: Path, register_path: Path) -> list[str]:
         register = json.loads(register_path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as exc:
         return [f"cannot load chapter register JSON: {exc}"]
-    return validate_timeline(timeline, register)
+    errors = validate_timeline(timeline, register)
+    if coverage_path is not None:
+        try:
+            coverage = json.loads(coverage_path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            return errors + [f"cannot load coverage JSON: {exc}"]
+        errors.extend(validate_coverage(coverage, timeline, register))
+    return errors
 
 
 def main() -> int:
     root = Path(__file__).resolve().parents[1]
     timeline_path = root / "data" / "perspective_timeline.json"
     register_path = root / "data" / "chapter_register.json"
-    errors = validate_files(timeline_path, register_path)
+    coverage_path = root / "data" / "perspective_timeline_coverage.json"
+    errors = validate_files(timeline_path, register_path, coverage_path)
     if errors:
         print("SRC-003 TIMELINE VALIDATION: FAIL")
         for error in errors:
