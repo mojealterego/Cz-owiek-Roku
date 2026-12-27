@@ -1,0 +1,2876 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "SRC-003",
+  "status": "IN_PROGRESS",
+  "source_register_path": "data/chapter_register.json",
+  "timeline_path": "data/perspective_timeline.json",
+  "coverage_scope": {
+    "andrzej_main": 70,
+    "weronika_main": 70,
+    "total_main": 140,
+    "bonus_slots_excluded": 6
+  },
+  "summary": {
+    "chapters_with_at_least_one_event_link": 53,
+    "chapters_pending_cross_campaign_alignment": 87,
+    "exact_date_overlap_candidates": 51,
+    "candidates_not_yet_linked": 28
+  },
+  "policy": [
+    "A chapter linked to one event is only partially aligned; this does not prove that all events in that chapter have been reviewed.",
+    "A chapter without an event link is pending review, not evidence that no shared event exists.",
+    "An exact date overlap is a discovery candidate, never sufficient by itself to merge events.",
+    "Bonus chapters are excluded from the 140-chapter main campaign coverage metric."
+  ],
+  "chapters": [
+    {
+      "chapter_id": "AND-CH01",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        17,
+        20
+      ],
+      "date_strings": [
+        "grudzień 2023"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [
+        "EVT-2023-12-GALA"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH02",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        21,
+        25
+      ],
+      "date_strings": [
+        "lipiec 2023 — powrót do Polski; styczeń — wyjazd do Warszawy (rok niepodany wprost w tym rozdziale)"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH03",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        26,
+        29
+      ],
+      "date_strings": [
+        "luty 2024"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH04",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        30,
+        33
+      ],
+      "date_strings": [],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH05",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        34,
+        39
+      ],
+      "date_strings": [],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH06",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        40,
+        42
+      ],
+      "date_strings": [
+        "20 lutego 2024"
+      ],
+      "exact_dates": [
+        "2024-02-20"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-02-20-KIDDY-PARK"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH07",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        43,
+        45
+      ],
+      "date_strings": [
+        "24 lutego 2024"
+      ],
+      "exact_dates": [
+        "2024-02-24"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-02-24-PARENTS-VISIT"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH08",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        46,
+        49
+      ],
+      "date_strings": [],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH09",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        50,
+        54
+      ],
+      "date_strings": [
+        "2018 — wyjazd na Słowację; lipiec 2023 — powrót do Polski; grudzień 2023 — gala; luty 2024 — Kiddy Park i telefon do Dawida; 25 lutego 2024 — SMS-y od Ewy"
+      ],
+      "exact_dates": [
+        "2024-02-25"
+      ],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH10",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        55,
+        60
+      ],
+      "date_strings": [
+        "26 lutego 2024 — spotkanie w kawiarni; 29 lutego 2024 — zgłoszenie na policję"
+      ],
+      "exact_dates": [
+        "2024-02-26",
+        "2024-02-29"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-02-26-CAFE-MONIKA",
+        "EVT-2024-02-29-POLICE-REPORT"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH11",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        61,
+        64
+      ],
+      "date_strings": [
+        "koniec lutego 2024 — po uruchomieniu procedury Niebieskiej Karty"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH12",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        65,
+        70
+      ],
+      "date_strings": [
+        "3 marca 2024"
+      ],
+      "exact_dates": [
+        "2024-03-03"
+      ],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH13",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        71,
+        73
+      ],
+      "date_strings": [
+        "3 marca 2024"
+      ],
+      "exact_dates": [
+        "2024-03-03"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-03-03-ZUZIA-RECORDING"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH14",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        74,
+        88
+      ],
+      "date_strings": [
+        "noc 3 marca 2024"
+      ],
+      "exact_dates": [
+        "2024-03-03"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-03-03-EMERGENCY-INTERVENTION",
+        "EVT-2024-03-03-ZUZIA-RECORDING"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH15",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        89,
+        92
+      ],
+      "date_strings": [
+        "noc 3/4 marca 2024; 4 marca 2024"
+      ],
+      "exact_dates": [
+        "2024-03-04"
+      ],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH16",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        93,
+        95
+      ],
+      "date_strings": [
+        "marzec 2024 — po wyprowadzce; zapowiedziana wizyta następnego dnia"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH17",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        96,
+        98
+      ],
+      "date_strings": [],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH18",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        99,
+        102
+      ],
+      "date_strings": [
+        "21 marca 2024"
+      ],
+      "exact_dates": [
+        "2024-03-21"
+      ],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH19",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        103,
+        108
+      ],
+      "date_strings": [
+        "koniec marca 2024 — dokładny dzień niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH20",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        109,
+        112
+      ],
+      "date_strings": [
+        "27 marca 2024"
+      ],
+      "exact_dates": [
+        "2024-03-27"
+      ],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH21",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        113,
+        114
+      ],
+      "date_strings": [],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH22",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        115,
+        118
+      ],
+      "date_strings": [
+        "marzec 2024 — przed Wielkanocą"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH23",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        119,
+        122
+      ],
+      "date_strings": [
+        "Wielka Sobota 2024 — data dzienna niepodana w treści rozdziału"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH24",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        123,
+        126
+      ],
+      "date_strings": [
+        "noc Wielkanocy 2024 — dokładna data dzienna niepodana"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH25",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        127,
+        129
+      ],
+      "date_strings": [
+        "1 kwietnia 2024"
+      ],
+      "exact_dates": [
+        "2024-04-01"
+      ],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH26",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        130,
+        135
+      ],
+      "date_strings": [
+        "1 kwietnia 2024 — zasłabnięcie i hospitalizacja; następny dzień — planowana mediacja"
+      ],
+      "exact_dates": [
+        "2024-04-01"
+      ],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH27",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        136,
+        139
+      ],
+      "date_strings": [
+        "3 kwietnia 2024"
+      ],
+      "exact_dates": [
+        "2024-04-03"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-04-03-MEDIATION"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH28",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        140,
+        143
+      ],
+      "date_strings": [
+        "3 kwietnia 2024 — wieczór"
+      ],
+      "exact_dates": [
+        "2024-04-03"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-04-03-MEDIATION"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH29",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        144,
+        148
+      ],
+      "date_strings": [
+        "5 kwietnia 2024"
+      ],
+      "exact_dates": [
+        "2024-04-05"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-04-05-MOVING-AND-ALTERCATION"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH30",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        149,
+        152
+      ],
+      "date_strings": [
+        "po 5 kwietnia 2024 — dokładna data wizyty niepodana; kontekst rozdziałów wskazuje kwiecień 2024"
+      ],
+      "exact_dates": [
+        "2024-04-05"
+      ],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH31",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        153,
+        155
+      ],
+      "date_strings": [
+        "kwiecień 2024 — dokładny dzień czynności niepodany; zarzuty dotyczą zdarzeń 25 lutego i 5 kwietnia 2024; monitoring miał być sprawdzony po miesiącu"
+      ],
+      "exact_dates": [
+        "2024-04-05"
+      ],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH32",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        156,
+        162
+      ],
+      "date_strings": [
+        "kwiecień 2024 — dokładna data spotkania niepodana"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH33",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        163,
+        166
+      ],
+      "date_strings": [
+        "kwiecień 2024 — rozmowa; 2 maja 2024 — zaplanowana wystawa; zima 2023 — wspomniany incydent z tłuczkiem"
+      ],
+      "exact_dates": [
+        "2024-05-02"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-05-02-PROJECT-W-VERNISSAGE"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH34",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        167,
+        171
+      ],
+      "date_strings": [
+        "kwiecień 2024 — dzień wizyty niepodany; 2 maja 2024 — planowana wystawa; „dziesięć dni” na stworzenie nowego materiału, według końcowej deklaracji narratora"
+      ],
+      "exact_dates": [
+        "2024-05-02"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-05-02-PROJECT-W-VERNISSAGE"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH35",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        172,
+        177
+      ],
+      "date_strings": [
+        "kwiecień 2024 — około dziesięć dni przygotowań",
+        "30 kwietnia 2024 — rozwieszanie plakatów o świcie",
+        "1 maja 2024 — montaż wystawy przed wernisażem 2 maja"
+      ],
+      "exact_dates": [
+        "2024-04-30",
+        "2024-05-01"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-05-02-PROJECT-W-VERNISSAGE"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH36",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        178,
+        182
+      ],
+      "date_strings": [
+        "2 maja 2024 — czwartek, czterdzieste urodziny Weroniki i wernisaż; Weronika odwiedza lokal wcześniej tego samego dnia"
+      ],
+      "exact_dates": [
+        "2024-05-02"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-05-02-PROJECT-W-VERNISSAGE"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH37",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        183,
+        186
+      ],
+      "date_strings": [
+        "maj 2024 — kilka dni po wernisażu z 2 maja; dokładna data rozprawy niepodana"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [
+        "EVT-2024-05-JEEP-POSSESSION-ORDER"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH38",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        187,
+        188
+      ],
+      "date_strings": [
+        "maj 2024 — dokładny dzień spotkania niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH39",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        189,
+        191
+      ],
+      "date_strings": [
+        "po spotkaniu z Bartkiem w maju 2024 — dokładna data podróży niepodana"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH40",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        192,
+        195
+      ],
+      "date_strings": [
+        "koniec maja 2024 — dokładny dzień niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH41",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        196,
+        201
+      ],
+      "date_strings": [
+        "3 czerwca 2024 — prośba do Moniki (dzień wcześniej)",
+        "4 czerwca 2024 — Dzień Dziecka i próba przekazania prezentu"
+      ],
+      "exact_dates": [
+        "2024-06-03",
+        "2024-06-04"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-06-04-SCHOOL-DAY-GIFT"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH42",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        203,
+        205
+      ],
+      "date_strings": [
+        "5 czerwca 2024 — spotkanie z Bartkiem",
+        "4 czerwca 2024 — złożenie przez Weronikę wniosków, według informacji Bartka",
+        "marzec 2024 — początek dobrowolnych przelewów wskazanych przez Andrzeja"
+      ],
+      "exact_dates": [
+        "2024-06-04",
+        "2024-06-05"
+      ],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH43",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        206,
+        210
+      ],
+      "date_strings": [
+        "czerwiec 2024 — posiedzenie; chronologia wskazuje dzień po spotkaniu Andrzeja z Bartkiem 5 czerwca, lecz nagłówek nie podaje dokładnej daty",
+        "następny dzień — pierwotnie zaplanowane, następnie odwołane posiedzenie alimentacyjne"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [
+        "EVT-2024-06-FAMILY-COURT-AND-ALIMONY"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH44",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        211,
+        214
+      ],
+      "date_strings": [
+        "czerwiec 2024 — kilka godzin po posiedzeniu opisanym w rozdziale 43; dokładna data niepodana"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [
+        "EVT-2024-06-FAMILY-COURT-AND-ALIMONY"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH45",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        215,
+        217
+      ],
+      "date_strings": [
+        "lipiec 2024 — dokładny dzień niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH46",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        218,
+        219
+      ],
+      "date_strings": [
+        "lipiec 2024 — rozmowa z kelnerem; opisywane zdarzenie kilka dni po incydencie w „Arkadach”; drugi widok dzieci następnego dnia, bez dokładnych dat"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH47",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        220,
+        221
+      ],
+      "date_strings": [
+        "lato 2024 — noc; dokładna data niepodana"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH48",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        222,
+        223
+      ],
+      "date_strings": [
+        "lato 2024 — ta sama noc co w rozdziale 47; dokładna data niepodana"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH49",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        224,
+        226
+      ],
+      "date_strings": [
+        "30 lipca 2024"
+      ],
+      "exact_dates": [
+        "2024-07-30"
+      ],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH50",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        227,
+        229
+      ],
+      "date_strings": [
+        "wrzesień 2024"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH51",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        230,
+        232
+      ],
+      "date_strings": [
+        "po Strajku Ojców we wrześniu 2024 — daty wywiadów niepodane"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH52",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        233,
+        235
+      ],
+      "date_strings": [
+        "jesień 2024 — dokładna data niepodana"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH53",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        236,
+        241
+      ],
+      "date_strings": [
+        "jesień 2024 — spotkanie na korytarzu sądu w Cieszynie",
+        "sobota po spotkaniu — rozmowa telefoniczna, data niepodana",
+        "20 grudnia 2024 — rozprawa w Sądzie Rejonowym w Bielsku-Białej"
+      ],
+      "exact_dates": [
+        "2024-12-20"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-12-20-DIVORCE-HEARING"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH54",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        242,
+        244
+      ],
+      "date_strings": [
+        "styczeń 2025"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH55",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        245,
+        248
+      ],
+      "date_strings": [
+        "luty 2025 — pisanie i publikacja pierwszego opisywanego postu",
+        "kilka tygodni później — spotkanie z czytelniczką na ulicy w Cieszynie"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH56",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        249,
+        252
+      ],
+      "date_strings": [
+        "maj 2025 — gala Człowieka Roku 2024; dokładny dzień niepodany",
+        "436 dni bez widzenia córki — liczba wypowiedziana przez Andrzeja podczas przemówienia, bez niezależnej weryfikacji w rozdziale"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [
+        "EVT-2025-05-GALA-SPEECH"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH57",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        253,
+        255
+      ],
+      "date_strings": [
+        "czerwiec 2025 — około miesiąca po gali z maja 2025; dokładny dzień niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH58",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        256,
+        258
+      ],
+      "date_strings": [
+        "czerwiec 2025 — posiedzenie; dokładny dzień niepodany",
+        "19 marca 2024 — data rzekomej wypowiedzi przytoczona w oświadczeniu anonimowego świadka",
+        "17 czerwca 2025 — data zakazu wynikająca z relacji rozdziału 59, który opisuje zdarzenie 19 czerwca i mówi o zakazie sprzed dwóch dni"
+      ],
+      "exact_dates": [
+        "2024-03-19",
+        "2025-06-17"
+      ],
+      "linked_event_ids": [
+        "EVT-2025-06-COURT-RESTRICTION-HEARING"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH59",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        259,
+        261
+      ],
+      "date_strings": [
+        "19 czerwca 2025 — Boże Ciało",
+        "17 czerwca 2025 — data zakazu wynikająca z relacji Andrzeja, dwa dni przed spotkaniem"
+      ],
+      "exact_dates": [
+        "2025-06-17",
+        "2025-06-19"
+      ],
+      "linked_event_ids": [
+        "EVT-2025-06-19-CORPUS-ICECREAM-ENCOUNTER"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH60",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        262,
+        266
+      ],
+      "date_strings": [
+        "lipiec 2025 — dokładny dzień rozprawy niepodany",
+        "maj 2024 — wcześniejsze rozstrzygnięcie o przywróceniu Andrzejowi posiadania Jeepa (data miesiąca przywołana w narracji)"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [
+        "EVT-2025-07-JEEP-POSSESSION-HEARING"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH61",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        267,
+        268
+      ],
+      "date_strings": [
+        "lato 2025 — około godziny 3:00; dokładna data niepodana"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH62",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        269,
+        271
+      ],
+      "date_strings": [
+        "czerwiec 2025 — zakończenie roku szkolnego; dokładny dzień niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [
+        "EVT-2025-06-END-OF-SCHOOL-YEAR"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH63",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        273,
+        275
+      ],
+      "date_strings": [
+        "jesień 2025 — wynajęcie mieszkania i przygotowanie pokoju; dzień badania niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH64",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        276,
+        278
+      ],
+      "date_strings": [
+        "lipiec 2025 — spotkanie Marcina i Andrzeja",
+        "7 lipca — urodziny Zuzi; rok 2025 wynika z daty rozdziału i chronologii"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [
+        "EVT-2025-07-BIRTHDAY-GIFT-ATTEMPT"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH65",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        279,
+        281
+      ],
+      "date_strings": [
+        "październik 2025 — badanie OZSS; dokładny dzień niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [
+        "EVT-2025-10-OZSS-SESSION"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH66",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        282,
+        284
+      ],
+      "date_strings": [
+        "jesień 2025 — po badaniu OZSS; dokładny dzień otrzymania stenogramu/nagrania niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH67",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        285,
+        287
+      ],
+      "date_strings": [
+        "październik 2025 — lektura opinii; dzień niepodany",
+        "badanie OZSS — wcześniej w październiku 2025, dokładna data niepodana"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [
+        "EVT-2025-10-OZSS-OPINION"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH68",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        288,
+        290
+      ],
+      "date_strings": [
+        "październik 2025 — telefon o oddaleniu apelacji; dokładny dzień niepodany",
+        "marzec 2024 — początek rzekomej inwigilacji według cytowanego uzasadnienia; data przytoczona jako treść zarzutu"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [
+        "EVT-2025-10-APPEAL-ORDER"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "AND-CH69",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        291,
+        293
+      ],
+      "date_strings": [
+        "październik 2025 — po telefonie o oddaleniu apelacji; dokładny dzień wizyty u psychiatry i sceny na placu zabaw niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "AND-CH70",
+      "campaign_id": "andrzej",
+      "pdf_pages": [
+        294,
+        300
+      ],
+      "date_strings": [
+        "październik 2025 — noc pisania listu; dokładny dzień niepodany",
+        "przyszłość — autor wyobraża sobie, że córka może przeczytać list za 10–20 lat"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH01",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        21,
+        31
+      ],
+      "date_strings": [
+        "grudzień 2023 — gala Człowieka Roku; dokładny dzień niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [
+        "EVT-2023-12-GALA"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "WER-CH02",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        32,
+        43
+      ],
+      "date_strings": [
+        "przełom 2023/2024 — główny czas rozdziału",
+        "lipiec 2023 — powrót rodziny ze Słowacji do Cieszyna (wspomnienie)",
+        "styczeń 2024 — wyjazd Andrzeja do Warszawy po Złoty Medal i wizyta Weroniki u Dawida; dokładny dzień niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH03",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        44,
+        52
+      ],
+      "date_strings": [
+        "początek 2024 roku — dokładny dzień spotkania i zdrady niepodany",
+        "późny wieczór i powrót po północy — czas opisanych zdarzeń"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH04",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        53,
+        60
+      ],
+      "date_strings": [
+        "luty 2024 — wieczór na lodowisku i powrót do mieszkania; dokładny dzień niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH05",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        61,
+        70
+      ],
+      "date_strings": [
+        "luty 2024 — dzień opisany w rozdziale; dokładna data niepodana"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH06",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        71,
+        77
+      ],
+      "date_strings": [
+        "20 lutego 2024"
+      ],
+      "exact_dates": [
+        "2024-02-20"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-02-20-KIDDY-PARK"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "WER-CH07",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        78,
+        85
+      ],
+      "date_strings": [
+        "24 lutego 2024 — wizyta rodziców Andrzeja i nocleg Renaty z Markiem"
+      ],
+      "exact_dates": [
+        "2024-02-24"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-02-24-PARENTS-VISIT"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "WER-CH08",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        86,
+        92
+      ],
+      "date_strings": [
+        "koniec lutego 2024 — dokładna data po wizycie z 24 lutego niepodana",
+        "noc po spacerze; kolejny poranek zapowiedziany, ale nieopisany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH09",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        93,
+        99
+      ],
+      "date_strings": [
+        "2018 — wyjazd Andrzeja do pracy na Słowację i późniejszy przyjazd Weroniki z Zuzią",
+        "lipiec 2023 — powrót rodziny do Cieszyna",
+        "grudzień 2023 — gala Człowieka Roku",
+        "20 lutego 2024 — Kiddy Park",
+        "24 lutego 2024 — przyjazd rodziców Andrzeja i rozmowa telefoniczna Andrzej–Dawid",
+        "25 lutego 2024 — kontakt Dawida z policją według relacji Weroniki",
+        "26 lutego 2024 — planowana rozmowa z Moniką"
+      ],
+      "exact_dates": [
+        "2024-02-20",
+        "2024-02-24",
+        "2024-02-25",
+        "2024-02-26"
+      ],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH10",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        100,
+        105
+      ],
+      "date_strings": [
+        "26 lutego 2024 — spotkanie w kawiarni",
+        "25 lutego 2024 — kłótnia, której dotyczy zawiadomienie Weroniki",
+        "29 lutego 2024 — złożenie zawiadomienia na komisariacie"
+      ],
+      "exact_dates": [
+        "2024-02-25",
+        "2024-02-26",
+        "2024-02-29"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-02-26-CAFE-MONIKA",
+        "EVT-2024-02-29-POLICE-REPORT"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "WER-CH11",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        106,
+        112
+      ],
+      "date_strings": [
+        "1 marca 2024"
+      ],
+      "exact_dates": [
+        "2024-03-01"
+      ],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH12",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        113,
+        118
+      ],
+      "date_strings": [
+        "3 marca 2024 — niedziela",
+        "3 marca 2024 — powrót Andrzeja i Zuzi do mieszkania oraz nagranie wiadomości przez córkę"
+      ],
+      "exact_dates": [
+        "2024-03-03"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-03-03-ZUZIA-RECORDING"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "WER-CH13",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        119,
+        128
+      ],
+      "date_strings": [
+        "3 marca 2024 — niedziela, pakowanie i powrót Andrzeja z Zuzią",
+        "wieczór 3 marca 2024 — odtworzenie nagrania Zuzi"
+      ],
+      "exact_dates": [
+        "2024-03-03"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-03-03-ZUZIA-RECORDING"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "WER-CH14",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        129,
+        143
+      ],
+      "date_strings": [
+        "noc z 3 na 4 marca 2024"
+      ],
+      "exact_dates": [
+        "2024-03-04"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-03-03-EMERGENCY-INTERVENTION"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "WER-CH15",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        145,
+        154
+      ],
+      "date_strings": [
+        "noc z 3 na 4 marca 2024 — opuszczenie mieszkania i przyjazd do hostelu",
+        "4 marca 2024 — powrót do mieszkania przy ul. Konopnickiej w asyście dwóch policjantów"
+      ],
+      "exact_dates": [
+        "2024-03-04"
+      ],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH16",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        155,
+        164
+      ],
+      "date_strings": [
+        "pierwsze dni marca 2024 — dokładna data niepodana"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH17",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        165,
+        173
+      ],
+      "date_strings": [
+        "marzec 2024 — dzień rekolekcji; dokładna data niepodana"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH18",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        174,
+        183
+      ],
+      "date_strings": [
+        "21 marca 2024 — pierwszy dzień wiosny"
+      ],
+      "exact_dates": [
+        "2024-03-21"
+      ],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH19",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        184,
+        193
+      ],
+      "date_strings": [
+        "koniec marca 2024 — dokładna data niepodana"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH20",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        194,
+        204
+      ],
+      "date_strings": [
+        "27 marca 2024"
+      ],
+      "exact_dates": [
+        "2024-03-27"
+      ],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH21",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        205,
+        214
+      ],
+      "date_strings": [
+        "koniec marca 2024 — noc około 3:00 i poranek; dokładny dzień niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH22",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        215,
+        225
+      ],
+      "date_strings": [
+        "koniec marca 2024 — przed Wielkanocą; dokładny dzień zakupów i odbioru ze szkoły niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH23",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        226,
+        237
+      ],
+      "date_strings": [
+        "30 marca 2024 — Wielka Sobota"
+      ],
+      "exact_dates": [
+        "2024-03-30"
+      ],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH24",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        238,
+        248
+      ],
+      "date_strings": [
+        "31 marca 2024 — noc wielkanocna",
+        "środa po 31 marca 2024 — planowana mediacja; w tym rozdziale nie podano daty dziennej",
+        "1 kwietnia 2024 — Dawid zapowiada przyjazd następnego dnia; dokładna godzina nieustalona"
+      ],
+      "exact_dates": [
+        "2024-03-31",
+        "2024-04-01"
+      ],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH25",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        249,
+        259
+      ],
+      "date_strings": [
+        "1 kwietnia 2024 — Prima aprilis",
+        "środa po 1 kwietnia 2024 — planowana mediacja; dokładna data nie jest podana w samym rozdziale"
+      ],
+      "exact_dates": [
+        "2024-04-01"
+      ],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH26",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        260,
+        271
+      ],
+      "date_strings": [
+        "2 kwietnia 2024 — dzień przygotowań do mediacji zaplanowanej na następny dzień",
+        "3 kwietnia 2024 — planowana mediacja; data wynika z chronologii rozdziałów 27–28"
+      ],
+      "exact_dates": [
+        "2024-04-02",
+        "2024-04-03"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-04-03-MEDIATION"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "WER-CH27",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        272,
+        282
+      ],
+      "date_strings": [
+        "3 kwietnia 2024 — środa, dzień zaplanowanej mediacji; narratorka potwierdza w rozdziale, że się nie stawiła"
+      ],
+      "exact_dates": [
+        "2024-04-03"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-04-03-MEDIATION"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "WER-CH28",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        283,
+        292
+      ],
+      "date_strings": [
+        "3 kwietnia 2024 — środa, wieczór po planowanej mediacji"
+      ],
+      "exact_dates": [
+        "2024-04-03"
+      ],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH29",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        293,
+        303
+      ],
+      "date_strings": [
+        "5 kwietnia 2024 — piątek, wynoszenie rzeczy z mieszkania przy Konopnickiej"
+      ],
+      "exact_dates": [
+        "2024-04-05"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-04-05-MOVING-AND-ALTERCATION"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "WER-CH30",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        304,
+        314
+      ],
+      "date_strings": [
+        "5 kwietnia 2024 — wieczór, powrót Weroniki do hostelu po wyniesieniu rzeczy",
+        "pierwsze dni po 5 kwietnia 2024 — porządkowanie notatek i rozmowy o przewiezionych kartonach; dokładne daty niepodane"
+      ],
+      "exact_dates": [
+        "2024-04-05"
+      ],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH31",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        315,
+        325
+      ],
+      "date_strings": [
+        "kwiecień 2024 — pięć dni po zajściu z 5 kwietnia; dokładna data dzienna niepodana"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH32",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        326,
+        337
+      ],
+      "date_strings": [
+        "połowa kwietnia 2024 — dzień rozmowy w pomocy społecznej, dokładna data niepodana"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH33",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        338,
+        348
+      ],
+      "date_strings": [
+        "kwiecień 2024 — przygotowania urodzinowe",
+        "2 maja 2024 — czterdzieste urodziny Weroniki, data przyszła wobec głównej akcji rozdziału"
+      ],
+      "exact_dates": [
+        "2024-05-02"
+      ],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH34",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        349,
+        359
+      ],
+      "date_strings": [
+        "kwiecień 2024 — dzień wizyty w warsztacie i powrotu do hostelu; dokładna data niepodana"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH35",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        360,
+        372
+      ],
+      "date_strings": [
+        "30 kwietnia 2024 — pierwsze zauważenie plakatu przy przystanku",
+        "1 maja 2024 — otrzymanie zdjęcia plakatu i rozmowa o jego dacie",
+        "2 maja 2024 — czterdzieste urodziny Weroniki i zapowiedziana data projektu/wystawy"
+      ],
+      "exact_dates": [
+        "2024-04-30",
+        "2024-05-01",
+        "2024-05-02"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-05-02-PROJECT-W-VERNISSAGE"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "WER-CH36",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        373,
+        385
+      ],
+      "date_strings": [
+        "2 maja 2024 — czterdzieste urodziny Weroniki i dzień wernisażu"
+      ],
+      "exact_dates": [
+        "2024-05-02"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-05-02-PROJECT-W-VERNISSAGE"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "WER-CH37",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        386,
+        398
+      ],
+      "date_strings": [
+        "maj 2024 — kilka dni po wernisażu; dokładna data postanowienia nie została podana w rozdziale"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [
+        "EVT-2024-05-JEEP-POSSESSION-ORDER"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "WER-CH38",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        399,
+        412
+      ],
+      "date_strings": [
+        "maj 2024 — dokładna data niepodana"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH39",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        413,
+        425
+      ],
+      "date_strings": [
+        "maj 2024 — dokładna data niepodana"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH40",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        426,
+        439
+      ],
+      "date_strings": [
+        "koniec maja 2024"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH41",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        440,
+        456
+      ],
+      "date_strings": [
+        "4 czerwca 2024 — szkolny Dzień Dziecka w Cieszynie"
+      ],
+      "exact_dates": [
+        "2024-06-04"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-06-04-SCHOOL-DAY-GIFT"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "WER-CH42",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        457,
+        469
+      ],
+      "date_strings": [
+        "5 czerwca 2024 — dzień po szkolnym Dniu Dziecka"
+      ],
+      "exact_dates": [
+        "2024-06-05"
+      ],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH43",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        470,
+        480
+      ],
+      "date_strings": [
+        "czerwiec 2024 — rozprawa w sądzie rodzinnym; dokładna data niepodana"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [
+        "EVT-2024-06-FAMILY-COURT-AND-ALIMONY"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "WER-CH44",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        481,
+        493
+      ],
+      "date_strings": [
+        "czerwiec 2024 — kilka godzin po rozprawie rodzinnej; dokładna data niepodana"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [
+        "EVT-2024-06-FAMILY-COURT-AND-ALIMONY"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "WER-CH45",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        494,
+        502
+      ],
+      "date_strings": [
+        "lipiec 2024 — dokładna data niepodana"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH46",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        503,
+        514
+      ],
+      "date_strings": [
+        "lipiec 2024 — obiad w restauracji; następnego dnia scena z opaską; dokładne daty niepodane"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH47",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        515,
+        526
+      ],
+      "date_strings": [
+        "lato 2024 — dokładna data niepodana"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH48",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        527,
+        534
+      ],
+      "date_strings": [
+        "lato 2024 — pierwsze spotkanie dorosłych i późniejsza noc w mieszkaniu Dawida; dokładne daty niepodane"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH49",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        535,
+        540
+      ],
+      "date_strings": [
+        "30 lipca 2024 — data wskazana w nagłówku rozdziału"
+      ],
+      "exact_dates": [
+        "2024-07-30"
+      ],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH50",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        541,
+        546
+      ],
+      "date_strings": [
+        "wrzesień 2024 — dokładny dzień protestu i rozmowy przy szkole niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH51",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        547,
+        552
+      ],
+      "date_strings": [
+        "jesień 2024 — dzień emisji wywiadu i następny dzień; dokładne daty niepodane"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH52",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        553,
+        559
+      ],
+      "date_strings": [
+        "jesień 2024 — dokładny dzień niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH53",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        560,
+        566
+      ],
+      "date_strings": [
+        "jesień 2024 — spotkanie Weroniki i Andrzeja na korytarzu sądu w Cieszynie; dokładny dzień niepodany",
+        "późniejsza sobota jesienią 2024 — telefon Weroniki do Andrzeja; dokładna data niepodana",
+        "20 grudnia 2024 — rozprawa w sądzie w Bielsku-Białej"
+      ],
+      "exact_dates": [
+        "2024-12-20"
+      ],
+      "linked_event_ids": [
+        "EVT-2024-12-20-DIVORCE-HEARING"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "WER-CH54",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        567,
+        573
+      ],
+      "date_strings": [
+        "styczeń 2025 — dokładny dzień niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH55",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        574,
+        579
+      ],
+      "date_strings": [
+        "luty 2025 — dokładny dzień publikacji i otrzymania linku niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH56",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        580,
+        585
+      ],
+      "date_strings": [
+        "maj 2025 — gala „Człowieka Roku 2024”; dokładny dzień niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [
+        "EVT-2025-05-GALA-SPEECH"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "WER-CH57",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        586,
+        592
+      ],
+      "date_strings": [
+        "czerwiec 2025 — przed kolejnym posiedzeniem; dokładny dzień niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH58",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        593,
+        599
+      ],
+      "date_strings": [
+        "czerwiec 2025 — posiedzenie dotyczące zakazu zbliżania i kontaktowania; dokładny dzień niepodany",
+        "19 marca 2024 — data zdarzenia przywołana w oświadczeniu anonimowego świadka"
+      ],
+      "exact_dates": [
+        "2024-03-19"
+      ],
+      "linked_event_ids": [
+        "EVT-2025-06-COURT-RESTRICTION-HEARING"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "WER-CH59",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        600,
+        606
+      ],
+      "date_strings": [
+        "19 czerwca 2025 — Boże Ciało; rozstrzygnięcie o zakazie zbliżania zapadło według narracji dwa dni wcześniej"
+      ],
+      "exact_dates": [
+        "2025-06-19"
+      ],
+      "linked_event_ids": [
+        "EVT-2025-06-19-CORPUS-ICECREAM-ENCOUNTER"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "WER-CH60",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        607,
+        629
+      ],
+      "date_strings": [
+        "lipiec 2025 — posiedzenie dotyczące Jeepa; dokładny dzień niepodany",
+        "maj 2024 — wcześniejsze postanowienie o przywróceniu Andrzejowi posiadania Jeepa"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [
+        "EVT-2025-07-JEEP-POSSESSION-HEARING"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "WER-CH61",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        630,
+        634
+      ],
+      "date_strings": [
+        "lato 2025 — noc w mieszkaniu Dawida; godziny 2:47 i 4:06 wskazane w narracji, dokładna data niepodana"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH62",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        635,
+        641
+      ],
+      "date_strings": [
+        "koniec czerwca 2025 — zakończenie roku szkolnego; dokładny dzień niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [
+        "EVT-2025-06-END-OF-SCHOOL-YEAR"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "WER-CH63",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        642,
+        647
+      ],
+      "date_strings": [
+        "jesień 2025 — przygotowania do opiniowania w OZSS",
+        "następny poranek — wyjście Weroniki z Zuzią na badanie; dokładny dzień niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH64",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        648,
+        654
+      ],
+      "date_strings": [
+        "7 lipca 2025 — ósme urodziny Zuzi",
+        "lipiec 2025 — kilka dni po urodzinach telefon Marcina; dokładny dzień niepodany"
+      ],
+      "exact_dates": [
+        "2025-07-07"
+      ],
+      "linked_event_ids": [
+        "EVT-2025-07-BIRTHDAY-GIFT-ATTEMPT"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "WER-CH65",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        655,
+        660
+      ],
+      "date_strings": [
+        "październik 2025 — dzień badania w OZSS; dokładny dzień niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [
+        "EVT-2025-10-OZSS-SESSION"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "WER-CH66",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        661,
+        668
+      ],
+      "date_strings": [
+        "październik 2025 — bezpośrednio po osobnej rozmowie Zuzi ze specjalistką OZSS; dokładny dzień niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH67",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        669,
+        674
+      ],
+      "date_strings": [
+        "październik 2025 — udostępnienie i lektura opinii OZSS; dokładny dzień niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [
+        "EVT-2025-10-OZSS-OPINION"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "WER-CH68",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        675,
+        681
+      ],
+      "date_strings": [
+        "październik 2025 — wiadomość o rozstrzygnięciu Sądu Apelacyjnego; dokładny dzień niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [
+        "EVT-2025-10-APPEAL-ORDER"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
+    },
+    {
+      "chapter_id": "WER-CH69",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        682,
+        687
+      ],
+      "date_strings": [
+        "jesień 2025 — spacer w parku i późniejsze sceny w mieszkaniu; dokładny dzień niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    },
+    {
+      "chapter_id": "WER-CH70",
+      "campaign_id": "weronika",
+      "pdf_pages": [
+        688,
+        695
+      ],
+      "date_strings": [
+        "listopad 2025 — dokładny dzień niepodany"
+      ],
+      "exact_dates": [],
+      "linked_event_ids": [],
+      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+    }
+  ],
+  "exact_date_overlap_candidates": [
+    {
+      "candidate_id": "CAND-AND-CH06-WER-CH06",
+      "date_matches": [
+        "2024-02-20"
+      ],
+      "source_chapters": [
+        "AND-CH06",
+        "WER-CH06"
+      ],
+      "status": "LINKED_TO_EXISTING_EVENT; REVIEWED",
+      "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach."
+    },
+    {
+      "candidate_id": "CAND-AND-CH06-WER-CH09",
+      "date_matches": [
+        "2024-02-20"
+      ],
+      "source_chapters": [
+        "AND-CH06",
+        "WER-CH09"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH07-WER-CH07",
+      "date_matches": [
+        "2024-02-24"
+      ],
+      "source_chapters": [
+        "AND-CH07",
+        "WER-CH07"
+      ],
+      "status": "LINKED_TO_EXISTING_EVENT; REVIEWED",
+      "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach."
+    },
+    {
+      "candidate_id": "CAND-AND-CH07-WER-CH09",
+      "date_matches": [
+        "2024-02-24"
+      ],
+      "source_chapters": [
+        "AND-CH07",
+        "WER-CH09"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH09-WER-CH09",
+      "date_matches": [
+        "2024-02-25"
+      ],
+      "source_chapters": [
+        "AND-CH09",
+        "WER-CH09"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH09-WER-CH10",
+      "date_matches": [
+        "2024-02-25"
+      ],
+      "source_chapters": [
+        "AND-CH09",
+        "WER-CH10"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH10-WER-CH09",
+      "date_matches": [
+        "2024-02-26"
+      ],
+      "source_chapters": [
+        "AND-CH10",
+        "WER-CH09"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH10-WER-CH10",
+      "date_matches": [
+        "2024-02-26",
+        "2024-02-29"
+      ],
+      "source_chapters": [
+        "AND-CH10",
+        "WER-CH10"
+      ],
+      "status": "LINKED_TO_EXISTING_EVENT; REVIEWED",
+      "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach."
+    },
+    {
+      "candidate_id": "CAND-AND-CH12-WER-CH12",
+      "date_matches": [
+        "2024-03-03"
+      ],
+      "source_chapters": [
+        "AND-CH12",
+        "WER-CH12"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH12-WER-CH13",
+      "date_matches": [
+        "2024-03-03"
+      ],
+      "source_chapters": [
+        "AND-CH12",
+        "WER-CH13"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH13-WER-CH12",
+      "date_matches": [
+        "2024-03-03"
+      ],
+      "source_chapters": [
+        "AND-CH13",
+        "WER-CH12"
+      ],
+      "status": "LINKED_TO_EXISTING_EVENT; REVIEWED",
+      "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach."
+    },
+    {
+      "candidate_id": "CAND-AND-CH13-WER-CH13",
+      "date_matches": [
+        "2024-03-03"
+      ],
+      "source_chapters": [
+        "AND-CH13",
+        "WER-CH13"
+      ],
+      "status": "LINKED_TO_EXISTING_EVENT; REVIEWED",
+      "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach."
+    },
+    {
+      "candidate_id": "CAND-AND-CH14-WER-CH12",
+      "date_matches": [
+        "2024-03-03"
+      ],
+      "source_chapters": [
+        "AND-CH14",
+        "WER-CH12"
+      ],
+      "status": "LINKED_TO_EXISTING_EVENT; REVIEWED",
+      "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach."
+    },
+    {
+      "candidate_id": "CAND-AND-CH14-WER-CH13",
+      "date_matches": [
+        "2024-03-03"
+      ],
+      "source_chapters": [
+        "AND-CH14",
+        "WER-CH13"
+      ],
+      "status": "LINKED_TO_EXISTING_EVENT; REVIEWED",
+      "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach."
+    },
+    {
+      "candidate_id": "CAND-AND-CH15-WER-CH14",
+      "date_matches": [
+        "2024-03-04"
+      ],
+      "source_chapters": [
+        "AND-CH15",
+        "WER-CH14"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH15-WER-CH15",
+      "date_matches": [
+        "2024-03-04"
+      ],
+      "source_chapters": [
+        "AND-CH15",
+        "WER-CH15"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH18-WER-CH18",
+      "date_matches": [
+        "2024-03-21"
+      ],
+      "source_chapters": [
+        "AND-CH18",
+        "WER-CH18"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH20-WER-CH20",
+      "date_matches": [
+        "2024-03-27"
+      ],
+      "source_chapters": [
+        "AND-CH20",
+        "WER-CH20"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH25-WER-CH24",
+      "date_matches": [
+        "2024-04-01"
+      ],
+      "source_chapters": [
+        "AND-CH25",
+        "WER-CH24"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH25-WER-CH25",
+      "date_matches": [
+        "2024-04-01"
+      ],
+      "source_chapters": [
+        "AND-CH25",
+        "WER-CH25"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH26-WER-CH24",
+      "date_matches": [
+        "2024-04-01"
+      ],
+      "source_chapters": [
+        "AND-CH26",
+        "WER-CH24"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH26-WER-CH25",
+      "date_matches": [
+        "2024-04-01"
+      ],
+      "source_chapters": [
+        "AND-CH26",
+        "WER-CH25"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH27-WER-CH26",
+      "date_matches": [
+        "2024-04-03"
+      ],
+      "source_chapters": [
+        "AND-CH27",
+        "WER-CH26"
+      ],
+      "status": "LINKED_TO_EXISTING_EVENT; REVIEWED",
+      "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach."
+    },
+    {
+      "candidate_id": "CAND-AND-CH27-WER-CH27",
+      "date_matches": [
+        "2024-04-03"
+      ],
+      "source_chapters": [
+        "AND-CH27",
+        "WER-CH27"
+      ],
+      "status": "LINKED_TO_EXISTING_EVENT; REVIEWED",
+      "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach."
+    },
+    {
+      "candidate_id": "CAND-AND-CH27-WER-CH28",
+      "date_matches": [
+        "2024-04-03"
+      ],
+      "source_chapters": [
+        "AND-CH27",
+        "WER-CH28"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH28-WER-CH26",
+      "date_matches": [
+        "2024-04-03"
+      ],
+      "source_chapters": [
+        "AND-CH28",
+        "WER-CH26"
+      ],
+      "status": "LINKED_TO_EXISTING_EVENT; REVIEWED",
+      "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach."
+    },
+    {
+      "candidate_id": "CAND-AND-CH28-WER-CH27",
+      "date_matches": [
+        "2024-04-03"
+      ],
+      "source_chapters": [
+        "AND-CH28",
+        "WER-CH27"
+      ],
+      "status": "LINKED_TO_EXISTING_EVENT; REVIEWED",
+      "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach."
+    },
+    {
+      "candidate_id": "CAND-AND-CH28-WER-CH28",
+      "date_matches": [
+        "2024-04-03"
+      ],
+      "source_chapters": [
+        "AND-CH28",
+        "WER-CH28"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH29-WER-CH29",
+      "date_matches": [
+        "2024-04-05"
+      ],
+      "source_chapters": [
+        "AND-CH29",
+        "WER-CH29"
+      ],
+      "status": "LINKED_TO_EXISTING_EVENT; REVIEWED",
+      "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach."
+    },
+    {
+      "candidate_id": "CAND-AND-CH29-WER-CH30",
+      "date_matches": [
+        "2024-04-05"
+      ],
+      "source_chapters": [
+        "AND-CH29",
+        "WER-CH30"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH30-WER-CH29",
+      "date_matches": [
+        "2024-04-05"
+      ],
+      "source_chapters": [
+        "AND-CH30",
+        "WER-CH29"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH30-WER-CH30",
+      "date_matches": [
+        "2024-04-05"
+      ],
+      "source_chapters": [
+        "AND-CH30",
+        "WER-CH30"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH31-WER-CH29",
+      "date_matches": [
+        "2024-04-05"
+      ],
+      "source_chapters": [
+        "AND-CH31",
+        "WER-CH29"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH31-WER-CH30",
+      "date_matches": [
+        "2024-04-05"
+      ],
+      "source_chapters": [
+        "AND-CH31",
+        "WER-CH30"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH33-WER-CH33",
+      "date_matches": [
+        "2024-05-02"
+      ],
+      "source_chapters": [
+        "AND-CH33",
+        "WER-CH33"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH33-WER-CH35",
+      "date_matches": [
+        "2024-05-02"
+      ],
+      "source_chapters": [
+        "AND-CH33",
+        "WER-CH35"
+      ],
+      "status": "LINKED_TO_EXISTING_EVENT; REVIEWED",
+      "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach."
+    },
+    {
+      "candidate_id": "CAND-AND-CH33-WER-CH36",
+      "date_matches": [
+        "2024-05-02"
+      ],
+      "source_chapters": [
+        "AND-CH33",
+        "WER-CH36"
+      ],
+      "status": "LINKED_TO_EXISTING_EVENT; REVIEWED",
+      "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach."
+    },
+    {
+      "candidate_id": "CAND-AND-CH34-WER-CH33",
+      "date_matches": [
+        "2024-05-02"
+      ],
+      "source_chapters": [
+        "AND-CH34",
+        "WER-CH33"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH34-WER-CH35",
+      "date_matches": [
+        "2024-05-02"
+      ],
+      "source_chapters": [
+        "AND-CH34",
+        "WER-CH35"
+      ],
+      "status": "LINKED_TO_EXISTING_EVENT; REVIEWED",
+      "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach."
+    },
+    {
+      "candidate_id": "CAND-AND-CH34-WER-CH36",
+      "date_matches": [
+        "2024-05-02"
+      ],
+      "source_chapters": [
+        "AND-CH34",
+        "WER-CH36"
+      ],
+      "status": "LINKED_TO_EXISTING_EVENT; REVIEWED",
+      "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach."
+    },
+    {
+      "candidate_id": "CAND-AND-CH35-WER-CH35",
+      "date_matches": [
+        "2024-04-30",
+        "2024-05-01"
+      ],
+      "source_chapters": [
+        "AND-CH35",
+        "WER-CH35"
+      ],
+      "status": "LINKED_TO_EXISTING_EVENT; REVIEWED",
+      "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach."
+    },
+    {
+      "candidate_id": "CAND-AND-CH36-WER-CH33",
+      "date_matches": [
+        "2024-05-02"
+      ],
+      "source_chapters": [
+        "AND-CH36",
+        "WER-CH33"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH36-WER-CH35",
+      "date_matches": [
+        "2024-05-02"
+      ],
+      "source_chapters": [
+        "AND-CH36",
+        "WER-CH35"
+      ],
+      "status": "LINKED_TO_EXISTING_EVENT; REVIEWED",
+      "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach."
+    },
+    {
+      "candidate_id": "CAND-AND-CH36-WER-CH36",
+      "date_matches": [
+        "2024-05-02"
+      ],
+      "source_chapters": [
+        "AND-CH36",
+        "WER-CH36"
+      ],
+      "status": "LINKED_TO_EXISTING_EVENT; REVIEWED",
+      "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach."
+    },
+    {
+      "candidate_id": "CAND-AND-CH41-WER-CH41",
+      "date_matches": [
+        "2024-06-04"
+      ],
+      "source_chapters": [
+        "AND-CH41",
+        "WER-CH41"
+      ],
+      "status": "LINKED_TO_EXISTING_EVENT; REVIEWED",
+      "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach."
+    },
+    {
+      "candidate_id": "CAND-AND-CH42-WER-CH41",
+      "date_matches": [
+        "2024-06-04"
+      ],
+      "source_chapters": [
+        "AND-CH42",
+        "WER-CH41"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH42-WER-CH42",
+      "date_matches": [
+        "2024-06-05"
+      ],
+      "source_chapters": [
+        "AND-CH42",
+        "WER-CH42"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH49-WER-CH49",
+      "date_matches": [
+        "2024-07-30"
+      ],
+      "source_chapters": [
+        "AND-CH49",
+        "WER-CH49"
+      ],
+      "status": "UNVERIFIED_DATE_OVERLAP_CANDIDATE",
+      "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared."
+    },
+    {
+      "candidate_id": "CAND-AND-CH53-WER-CH53",
+      "date_matches": [
+        "2024-12-20"
+      ],
+      "source_chapters": [
+        "AND-CH53",
+        "WER-CH53"
+      ],
+      "status": "LINKED_TO_EXISTING_EVENT; REVIEWED",
+      "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach."
+    },
+    {
+      "candidate_id": "CAND-AND-CH58-WER-CH58",
+      "date_matches": [
+        "2024-03-19"
+      ],
+      "source_chapters": [
+        "AND-CH58",
+        "WER-CH58"
+      ],
+      "status": "LINKED_TO_EXISTING_EVENT; REVIEWED",
+      "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach."
+    },
+    {
+      "candidate_id": "CAND-AND-CH59-WER-CH59",
+      "date_matches": [
+        "2025-06-19"
+      ],
+      "source_chapters": [
+        "AND-CH59",
+        "WER-CH59"
+      ],
+      "status": "LINKED_TO_EXISTING_EVENT; REVIEWED",
+      "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach."
+    }
+  ]
+}
