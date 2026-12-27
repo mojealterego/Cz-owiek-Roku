@@ -2498,8 +2498,8 @@
       ],
       "status": "LINKED_TO_REGISTERED_EVENT",
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach.",
-      "linked_event_id": "EVT-2024-03-03-ZUZIA-RECORDING",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano osobne perspektywy i ograniczenia wiedzy."
+      "linked_event_id": "EVT-2024-03-03-RETURN-FROM-ZORY-AND-PACKING",
+      "resolution_note": "Oba rozdziały opisują wspólny powrót z Żor i zastanie pakowania; dodatkowy rekord EVT-2024-03-03-ZUZIA-RECORDING rejestruje późniejszą scenę nagrania Zuzi."
     },
     {
       "candidate_id": "CAND-AND-CH14-WER-CH12",
