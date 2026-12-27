@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "The Better Narative",
   "task_id": "SRC-002",
-  "status": "PARTIAL",
+  "status": "COMPLETE",
   "campaign_totals": {
     "andrzej": 70,
     "weronika": 70,
@@ -13,7 +13,7 @@
     "source_index_records": 143,
     "source_index_note": "The 143 source-index records consist of 70 Andrzej chapters and 70 Weronika main chapters plus the three source chapters of Weronika's Act Łaski. Act Łaski chapters WER-CH71–73 are post-completion bonus content in the game. Andrzej receives three separate game-original post-completion bonus slots."
   },
-  "source_policy": "Only facts supported by the two author-confirmed canonical PDFs are populated. Null/empty metadata is explicitly unextracted, not an assertion that the source contains no such information. No chapter prose is copied.",
+  "source_policy": "Only facts supported by the two author-confirmed canonical PDFs are populated. Null or empty metadata without a corresponding extraction status is unextracted, not proof that the source contains no such information. Where evidence.date_status explicitly records NO_EXPLICIT_DATE_FOUND_IN_REVIEWED_CHAPTER, the date field was checked and no explicit event date was found. No chapter prose is copied.",
   "field_policy": {
     "title": "null means no separate chapter title has been identified; each source presents numbered chapters with opening epigraphs",
     "summary": "must be written after reading the complete chapter range",
@@ -3181,7 +3181,8 @@
           21,
           31
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Rola żony laureata",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -3235,7 +3236,8 @@
           32,
           43
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Zainteresowanie, które zaczyna się od pretekstu",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -3284,7 +3286,8 @@
           44,
           52
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Fałszywa awaria jako alibi",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -3334,7 +3337,8 @@
           53,
           60
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Łyżwy i nieodebrane połączenia",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -3383,7 +3387,8 @@
           61,
           70
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Stół z czterema nakryciami",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -3432,7 +3437,8 @@
           71,
           77
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Publiczne odsunięcie Andrzeja",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -3481,7 +3487,8 @@
           78,
           85
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Wizyta rodziców Andrzeja",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -3532,7 +3539,8 @@
           86,
           92
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Podział łóżek i miejsca w domu",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -3595,7 +3603,8 @@
           93,
           99
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Telefon Andrzej–Dawid i spór o wersję wydarzeń",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -3648,7 +3657,8 @@
           100,
           105
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Wiadomości Ewy i zawiadomienie na policji",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -3696,7 +3706,8 @@
           106,
           112
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Segregowanie rzeczy i rozmowa o przyszłości Zuzi",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -3745,7 +3756,8 @@
           113,
           118
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Pakowanie, kartony i nagranie Zuzi",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -3793,7 +3805,8 @@
           119,
           128
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Nagranie dziecka: prośba o koniec kłótni",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -3843,7 +3856,8 @@
           129,
           143
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Nocna kłótnia i interwencja służb",
       "act_transition_pages_pdf": [
@@ -3897,7 +3911,8 @@
           145,
           154
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Wyprowadzka do hostelu i odebranie pozostałych rzeczy",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -3948,7 +3963,8 @@
           155,
           164
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Odmowa rozmowy Zuzi z ojcem i blokada numeru Renaty",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -4000,7 +4016,8 @@
           165,
           173
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Spotkanie Zuzi z dziadkami pod kościołem",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -4049,7 +4066,8 @@
           174,
           183
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Spotkanie z Andrzejem i awantura Dawida w Domu Narodowym",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -4099,7 +4117,8 @@
           184,
           193
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Czapka Pikachu i odmowa przywitania z ojcem",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -4149,7 +4168,8 @@
           194,
           204
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Formularze hostelu, wizyta u Dawida i rysunek trzech postaci",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -4198,7 +4218,8 @@
           205,
           214
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Nocne odczytanie rysunku Zuzi",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -4253,7 +4274,8 @@
           215,
           225
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Wielkanocny zając dla Izy i prośba Zuzi o telefon do taty",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -4302,7 +4324,8 @@
           226,
           237
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Wielkanocna paczka Andrzeja i ulubiony czekoladowy zajączek",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -4353,7 +4376,8 @@
           238,
           248
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Nocna lista spraw, pytania o ojca i zaplanowana nieobecność na mediacji",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -4403,7 +4427,8 @@
           249,
           259
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Prima aprilis, odmowa telefonu do ojca i rysunek trzech postaci",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -4456,7 +4481,8 @@
           260,
           271
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Przygotowanie dokumentów i odmowa mediacji",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -4507,7 +4533,8 @@
           272,
           282
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Nieobecność na mediacji 3 kwietnia",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -4557,7 +4584,8 @@
           283,
           292
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Pytanie o chorą Renatę i rysunek, którego Weronika nie wysyła",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -4608,7 +4636,8 @@
           293,
           303
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Wynoszenie rzeczy z Konopnickiej i konflikt przy kopercie",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -4661,7 +4690,8 @@
           304,
           314
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Powrót do hostelu, pytania Zuzi i spis wyniesionych rzeczy",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -4712,7 +4742,8 @@
           315,
           325
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Oglądanie i przekazanie nagrania z Konopnickiej",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -4764,7 +4795,8 @@
           326,
           337
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Rozmowa w pomocy społecznej i rysunek dwóch domów",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -4816,7 +4848,8 @@
           338,
           348
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Czterdzieste urodziny i czerwone papierowe serce",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -4866,7 +4899,8 @@
           349,
           359
         ],
-        "page_boundaries_verified_against_body": true
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Wizyta w warsztacie i pytanie „który tata?”",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -4921,7 +4955,8 @@
           372
         ],
         "page_boundaries_verified_against_body": true,
-        "location_scope_note": "Warsztat Dawida nie został uznany za miejsce sceny w tym rozdziale: rozmowa odbywa się telefonicznie, a dostarczenie pizzy jest opisane przy hostelu."
+        "location_scope_note": "Warsztat Dawida nie został uznany za miejsce sceny w tym rozdziale: rozmowa odbywa się telefonicznie, a dostarczenie pizzy jest opisane przy hostelu.",
+        "date_status": "DATE_OR_DATE_CONTEXT_EXTRACTED_FROM_SOURCE"
       },
       "opening_marker": "Plakat „PROJEKT W.” i data 2 maja",
       "content_role": "MAIN_CAMPAIGN_CHAPTER"
@@ -7087,5 +7122,6 @@
     "playable_total": 146,
     "source_index_total": 143,
     "rule": "Bonus chapters are not part of the 70-chapter main campaign sequence. Weronika's source chapters 71–73 (Akt Łaski) map to her three post-game bonus slots. Andrzej's three post-game bonus slots are game-original and must not be fabricated as book-source chapters."
-  }
+  },
+  "completion_note": "SRC-002 acceptance criteria satisfied: all 140 main chapters have complete source-backed summaries, character/date/location extraction state, verified PDF boundaries, and review status; six post-game bonus slots have separate IDs, campaign-specific unlock conditions, and source statuses. WER-CH71–73 map to WER-BONUS-01–03. Bonus adaptation and production remain NOT_STARTED and are not represented as complete."
 }
