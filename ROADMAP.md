@@ -1,6 +1,6 @@
 # THE BETTER NARATIVE — MASTER ROADMAP
 
-**Wersja:** 2.1  
+**Wersja:** 2.2  
 **Data bazowa:** 2026-12-25  
 **Repozytorium:** mojealterego/Cz-owiek-Roku  
 **Gałąź wykonawcza:** main — jedyna dozwolona  
@@ -702,3 +702,4 @@ P02 pozostaje zablokowane. P01 trwa do ukończenia SRC-003…SRC-008 oraz spełn
 | 1.9 | Uporządkowanie historii roadmapy bez duplikatów wersji i wskazanie kanonicznego rekordu powrotu dla pary AND-CH13/WER-CH13 |
 | 2.0 | Dodanie dwóch scen z marca 2024: rekolekcje i spotkanie dziadków (relacja Andrzeja z drugiej ręki) oraz szkolny odbiór Zuzi z asymetryczną wiedzą obojga narratorów; pokrycie 81/140 |
 | 2.1 | Naprawa budowania tabeli historii: usunięto powtórzony rekord 1.0; walidacja unikalności wersji po ponownym odczycie |
+| 2.2 | Dodanie wspólnej sceny podziału miejsc do spania w mieszkaniu przy Konopnickiej (AND-CH08/WER-CH08); pokrycie 83/140 |
