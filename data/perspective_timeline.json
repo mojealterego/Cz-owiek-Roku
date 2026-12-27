@@ -18,7 +18,7 @@
   },
   "scope": {
     "main_chapter_count": 140,
-    "events_registered": 33,
+    "events_registered": 34,
     "completion_claimed": false,
     "note": "SRC-003 nadal IN_PROGRESS. Oś czasu obejmuje potwierdzone sceny wspólne oraz jawnie rozdzielone zdarzenia równoległe; pokrycie wszystkich wydarzeń 140 rozdziałów nadal wymaga przeglądu."
   },
@@ -160,9 +160,10 @@
         {
           "campaign_id": "weronika",
           "source_chapters": [
-            "WER-CH06"
+            "WER-CH06",
+            "WER-CH09"
           ],
-          "account_mode": "FIRST_PERSON_PRESENCE",
+          "account_mode": "FIRST_PERSON_PRESENCE; ADDITIONAL_REFERENCE",
           "summary": "Weronika opisuje, jak Dawid siada obok niej i obejmuje ją na oczach Andrzeja; po konfrontacji każe mężowi wrócić do domu. Widzi również reakcję Zuzi i późniejszą pochwałę Dawida.",
           "limitations": [
             "Komentarze o intencjach Andrzeja i Dawida są ocenami narratorki."
@@ -210,6 +211,20 @@
           "account_mode": "FIRST_PERSON_PRESENCE",
           "account_summary": "Weronika uczestniczy w scenie i opisuje zachowanie wszystkich obecnych.",
           "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH09",
+          "source_pdf_pages": [
+            93,
+            99
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "RETROSPECTIVE_REFERENCE_ONLY",
+          "account_summary": "WER-CH09 wraca do konfrontacji z 20 lutego i umieszcza ją w szerszym ciągu napięć; nie jest to nowa obserwacja sceny Kiddy Parku.",
+          "limitations": [
+            "Rozdział retrospektywny; szczegóły sceny pozostają przypisane WER-CH06."
+          ]
         }
       ]
     },
@@ -241,9 +256,10 @@
         {
           "campaign_id": "weronika",
           "source_chapters": [
-            "WER-CH07"
+            "WER-CH07",
+            "WER-CH09"
           ],
-          "account_mode": "FIRST_PERSON_PRESENCE",
+          "account_mode": "FIRST_PERSON_PRESENCE; ADDITIONAL_REFERENCE",
           "summary": "Weronika opisuje przyjazd Wiesława, Renaty i Marka, radość Zuzi na widok dziadków, rysunek rodzinny oglądany przez Renatę oraz późniejszy nocleg Renaty i Marka.",
           "limitations": [
             "Opis jest subiektywną relacją Weroniki o przebiegu wizyty."
@@ -290,6 +306,20 @@
           "account_mode": "FIRST_PERSON_PRESENCE",
           "account_summary": "Weronika opisuje tę samą wizytę z mieszkania rodzinnego.",
           "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH09",
+          "source_pdf_pages": [
+            93,
+            99
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "RETROSPECTIVE_REFERENCE_ONLY",
+          "account_summary": "WER-CH09 odwołuje się do wcześniejszej wizyty rodziców Andrzeja i obecności chorej Renaty; szczegóły pierwotnej sceny są w WER-CH07.",
+          "limitations": [
+            "To wzmianka retrospektywna, nie nowa obserwacja."
+          ]
         }
       ]
     },
@@ -499,9 +529,10 @@
         {
           "campaign_id": "weronika",
           "source_chapters": [
-            "WER-CH10"
+            "WER-CH10",
+            "WER-CH09"
           ],
-          "account_mode": "FIRST_PERSON_PRESENCE",
+          "account_mode": "FIRST_PERSON_PRESENCE; ADDITIONAL_REFERENCE",
           "summary": "Weronika opisuje spotkanie z Andrzejem i Moniką, zaskoczenie informacjami o SMS-ach Ewy i swoje poczucie upokorzenia.",
           "limitations": [
             "Weronika sama zaznacza, że nie wie, czy wszystkie informacje przekazane przez Monikę są prawdziwe."
@@ -548,6 +579,20 @@
           "account_mode": "FIRST_PERSON_PRESENCE_WITH_THIRD_PARTY_REPORT",
           "account_summary": "Weronika uczestniczy w rozmowie i wyraźnie zaznacza niepewność co do przekazanych informacji.",
           "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH09",
+          "source_pdf_pages": [
+            93,
+            99
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "PRE_EVENT_PLAN_REFERENCE",
+          "account_summary": "WER-CH09 opisuje ustalenie spotkania z Moniką i Andrzejem na następny dzień; właściwe spotkanie jest opisane w WER-CH10.",
+          "limitations": [
+            "Rozdział planuje spotkanie, nie przedstawia jego przebiegu."
+          ]
         }
       ]
     },
@@ -902,6 +947,94 @@
           "source_status": "canonical text edition confirmed by author",
           "account_mode": "FIRST_PERSON_AT_HOME_DURING_ABSENCE",
           "account_summary": "Weronika opisuje wyjście ojca z córką i własne pakowanie.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2024-03-03-RETURN-FROM-ZORY-AND-PACKING",
+      "date": {
+        "value": "2024-03-03",
+        "precision": "DAY",
+        "exact_day": "STATED_IN_BOTH_CAMPAIGNS"
+      },
+      "location": {
+        "name": "Cieszyn — mieszkanie przy ul. Konopnickiej, salon i przedpokój; powrót z Żor",
+        "precision": "STREET_AND_CITY"
+      },
+      "classification": "SHARED_SCENE_WITH_CHILD_PRESENT",
+      "source_alignment": "BOTH NARRATORS PRESENT AT RETURN; DIFFERENT INTERPRETATION OF PACKING",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH13"
+          ],
+          "account_mode": "FIRST_PERSON_RETURNING_RESIDENT",
+          "summary": "Po powrocie z aquaparku w Żorach Andrzej zastaje Weronikę pakującą rzeczy i przygotowującą wyprowadzkę. Pyta, co się dzieje, i próbuje zrozumieć, dlaczego żona odchodzi. Zuzia jest obecna w mieszkaniu; później nagrywa wiadomość skierowaną do obojga rodziców.",
+          "limitations": [
+            "Interpretacja zachowania Weroniki i motywów wyprowadzki należy do Andrzeja."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH13"
+          ],
+          "account_mode": "FIRST_PERSON_RESIDENT_PACKING",
+          "summary": "Weronika pakuje rzeczy podczas nieobecności Andrzeja i Zuzi. Po ich powrocie dochodzi do rozmowy o wyprowadzce; narratorka opisuje własną decyzję odejścia oraz napięcie córki. Zuzia nagrywa wiadomość do rodziców, prosząc ich o zaprzestanie kłótni.",
+          "limitations": [
+            "Weronika nie opisuje wszystkich myśli Andrzeja; jej własny opis pozostaje perspektywą osoby pakującej."
+          ]
+        }
+      ],
+      "shared_core": [
+        "3 marca 2024 Andrzej wraca z Zuzią z aquaparku w Żorach do mieszkania przy Konopnickiej.",
+        "Po powrocie zastaje Weronikę pakującą rzeczy.",
+        "W mieszkaniu dochodzi do rozmowy o wyprowadzce, a Zuzia jest obecna.",
+        "Tego samego dnia Zuzia nagrywa wiadomość dla obojga rodziców."
+      ],
+      "differences": [
+        {
+          "topic": "Znaczenie pakowania",
+          "andrzej": "Odbiera pakowanie jako nagłą decyzję i próbuje ustalić jej powód.",
+          "weronika": "Przedstawia pakowanie jako wykonanie wcześniejszej decyzji o odejściu.",
+          "assessment": "Wspólny fakt pakowania; różne narracyjne rozumienie przyczyny i czasu decyzji."
+        },
+        {
+          "topic": "Treść i dostęp do nagrania",
+          "andrzej": "Opisuje, że nie zauważył momentu nagrywania przez Zuzię.",
+          "weronika": "Opisuje wiadomość i jej późniejsze odtworzenie w obecności dorosłych.",
+          "assessment": "Nie rekonstruować oryginalnego pliku audio; szczegóły procesu nagrywania z perspektywy obu rozdziałów pozostają odrębne."
+        }
+      ],
+      "canonical_rule": "PRESERVE_RETURN_AND_PACKING_AS_SHARED_SCENE; KEEP_CHILD_RECORDING_AS_SEPARATE_EVENT",
+      "unresolved_questions": [
+        "Nie ma pierwotnego pliku audio; zachowujemy wyłącznie treści jawnie przytoczone w obu książkach."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH13",
+          "source_pdf_pages": [
+            71,
+            73
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_RETURNING_RESIDENT",
+          "account_summary": "Andrzej opisuje powrót z Żor i zastanie pakowania.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH13",
+          "source_pdf_pages": [
+            119,
+            128
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_RESIDENT_PACKING",
+          "account_summary": "Weronika opisuje pakowanie, rozmowę po powrocie Andrzeja i nagranie Zuzi.",
           "limitations": []
         }
       ]
@@ -1519,9 +1652,10 @@
         {
           "campaign_id": "weronika",
           "source_chapters": [
-            "WER-CH29"
+            "WER-CH29",
+            "WER-CH30"
           ],
-          "account_mode": "FIRST_PERSON_DIRECT_PARTICIPATION_AND_ADMITTED_KICK",
+          "account_mode": "FIRST_PERSON_DIRECT_PARTICIPATION_AND_ADMITTED_KICK; ADDITIONAL_REFERENCE",
           "summary": "Weronika z Dawidem wynosi pudła i sprzęt. Przy kopercie o nieustalonym dla niej właścicielu dochodzi do konfrontacji; gdy Andrzej podnosi telefon, Weronika kopie go w rękę i urządzenie rozbija się o ścianę. Wiktoria wzywa policję, a funkcjonariusz określa spór jako majątkowy.",
           "limitations": [
             "Weronika przyznaje kopnięcie; jej opis motywacji i własności pozostaje jej relacją."
@@ -1579,6 +1713,20 @@
           "account_mode": "FIRST_PERSON_DIRECT_PARTICIPATION_AND_ADMITTED_KICK",
           "account_summary": "Weronika opisuje wynoszenie rzeczy, konfrontację, kopnięcie, telefon i policję.",
           "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH30",
+          "source_pdf_pages": [
+            304,
+            314
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "SAME_DAY_AFTER_SCENE",
+          "account_summary": "WER-CH30 opisuje wieczorny powrót Weroniki i Zuzi do hostelu po wydarzeniach z 5 kwietnia; Zuzia pyta o ojca, a Weronika nie ujawnia jej własnego kopnięcia Andrzeja.",
+          "limitations": [
+            "To późniejszy skutek tego samego dnia, nie bezpośrednia obserwacja przez Andrzeja."
+          ]
         }
       ]
     },
