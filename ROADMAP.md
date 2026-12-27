@@ -1,6 +1,6 @@
 # THE BETTER NARATIVE — MASTER ROADMAP
 
-**Wersja:** 2.0  
+**Wersja:** 2.1  
 **Data bazowa:** 2026-12-25  
 **Repozytorium:** mojealterego/Cz-owiek-Roku  
 **Gałąź wykonawcza:** main — jedyna dozwolona  
@@ -691,7 +691,6 @@ P02 pozostaje zablokowane. P01 trwa do ukończenia SRC-003…SRC-008 oraz spełn
 | Wersja | Zmiana |
 |---|---|
 | 1.0 | Utworzenie nadrzędnej roadmapy; objęcie dwóch książek, 143 rekordów indeksu źródłowego, 140 rozdziałów głównych, sześciu bonusów post-game (146 slotów grywalnych), 82 rekordów dodatków i trzech DLC |
-| 1.0 | Utworzenie nadrzędnej roadmapy; objęcie dwóch książek, 143 rekordów indeksu źródłowego, 140 rozdziałów głównych, sześciu bonusów post-game (146 slotów grywalnych), 82 rekordów dodatków i trzech DLC |
 | 1.1 | Ujednolicenie liczby grywalnych rozdziałów i indeksu źródeł; doprecyzowanie kryteriów QA/release; aktualizacja postępu SRC-002 do 135/140 rozdziałów głównych po przeglądzie WER-CH36–65 |
 | 1.2 | Zamknięcie SRC-002 po przeglądzie 140/140 rozdziałów głównych; walidacja sześciu slotów post-game; aktywacja SRC-003 jako jedynego bieżącego punktu P01 |
 | 1.3 | Rozbudowa SRC-003 do 23 zdarzeń i 56 referencji źródłowych; dodanie walidatora oraz 11 testów regresyjnych; 9 scenariuszy mutacyjnych PASS; dalsza praca nad pełnym pokryciem obu kampanii |
@@ -702,3 +701,4 @@ P02 pozostaje zablokowane. P01 trwa do ukończenia SRC-003…SRC-008 oraz spełn
 | 1.8 | Dodanie czterech zdarzeń z lutego 2024 na podstawie porównania rozdziałów AND-CH03–05 i WER-CH03–05; pokrycie rozdziałów wzrosło do 77/140 |
 | 1.9 | Uporządkowanie historii roadmapy bez duplikatów wersji i wskazanie kanonicznego rekordu powrotu dla pary AND-CH13/WER-CH13 |
 | 2.0 | Dodanie dwóch scen z marca 2024: rekolekcje i spotkanie dziadków (relacja Andrzeja z drugiej ręki) oraz szkolny odbiór Zuzi z asymetryczną wiedzą obojga narratorów; pokrycie 81/140 |
+| 2.1 | Naprawa budowania tabeli historii: usunięto powtórzony rekord 1.0; walidacja unikalności wersji po ponownym odczycie |
