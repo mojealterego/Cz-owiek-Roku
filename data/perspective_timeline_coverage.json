@@ -11,10 +11,22 @@
     "bonus_slots_excluded": 6
   },
   "summary": {
-    "chapters_with_at_least_one_event_link": 53,
-    "chapters_pending_cross_campaign_alignment": 87,
+    "chapters_with_at_least_one_event_link": 59,
+    "chapters_pending_cross_campaign_alignment": 81,
     "exact_date_overlap_candidates": 51,
-    "candidates_not_yet_linked": 28
+    "candidates_not_yet_linked": 28,
+    "by_campaign": {
+      "andrzej": {
+        "total": 70,
+        "linked": 30,
+        "pending": 40
+      },
+      "weronika": {
+        "total": 70,
+        "linked": 29,
+        "pending": 41
+      }
+    }
   },
   "policy": [
     "A chapter linked to one event is only partially aligned; this does not prove that all events in that chapter have been reviewed.",
@@ -255,8 +267,10 @@
       "exact_dates": [
         "2024-03-04"
       ],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-03-04-ESCORTED-MOVE-OUT"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "AND-CH16",
@@ -297,8 +311,10 @@
       "exact_dates": [
         "2024-03-21"
       ],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-03-21-DOM-NARODOWY"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "AND-CH19",
@@ -790,8 +806,10 @@
       "exact_dates": [
         "2024-07-30"
       ],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-07-30-CZECH-EXHIBITION"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "AND-CH50",
@@ -1387,8 +1405,10 @@
       "exact_dates": [
         "2024-03-04"
       ],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-03-04-ESCORTED-MOVE-OUT"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "WER-CH16",
@@ -1431,8 +1451,10 @@
       "exact_dates": [
         "2024-03-21"
       ],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-03-21-DOM-NARODOWY"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "WER-CH19",
@@ -1925,8 +1947,10 @@
       "exact_dates": [
         "2024-07-30"
       ],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-07-30-CZECH-EXHIBITION"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "WER-CH50",
@@ -2872,5 +2896,7 @@
       "status": "LINKED_TO_EXISTING_EVENT; REVIEWED",
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach."
     }
-  ]
+  ],
+  "timeline_event_count": 26,
+  "last_recalculated_from_timeline_commit": "pending-current-timeline-update"
 }
