@@ -5998,7 +5998,7 @@
       "campaign_id": "weronika",
       "chapter_number": 56,
       "act": "III",
-      "act_title": null,
+      "act_title": "PROTOKÓŁ WŁADZY",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -6011,26 +6011,51 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W maju 2025 Weronika pozostaje w mieszkaniu Dawida, podczas gdy w Cieszynie odbywa się gala „Człowieka Roku 2024”. Zuzia mówi, że w szkole wspominano o nagrodzie dla ojca, i prosi o zdjęcie. Weronika pokazuje jej publiczną fotografię z gali; Zuzia przybliża postać Andrzeja i mówi: „Jest taki sam”. Wieczorem Weronika ogląda nagranie jego przemówienia. Andrzej przypomina, że rok wcześniej dedykował nagrodę rodzinie, a teraz mówi o zdradzie, kłamstwie, manipulacji i systemie, który — według niego — chroni sprawców, a niszczy ofiary. Następnie przedstawia się jako tata Zuzi, twierdzi, że nie widział córki od 436 dni, i zaprasza na protest przeciwko alienacji rodzicielskiej. Są to wypowiedzi Andrzeja z nagrania, nie niezależnie zweryfikowane ustalenia narratorki. Dawid bagatelizuje przemówienie i przewiduje, że ludzie o nim zapomną. Gdy Zuzia pyta, czy ojciec jest szczęśliwy z powodu nagrody, Weronika odpowiada: „Nie wiem. Nie rozmawiałam z nim o tym”. Jest to jedna z nielicznych sytuacji, w których nie zastępuje braku wiedzy własną interpretacją.",
+      "characters": [
+        "Weronika",
+        "Dawid",
+        "Zuzia",
+        "Andrzej (na zdjęciach i nagraniu z gali)",
+        "znajoma przesyłająca wiadomości (bez imienia)",
+        "prowadzący/organizatorzy gali (bez imion)",
+        "uczniowie ze szkoły Zuzi (wspominani)"
+      ],
+      "dates": [
+        "maj 2025 — gala „Człowieka Roku 2024”; dokładny dzień niepodany"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie Dawida, w tym salon, sypialnia i pokój Zuzi",
+        "Cieszyn — gala „Człowieka Roku 2024”; dokładna sala i adres niepodane",
+        "Cieszyn — szkoła Zuzi, wspominana w rozmowie"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          580,
+          585
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED",
+        "source_limitations": [
+          "Statements in Andrzej's gala speech are represented as statements in a recording, not independently verified facts."
+        ]
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Gala „Człowieka Roku 2024” oglądana z mieszkania Dawida i przemówienie o 436 dniach bez kontaktu z córką",
+      "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED"
     },
     {
       "id": "WER-CH57",
       "campaign_id": "weronika",
       "chapter_number": 57,
       "act": "III",
-      "act_title": null,
+      "act_title": "PROTOKÓŁ WŁADZY",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -6043,26 +6068,52 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W czerwcu 2025 Weronika przygotowuje się do kolejnego posiedzenia w Sądzie Rejonowym w Cieszynie. Przy śniadaniu Zuzia pyta, czy ojciec również będzie w sądzie i czy będzie mogła z nim porozmawiać. Weronika odpowiada, że to możliwe, ale odmawia rozmowy córki z ojcem tego dnia. Dawid odwozi Weronikę do sądu; ona pozostaje w bocznym przejściu przy automacie z kawą, skąd widzi tylko fragment korytarza. Otrzymuje od Wojciecha numer sali. Słyszy śmiech i widzi później, że Dawid wraca w dobrym humorze, lecz nie wie, z kim dokładnie i o czym rozmawiał. Informację, że przy drzwiach byli Wojciech, Magdalena i Dawid, a Wojciech powitał Magdalenę i poklepał Dawida po ramieniu, zna dopiero z późniejszego opisu Andrzeja; sama tego nie widziała. Przed wejściem na salę dostrzega Andrzeja obok mężczyzny z dokumentami, ale nie wie, czy rozmawiali ani czego dotyczyła rozmowa. Rozdział kończy się wejściem Weroniki na salę; nie zawiera wyniku posiedzenia.",
+      "characters": [
+        "Weronika",
+        "Dawid",
+        "Zuzia",
+        "Andrzej",
+        "Wojciech (pełnomocnik Weroniki)",
+        "Magdalena (wspomniana w późniejszym opisie Andrzeja)",
+        "niezidentyfikowany mężczyzna z dokumentami",
+        "inne osoby na korytarzu sądu (bez imion)"
+      ],
+      "dates": [
+        "czerwiec 2025 — przed kolejnym posiedzeniem; dokładny dzień niepodany"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie Weroniki i Dawida, kuchnia",
+        "Cieszyn — trasa samochodowa do sądu",
+        "Cieszyn — Sąd Rejonowy, korytarz, boczne przejście przy automacie z kawą i wejście do sali rozpraw"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          586,
+          592
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED",
+        "source_limitations": [
+          "Some corridor interactions are included only in Andrzej's later account; Weronika did not directly witness them."
+        ]
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Przed posiedzeniem sądu Zuzia pyta, czy będzie mogła porozmawiać z ojcem",
+      "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED"
     },
     {
       "id": "WER-CH58",
       "campaign_id": "weronika",
       "chapter_number": 58,
       "act": "III",
-      "act_title": null,
+      "act_title": "PROTOKÓŁ WŁADZY",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -6075,26 +6126,51 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W czerwcu 2025, podczas posiedzenia w Sądzie Rejonowym w Cieszynie dotyczącego zakazu zbliżania i kontaktowania, Weronika siedzi po jednej stronie sali z pełnomocnikiem Wojciechem, a Andrzej po drugiej z prawnikiem Przemysławem. Wojciech przedstawia oświadczenie anonimowego świadka, który — według prezentowanego dokumentu i wypowiedzi pełnomocnika — miał 19 marca 2024 roku słyszeć groźbę pozbawienia Weroniki życia. Rozdział nie ujawnia tożsamości świadka ani nie przedstawia niezależnej oceny tego oświadczenia. Zapytana, czy chce coś dodać, Weronika mówi, że chce normalnego życia bez kolejnych konfliktów. Następnie sędzia odczytuje rozstrzygnięcie obejmujące zakaz zbliżania na odległość dziesięciu metrów i zakaz kontaktowania. Tekst rozdziału nie podaje pełnego pisemnego brzmienia, okresu obowiązywania ani szczegółowych wyjątków. Weronika odczuwa ulgę, ale jednocześnie zauważa, że sama wcześniej zadzwoniła do Andrzeja i rozmawiała z nim przez dłuższy czas. Po posiedzeniu Dawid czeka na korytarzu i domaga się informacji; Weronika mówi, że jest rozstrzygnięcie, lecz należy zapoznać się z nim na piśmie. Przy wyjściu dostrzega Andrzeja i Przemysława, ale nie słyszy ich rozmowy. Otrzymuje również szkolną wiadomość o zadaniu przyniesienia rodzinnych fotografii i nie potrafi wybrać zdjęcia.",
+      "characters": [
+        "Weronika",
+        "Andrzej",
+        "Wojciech (pełnomocnik Weroniki)",
+        "Przemysław (pełnomocnik Andrzeja)",
+        "sędzia (bez imienia)",
+        "Dawid"
+      ],
+      "dates": [
+        "czerwiec 2025 — posiedzenie dotyczące zakazu zbliżania i kontaktowania; dokładny dzień niepodany",
+        "19 marca 2024 — data zdarzenia przywołana w oświadczeniu anonimowego świadka"
+      ],
+      "locations": [
+        "Cieszyn — Sąd Rejonowy, sala posiedzeń i korytarz",
+        "Cieszyn — samochód Dawida",
+        "Cieszyn — trasa od sądu, bez dokładnej nazwy ulicy"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          593,
+          599
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "MONTH_ONLY_HEARING_DATE_NOT_STATED; WITNESS_STATEMENT_REFERS_TO_19_MARCH_2024",
+        "source_limitations": [
+          "The chapter records the oral wording of the ruling but not its full written terms, duration, or exceptions."
+        ]
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Posiedzenie w sprawie zakazu zbliżania i kontaktowania oraz odczytanie odległości dziesięciu metrów",
+      "date_status": "MONTH_ONLY_HEARING_DATE_NOT_STATED; WITNESS_STATEMENT_REFERS_TO_19_MARCH_2024"
     },
     {
       "id": "WER-CH59",
       "campaign_id": "weronika",
       "chapter_number": 59,
       "act": "III",
-      "act_title": null,
+      "act_title": "PROTOKÓŁ WŁADZY",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -6107,26 +6183,53 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "19 czerwca 2025 roku, w Boże Ciało, Weronika, Dawid, Zuzia i Lara wychodzą na lody w Cieszynie. Narratorka wspomina, że dwa dni wcześniej zapadło rozstrzygnięcie o zakazie zbliżania. Przy sklepie po wodę Dawid zajmuje się telefonem, a dziewczynki pozostają kilka kroków dalej przy ruchliwej ulicy. Weronika nie widzi spotkania Zuzi z Andrzejem. Z późniejszej relacji Andrzeja dowiaduje się, że Zuzia rozpoznała go po drugiej stronie ulicy, w odległości około trzydziestu metrów, a on nie podszedł ani się nie odezwał; opis upuszczonych przez Zuzię czekoladowych lodów i odejścia dziewczynek za róg również pochodzi z tej późniejszej relacji. Weronika widzi dopiero powrót córek. Zuzia mówi: „Ja widziałam tatę”, a na pytanie o kontakt odpowiada, że ojciec stał daleko i nic nie powiedział. Dawid wspomina Paulinę i sugeruje, że Andrzej mógł wracać od niej, ale przyznaje, że jedynie o niej słyszał; rozdział nie potwierdza relacji Pauliny z Andrzejem ani tego, że Dawid widział ich razem. Przy lodziarni Weronika kłóci się z Dawidem o jego komentarz dotyczący innych kobiet Andrzeja. Zuzia mówi, że nie lubi, gdy wszyscy na nią patrzą, po czym dodaje: „Ty patrzysz”. Wieczorem pyta, czy ojciec lubił te same lody; Weronika odpowiada, że nie pamięta, choć przyznaje w narracji, że pamięta. Zuzia prosi później o zamknięcie drzwi do swojego pokoju, a matka się zgadza. Najważniejsze ograniczenie źródłowe: spotkanie z Andrzejem nie jest przedstawione z bezpośredniej perspektywy Weroniki, a tekst nie opisuje próby podejścia lub kontaktu z jego strony.",
+      "characters": [
+        "Weronika",
+        "Dawid",
+        "Zuzia",
+        "Lara",
+        "Andrzej (wspominany w późniejszej relacji i widziany przez Zuzię)",
+        "Paulina (wspomniana wyłącznie przez Dawida)",
+        "niezidentyfikowani przechodnie"
+      ],
+      "dates": [
+        "19 czerwca 2025 — Boże Ciało; rozstrzygnięcie o zakazie zbliżania zapadło według narracji dwa dni wcześniej"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie Dawida",
+        "Cieszyn — Rynek i okolice",
+        "Cieszyn — sklep, przy którym zatrzymują się po wodę; nazwa niepodana",
+        "Cieszyn — ruchliwa ulica po drugiej stronie której, według relacji Andrzeja, stał",
+        "Cieszyn — lodziarnia i stoliki pod parasolem; nazwa niepodana"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          600,
+          606
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_EXPLICITLY_STATED_IN_CHAPTER",
+        "source_limitations": [
+          "Weronika does not directly witness the reported encounter between Zuzia and Andrzej; details about distance and dropped ice cream are attributed to Andrzej's later account."
+        ]
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "19 czerwca 2025, Boże Ciało; dzieci wracają ze spotkania z ojcem, którego Weronika nie widziała",
+      "date_status": "DATE_EXPLICITLY_STATED_IN_CHAPTER"
     },
     {
       "id": "WER-CH60",
       "campaign_id": "weronika",
       "chapter_number": 60,
       "act": "III",
-      "act_title": null,
+      "act_title": "PROTOKÓŁ WŁADZY",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -6139,19 +6242,47 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W lipcu 2025 Weronika uczestniczy w posiedzeniu Sądu Rejonowego w Cieszynie dotyczącym przywrócenia Andrzejowi posiadania Jeepa. Przypomina, że w maju 2024 sąd nakazał przywrócenie Andrzejowi posiadania pojazdu, oddalając równocześnie wniosek dotyczący telefonu; mimo tego samochód nie został mu przekazany. Na sali Weronika mówi „Ja jestem właścicielem”, lecz sędzia wyraźnie zaznacza, że rozpoznawana sprawa nie rozstrzyga prawa własności, tylko ochronę naruszonego posiadania. W zachowanej w książce, trzynastostronicowej transkrypcji nagrania odpowiedzi Weroniki dotyczące auta są niespójne i niepełne: początkowo mówi, że samochód czeka na parkingu strzeżonym po poważnej awarii, później przyznaje, że nie zna jego aktualnego położenia ani dokładnego etapu naprawy. Wskazuje Łukasza Kamińskiego jako osobę, która odholowała pojazd i miała zająć się sprawą, ale nie podaje adresu warsztatu. Wypowiedzi w transkrypcji wskazują, że kontaktowała się z mechanikami, szukała dostępnej osoby i czekała na dalsze informacje; nie potrafi też wyjaśnić pytań o ewentualny przelew wierzytelności dotyczącej naprawy. Odmawia podania adresu, powołując się na obawę o bezpieczeństwo i zakaz zbliżania; sędzia wielokrotnie wyjaśnia, że sąd musi wiedzieć, gdzie znajduje się pojazd, aby rozstrzygnąć o sposobie przywrócenia posiadania. Transkrypcja jest wyraźnie niekompletna: urywa się na pytaniu o zdjęcia w telefonie z lipca 2022 roku, a narratorka zastrzega, że nie dopisze brakujących zeznań. W książce nie ma rozstrzygnięcia z tego posiedzenia. Po jego zakończeniu Jeep nadal nie znajduje się w rękach Andrzeja. Rozdział nie rozstrzyga prawa własności, nie ustala rzeczywistego miejsca pojazdu ani końcowego wyniku sprawy o posiadanie.",
+      "characters": [
+        "Weronika",
+        "Andrzej",
+        "Wojciech Surzycki (pełnomocnik Weroniki)",
+        "Bartłomiej Wiecheć (pełnomocnik Andrzeja)",
+        "SSR Justyna Fiber-Jasińska (sędzia wskazana w transkrypcji)",
+        "Łukasz Kamiński (osoba, która według transkrypcji odholowała pojazd i miała zająć się naprawą)",
+        "Dawid"
+      ],
+      "dates": [
+        "lipiec 2025 — posiedzenie dotyczące Jeepa; dokładny dzień niepodany",
+        "maj 2024 — wcześniejsze postanowienie o przywróceniu Andrzejowi posiadania Jeepa"
+      ],
+      "locations": [
+        "Cieszyn — Rynek i droga do sądu",
+        "Cieszyn — Sąd Rejonowy, sala posiedzeń i korytarz",
+        "parking strzeżony — lokalizacja niepodana, według wczesnej odpowiedzi Weroniki",
+        "warsztat Łukasza Kamińskiego — adres niepodany, a aktualne miejsce pojazdu pozostaje nieustalone w rozdziale",
+        "mieszkanie Dawida — miejsce późniejszej rozmowy telefonicznej i sceny z Zuzią"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          607,
+          629
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED",
+        "source_limitations": [
+          "The embedded 13-page transcript is incomplete and has transcription errors; do not reconstruct omitted testimony or infer the hearing outcome."
+        ]
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Posiedzenie o przywrócenie posiadania Jeepa i pytanie sądu o aktualne miejsce pojazdu",
+      "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED"
     },
     {
       "id": "WER-CH61",
@@ -6630,11 +6761,11 @@
       "bonus_chapters_reviewed": 0
     },
     "weronika": {
-      "chapters_reviewed": 55,
+      "chapters_reviewed": 60,
       "chapters_total": 70,
       "bonus_chapters_total": 3,
       "bonus_chapters_reviewed": 0,
-      "completed_source_chapters": 55,
+      "completed_source_chapters": 60,
       "total_source_chapters": 70
     }
   },
