@@ -5192,7 +5192,7 @@
       "campaign_id": "weronika",
       "chapter_number": 41,
       "act": "II",
-      "act_title": null,
+      "act_title": "MUR NA ZAMÓWIENIE",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -5205,26 +5205,49 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "4 czerwca 2024 roku, podczas szkolnego Dnia Dziecka, Zuzia przygotowuje papierowe serca, w tym czerwone, którego adresata nie chce ujawnić matce. Po odwiezieniu córki Weronika otrzymuje telefon ze szkoły: Andrzej przyniósł duży domek dla lalek, dyrektorka odmówiła przyjęcia prezentu, a on prosi o spotkanie z dzieckiem. Weronika przyjeżdża i krzyczy na korytarzu, oskarżając go między innymi o wtargnięcie i próbę porwania; wzywa policję. Funkcjonariusze rozmawiają z dorosłymi i pytają Zuzię, z kim chce pójść. Dziewczynka odpowiada „z mamą”, ale gdy ojciec prosi o przekazanie domku, nie wie, czy może go przyjąć, i chce zapytać matkę. Policjant przekazuje prezent do świetlicy, lecz Andrzej odchodzi, a domek pozostaje w szkole. Wychodząc, Zuzia mówi przy nauczycielce Monice: „Przyniósł mi prezent ten człowiek, który kiedyś był moim ojcem”. Później pyta matkę, czy ojciec naprawdę o niej pamiętał; Weronika odpowiada jedynie, że przywiózł domek. Rozdział nie potwierdza, kto pierwszy wprowadził określenie „ten człowiek”, ani komu Zuzia chciała wręczyć czerwone papierowe serce. Jej chwilowa odpowiedź policjantowi nie stanowi trwałego rozstrzygnięcia relacji z rodzicami.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Andrzej",
+        "Dawid (wspominany/rozmawia telefonicznie)",
+        "Monika (nauczycielka)",
+        "dyrektorka szkoły (bez imienia)",
+        "woźny (bez imienia)",
+        "dwóch funkcjonariuszy policji (bez nazwisk)"
+      ],
+      "dates": [
+        "4 czerwca 2024 — szkolny Dzień Dziecka w Cieszynie"
+      ],
+      "locations": [
+        "Cieszyn — hostel, nazwa niepodana w rozdziale",
+        "Cieszyn — szkoła Zuzi, dokładna nazwa i adres niepodane",
+        "Cieszyn — korytarz szkolny i świetlica"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading or act divider; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          440,
+          456
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_EXPLICITLY_STATED_IN_CHAPTER"
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Domek dla lalek przyniesiony przez Andrzeja do szkoły i interwencja policji",
+      "date_status": "DATE_EXPLICITLY_STATED_IN_CHAPTER"
     },
     {
       "id": "WER-CH42",
       "campaign_id": "weronika",
       "chapter_number": 42,
       "act": "III",
-      "act_title": null,
+      "act_title": "PROTOKÓŁ WŁADZY",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -5237,26 +5260,47 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "5 czerwca 2024 roku Weronika wraca z Zuzią do rozmowy o domku dla lalek i poprzednim dniu w szkole. Zuzia mówi, że czuła na sobie spojrzenia ludzi, nauczycielki, policjanta i matki oraz nie wiedziała, co powiedzieć. Weronika dostrzega, że córka doświadczała publicznej presji, lecz nie potrafi wprost naprawić sytuacji. Po odwiezieniu Zuzi robi kopie dokumentów w punkcie ksero i jedzie do warsztatu Dawida. On pyta o skutki złożonych pism i o pieniądze; Weronika podkreśla, że wniosek nie jest wyrokiem, a domek nie jest dla niej wyłącznie zabawką, ponieważ kojarzy się z ojcem Zuzi. Po południu córka pyta, czy można kochać dwie rodziny oraz jednocześnie lubić tatę i Dawida. Weronika odpowiada, że nikt nie powinien nakazywać jej uczuć, i pozwala jej mówić „tata” o Andrzeju. Wieczorem porządkuje dokumenty, lecz przyznaje, że nie może w ten sposób uporządkować pamięci córki. Jej wyobrażenia o działaniach Andrzeja pozostają domysłami.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Dawid",
+        "Andrzej (wspominany)",
+        "Monika (nauczycielka, wspominana)"
+      ],
+      "dates": [
+        "5 czerwca 2024 — dzień po szkolnym Dniu Dziecka"
+      ],
+      "locations": [
+        "Cieszyn — hostel, nazwa niepodana w rozdziale",
+        "Cieszyn — punkt ksero, nazwa niepodana",
+        "Cieszyn — warsztat samochodowy Dawida",
+        "Cieszyn — miejsce zamieszkania Weroniki i Zuzi, dokładna nazwa/adres niepodane"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading or act divider; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          457,
+          469
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_EXPLICITLY_STATED_IN_CHAPTER"
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Rozmowa Zuzi o spojrzeniach w szkole i pytanie o dwie rodziny",
+      "date_status": "DATE_EXPLICITLY_STATED_IN_CHAPTER"
     },
     {
       "id": "WER-CH43",
       "campaign_id": "weronika",
       "chapter_number": 43,
       "act": "III",
-      "act_title": null,
+      "act_title": "PROTOKÓŁ WŁADZY",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -5269,26 +5313,47 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W czerwcu 2024 Weronika staje przed sądem rodzinnym w Cieszynie, gdzie obecni są jej pełnomocnik Wojciech, Andrzej i jego pełnomocnik Bartek. Sędzia informuje, że sprawa o ograniczenie władzy rodzicielskiej ma zostać włączona do głównej sprawy rozwodowej; później w tej samej relacji pada również stwierdzenie „sprawę o ograniczenie władzy oddalam”. Narratorka sama zauważa, że te sformułowania nie układają jej się w prosty obraz procedury, i odkłada ich wyjaśnienie do rozmowy z prawnikiem. Sędzia pyta o pobyt Weroniki w hostelu dla ofiar przemocy, jej relację z Dawidem oraz brak próby rejestracji w Urzędzie Pracy. Weronika przedstawia Dawida jako przyjaciela wspierającego ją w trudnym czasie i nie rozwija szczegółów wspólnego życia. Podczas emocjonalnej wypowiedzi twierdzi, że Andrzej ma dostęp do wszystkich kamer monitoringu w Cieszynie i śledzi ją oraz Zuzię, lecz sama przyznaje, że nie ma mapy kamer ani dokumentu potwierdzającego taki dostęp; sędzia określa te oskarżenia jako paranoiczne. Sędzia oddala sprawę o ograniczenie władzy rodzicielskiej i informuje, że zaplanowana na następny dzień sprawa alimentacyjna zostaje odwołana, a kwestie mają być rozpatrywane łącznie w sprawie rozwodowej. Rozdział nie przedstawia późniejszego formalnego uzasadnienia ani nie rozstrzyga niejasności między użytymi na sali sformułowaniami.",
+      "characters": [
+        "Weronika",
+        "Wojciech (pełnomocnik Weroniki)",
+        "Andrzej",
+        "Bartek (pełnomocnik Andrzeja)",
+        "sędzia (bez imienia)",
+        "protokolantka (bez imienia)",
+        "Dawid (wspominany)",
+        "Zuzia (wspominana)"
+      ],
+      "dates": [
+        "czerwiec 2024 — rozprawa w sądzie rodzinnym; dokładna data niepodana"
+      ],
+      "locations": [
+        "Cieszyn — sąd rodzinny, sala rozpraw i korytarz; nazwa sądu niepodana"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading or act divider; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          470,
+          480
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED"
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Rozprawa rodzinna i pytania sądu o sytuację Weroniki, Dawida oraz zatrudnienie",
+      "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED"
     },
     {
       "id": "WER-CH44",
       "campaign_id": "weronika",
       "chapter_number": 44,
       "act": "III",
-      "act_title": null,
+      "act_title": "PROTOKÓŁ WŁADZY",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -5301,26 +5366,49 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Kilka godzin po rozprawie rodzinnej w czerwcu 2024 Weronika omawia z prawnikiem Wojciechem dalsze kroki. Wyjaśnia on, że rozstrzygnięcie dotyczące władzy rodzicielskiej nie rozwiązuje kwestii utrzymania dziecka, każe jej unikać improwizowanych oświadczeń i przedstawia dokument do podpisu; jego rodzaju narracja nie określa wprost. Następnie wracają do sądu, gdzie Wojciech składa pisma i oczekuje na potwierdzenie. Później telefonicznie informuje Weronikę, że rozstrzygnięcie alimentacyjne wynosi 1 500 zł miesięcznie, z wyrównaniem za trzy miesiące i natychmiastową wykonalnością. Jest to informacja przekazana przez pełnomocnika; Weronika nie ma jeszcze uzasadnienia ani wszystkich dat i podstaw rozstrzygnięcia. Wojciech mówi również, że rozmawiał już z Bartkiem i trzeba pilnować doręczeń oraz dalszej sprawy. Weronika przekazuje Dawidowi, że „mają liczby”, ale nie opisuje tego jako końcowego zwycięstwa. W domu Zuzia i Lara odgrywają na dywanie rozprawę sądową z misiem w roli świadka. Zuzia mówi, że najpierw trzeba wszystkich wysłuchać, a później pyta, czy tata również wygrał. Weronika nie odpowiada w kategoriach zwycięstwa jednej strony i dostrzega, że konflikt przenika zabawy dzieci.",
+      "characters": [
+        "Weronika",
+        "Wojciech (pełnomocnik Weroniki)",
+        "Dawid",
+        "Zuzia",
+        "Lara",
+        "Andrzej (wspominany)",
+        "Bartek (wspominany)"
+      ],
+      "dates": [
+        "czerwiec 2024 — kilka godzin po rozprawie rodzinnej; dokładna data niepodana"
+      ],
+      "locations": [
+        "Cieszyn — kawiarnia naprzeciwko sądu, nazwa niepodana",
+        "Cieszyn — sąd, w tym sekretariat",
+        "Cieszyn — warsztat samochodowy Dawida",
+        "Cieszyn — dom/miejsce pobytu dziewczynek, dokładny adres niepodany"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading or act divider; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          481,
+          493
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED"
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Rozmowa z Wojciechem po rozprawie i telefoniczna informacja o kwocie alimentów",
+      "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED"
     },
     {
       "id": "WER-CH45",
       "campaign_id": "weronika",
       "chapter_number": 45,
       "act": "III",
-      "act_title": null,
+      "act_title": "PROTOKÓŁ WŁADZY",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -5333,19 +5421,39 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W lipcu 2024 Weronika zostawia Zuzię pod opieką i idzie na Rynek w Cieszynie. Zauważa Andrzeja siedzącego na patio „Arkad” przy książce „33 strategie wojny”. Przed podejściem rozmawia z dwoma policjantami, którym mówi, że nie czuje się komfortowo w pobliżu byłego męża i że nie chce awantury. Następnie prowadzi funkcjonariuszy do stolika i żąda od Andrzeja natychmiastowego usunięcia swoich fotografii z jego portfolio, twierdząc, że nie ma prawa ich pokazywać. Andrzej nie odpowiada i pozostaje na miejscu. Jeden z policjantów delikatnie ujmuje Weronikę za ramię i prosi, by odeszła, wyjaśniając, że Rynek jest miejscem publicznym i na miejscu niczego nie załatwi. Weronika odchodzi; nie ma potwierdzenia, że fotografie zostały usunięte ani że policja wydała jakiekolwiek rozstrzygnięcie dotyczące praw do wizerunku. Narratorka przyznaje, że poza żądaniem dotyczącym zdjęć zależało jej także na publicznej scenie i kontroli nad tym, jak zostanie odebrana przez przypadkowych świadków.",
+      "characters": [
+        "Weronika",
+        "Andrzej",
+        "dwóch funkcjonariuszy policji (bez nazwisk)",
+        "przypadkowi świadkowie na patio (bez imion)",
+        "Zuzia (wspominana)"
+      ],
+      "dates": [
+        "lipiec 2024 — dokładna data niepodana"
+      ],
+      "locations": [
+        "Cieszyn — Rynek",
+        "Cieszyn — patio lokalu „Arkady” przy Rynku",
+        "Cieszyn — ulica i przejście dla pieszych przy Rynku"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading or act divider; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          494,
+          502
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED"
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Publiczna konfrontacja z Andrzejem w Arkadach przy Rynku i żądanie usunięcia fotografii",
+      "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED"
     },
     {
       "id": "WER-CH46",
@@ -6304,11 +6412,11 @@
       "bonus_chapters_reviewed": 0
     },
     "weronika": {
-      "chapters_reviewed": 40,
+      "chapters_reviewed": 45,
       "chapters_total": 70,
       "bonus_chapters_total": 3,
       "bonus_chapters_reviewed": 0,
-      "completed_source_chapters": 40,
+      "completed_source_chapters": 45,
       "total_source_chapters": 70
     }
   },
