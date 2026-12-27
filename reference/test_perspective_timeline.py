@@ -65,7 +65,7 @@ class PerspectiveTimelineTests(unittest.TestCase):
             "precision": "DAY",
             "exact_day": "INVALID",
         }
-        self.assert_rejected(candidate, "must use YYYY-MM-DD")
+        self.assert_rejected(candidate, "is not a valid calendar date")
 
     def test_missing_canonical_rule_is_rejected(self) -> None:
         candidate = copy.deepcopy(self.timeline)
