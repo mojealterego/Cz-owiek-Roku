@@ -5460,7 +5460,7 @@
       "campaign_id": "weronika",
       "chapter_number": 46,
       "act": "III",
-      "act_title": null,
+      "act_title": "PROTOKÓŁ WŁADZY",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -5473,26 +5473,47 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W lipcu 2024 Weronika, Dawid i Zuzia jedzą obiad w restauracji przy Rynku w Cieszynie. Zuzia próbuje pokazać matce lalkę, lecz Weronika skupia się na Dawidzie i rozmowie przy stole. Odsuwa rękę córki, a następnie pozwala Dawidowi odesłać dziewczynkę pod filar z telefonem. Zuzia siedzi tam sama na zabrudzonych płytkach; Weronika widzi ją, ale nie zaprasza z powrotem do stołu. Kelner zwraca uwagę na sytuację, lecz Weronika ucina jego próbę rozmowy, uznając go za osobę przekraczającą rolę. Później przyznaje, że mógł być świadkiem sceny, której szczegóły sama próbowała pomijać. Przy wyjściu zbyt mocno ściera z kolana Zuzi zabrudzenie. Następnego dnia ubiera Zuzię i Larę podobnie, chcąc stworzyć obraz nowej, uporządkowanej rodziny. Zuzia odmawia założenia przygotowanej opaski i prosi o starą, związaną z ojcem. Matka pozwala jej ją zatrzymać, a nową gumkę Zuzia chowa do kieszeni zamiast założyć. Rozdział kończy się refleksją Weroniki, że podobny wygląd dziewczynek nie usuwa ich odmiennych wspomnień i relacji.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Dawid",
+        "Lara",
+        "kelner (bez imienia)",
+        "goście restauracji (bez imion)"
+      ],
+      "dates": [
+        "lipiec 2024 — obiad w restauracji; następnego dnia scena z opaską; dokładne daty niepodane"
+      ],
+      "locations": [
+        "Cieszyn — restauracja przy Rynku, nazwa niepodana",
+        "Cieszyn — mieszkanie, do którego wracają Weronika, Zuzia i Dawid; dokładny adres niepodany",
+        "Cieszyn — przedpokój i miejsce przygotowań dziewczynek"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          503,
+          514
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "MONTH_ONLY_TWO_CONSECUTIVE_DAYS_EXPLICITLY_STATED"
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Obiad przy Rynku, Zuzia przy filarze i stara opaska związana z ojcem",
+      "date_status": "MONTH_ONLY_TWO_CONSECUTIVE_DAYS_EXPLICITLY_STATED"
     },
     {
       "id": "WER-CH47",
       "campaign_id": "weronika",
       "chapter_number": 47,
       "act": "III",
-      "act_title": null,
+      "act_title": "PROTOKÓŁ WŁADZY",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -5505,26 +5526,46 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Latem 2024 Weronika mieszka z Zuzią w nowym mieszkaniu Dawida w Cieszynie. Dawid urządza córce biały pokój z nowymi meblami i lalkami Rainbow High, lecz Weronika zauważa, że nie pyta Zuzi o jej własne preferencje, a stare rysunki i zabawki pozostają w kartonach. Zuzia pyta o swojego starego misia, którego matka nie potrafi odnaleźć; odkłada poszukiwania na później, mimo wcześniejszej obietnicy. Dziewczynka pyta także, czy może zachować pamięć o dawnym życiu. Na słowa matki, że do starego dnia się nie wraca, odpowiada: „Ale można pamiętać”. Weronika przyznaje, że nie może zakazać córce wspomnień, ale nie podejmuje próby dalszej rozmowy i odsyła ją do łóżka. Wieczorem Dawid sprowadza dwoje znajomych, nie uzgadniając tego wcześniej z Weroniką. Narratorka obserwuje ich rozmowę i później przyznaje, że nie sprawdziła, czy Zuzia naprawdę zasnęła. W retrospektywnym fragmencie wspomina też mały metalowy brelok w kształcie aparatu fotograficznego, który kojarzy z dawnym życiem córki, ale sama zastrzega, że nie wie, czy dziecko trzymało go tej nocy ani gdzie wtedy leżał. Wspomnienie o breloku nie jest więc bezpośrednio zaobserwowaną sceną z tego wieczoru.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Dawid",
+        "Lara",
+        "znajomy Dawida (mężczyzna, bez imienia)",
+        "znajoma Dawida (kobieta, bez imienia)"
+      ],
+      "dates": [
+        "lato 2024 — dokładna data niepodana"
+      ],
+      "locations": [
+        "Cieszyn — nowe mieszkanie Dawida",
+        "Cieszyn — pokój Zuzi i salon mieszkania Dawida"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          515,
+          526
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "SEASON_ONLY_EXACT_DATE_NOT_STATED"
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Nowy biały pokój Zuzi, zagubiony stary miś i zdanie „Ale można pamiętać”",
+      "date_status": "SEASON_ONLY_EXACT_DATE_NOT_STATED"
     },
     {
       "id": "WER-CH48",
       "campaign_id": "weronika",
       "chapter_number": 48,
       "act": "III",
-      "act_title": null,
+      "act_title": "PROTOKÓŁ WŁADZY",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -5537,26 +5578,47 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Latem 2024 Weronika wraca pamięcią do dwóch etapów relacji z Dawidem. Najpierw opisuje osobne spotkanie dorosłych bez dzieci, podczas którego — według jej relacji — doszło do zbliżenia w gronie dorosłych. Wspomina, że Dawid miał wtedy niezidentyfikowaną substancję, ale wyraźnie odmawia podania jej nazwy, ponieważ nie ma pewności co do własnej pamięci. Następnie opisuje noc w mieszkaniu Dawida, gdy on i dwoje znajomych bawią się przy głośnej muzyce, alkoholu i małych woreczkach z białym proszkiem. Weronika nie identyfikuje substancji. Relacjonuje, że Dawid użył krótkiej rurki przy nosie i że w pomieszczeniu pojawił się chemiczny zapach; jej opis nie stanowi podstawy do nadania substancji konkretnej nazwy. Weronika kilkakrotnie prosi Dawida o ściszenie muzyki i schowanie zawartości stołu, lecz początkowo pozostaje z gośćmi. Zuzia wychodzi z pokoju po wodę i widzi salon. Weronika krzyczy na córkę, każe jej wrócić do pokoju, a następnie zamyka drzwi na klucz od zewnątrz. Dopiero później kończy spotkanie, odsyła gości, otwiera pokój i przynosi Zuzi wodę. Dziewczynka nie odpowiada i nie przytula się; trzyma się starego misia. Weronika pozostawia drzwi odblokowane. Po tej nocy jej relacja z Dawidem zmienia się, a ona zaczyna rozważać odejście. Wątek używek, przebiegu pierwszego spotkania dorosłych i stanu świadomości uczestników należy przedstawiać wyłącznie w granicach tego, co narratorka sama opisuje; rozdział nie podaje nazwy substancji.",
+      "characters": [
+        "Weronika",
+        "Dawid",
+        "Zuzia",
+        "Lara (wspominana jako druga dziewczynka w mieszkaniu)",
+        "znajomy Dawida (mężczyzna, bez imienia)",
+        "znajoma Dawida (kobieta, bez imienia)"
+      ],
+      "dates": [
+        "lato 2024 — pierwsze spotkanie dorosłych i późniejsza noc w mieszkaniu Dawida; dokładne daty niepodane"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie Dawida, salon i korytarz",
+        "Cieszyn — pokój Zuzi",
+        "miejsce osobnego spotkania dorosłych — dokładna lokalizacja niepodana"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          527,
+          534
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "SEASON_ONLY_SEQUENCE_DESCRIBED_EXACT_DATES_NOT_STATED"
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Retrospekcja spotkania dorosłych i noc w mieszkaniu z woreczkami z niezidentyfikowanym białym proszkiem",
+      "date_status": "SEASON_ONLY_SEQUENCE_DESCRIBED_EXACT_DATES_NOT_STATED"
     },
     {
       "id": "WER-CH49",
       "campaign_id": "weronika",
       "chapter_number": 49,
       "act": "III",
-      "act_title": null,
+      "act_title": "PROTOKÓŁ WŁADZY",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -5569,26 +5631,46 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "30 lipca 2024 roku Weronika przyjeżdża z Zuzią i Larą do warsztatu Dawida w Cieszynie. Zuzia prosi o wyjście nad Olzę, ale matka odkłada decyzję. Weronika widzi w mediach społecznościowych wpis i zdjęcia z wystawy fotograficznej Andrzeja po czeskiej stronie granicy. Nie zna pełnego kontekstu wydarzenia ani osób widocznych na zdjęciach. Zuzia rozpoznaje nazwisko ojca i pyta, czy mogą zobaczyć wystawę; Weronika odmawia, powołując się na własne plany, a następnie zaprzecza, by zmieniła wcześniejszą obietnicę spaceru nad Olzą. Dziewczynka przypomina jej dosłowne brzmienie „zobaczymy”. Później pyta, czy tata wróci z wystawy; Weronika odpowiada, że prawdopodobnie wróci. Wieczorem Zuzia układa przy łóżku stary album, który udało się zabrać z poprzedniego mieszkania. Narratorka nie sprawdza, na której stronie córka go otworzyła. Rozdział nie potwierdza szczegółów wystawy po czeskiej stronie poza informacjami, które Weronika odczytała z wpisu internetowego.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Dawid",
+        "Lara",
+        "Andrzej (wspominany i widoczny w materiale internetowym, bez bezpośredniego spotkania)"
+      ],
+      "dates": [
+        "30 lipca 2024 — data wskazana w nagłówku rozdziału"
+      ],
+      "locations": [
+        "Cieszyn — warsztat samochodowy Dawida",
+        "Cieszyn — mieszkanie Dawida",
+        "Olza i granica polsko-czeska — wspominane jako plan spaceru i kierunek wystawy, bez potwierdzenia wizyty"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          535,
+          540
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "DATE_EXPLICITLY_STATED_IN_CHAPTER"
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Wpis o wystawie Andrzeja po czeskiej stronie i pytanie Zuzi, czy mogą ją zobaczyć",
+      "date_status": "DATE_EXPLICITLY_STATED_IN_CHAPTER"
     },
     {
       "id": "WER-CH50",
       "campaign_id": "weronika",
       "chapter_number": 50,
       "act": "III",
-      "act_title": null,
+      "act_title": "PROTOKÓŁ WŁADZY",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -5601,19 +5683,40 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "We wrześniu 2024 roku Weronika odprowadza Zuzię do szkoły. Przy wejściu inna matka wspomina, że widziała w internecie zdjęcia z warszawskiego protestu ojców, w którym — według publikacji — uczestniczył Andrzej. Weronika nie była na miejscu, nie rozpoznaje twarzy na fotografiach i nie zna przebiegu wydarzenia, rozmów ani motywacji uczestników. W rozmowie przy szkolnej furtce mówi, że dzieci nie powinny być wciągane w demonstracje dorosłych. Później ogląda w telefonie zdjęcia mężczyzn z transparentami, ale sama przyznaje, że nie może ustalić szczegółów protestu ani tego, co Andrzej mówił. Dawid odpisuje jej, że nie ma czasu zajmować się Andrzejem. Po odebraniu Zuzi ze szkoły matka mówi córce, że ojciec był na zgromadzeniu, bo lubi, gdy ludzie na niego patrzą. Zuzia odpowiada, że może chciał, żeby ludzie go usłyszeli. Wieczorem pyta, czy ktoś może być słyszany z daleka i czy słychać, kiedy ktoś naprawdę tęskni. Weronika nie daje jej konkretnej odpowiedzi. Rozdział nie ustala, kto powiedział Zuzi o proteście, ani nie przedstawia samego wydarzenia z perspektywy jego uczestników; jego obraz pochodzi wyłącznie z relacji osób trzecich i materiałów internetowych widzianych przez Weronikę.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Dawid",
+        "Lara",
+        "inna matka ze szkoły (bez imienia)",
+        "Andrzej (wspominany jako uczestnik protestu)"
+      ],
+      "dates": [
+        "wrzesień 2024 — dokładny dzień protestu i rozmowy przy szkole niepodany"
+      ],
+      "locations": [
+        "Cieszyn — szkoła Zuzi i wejście przy szkolnej furtce",
+        "Cieszyn — samochód Weroniki",
+        "Cieszyn — mieszkanie Dawida"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          541,
+          546
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED"
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Informacja o warszawskim proteście ojców i pytania Zuzi o to, czy tęsknotę można usłyszeć",
+      "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED"
     },
     {
       "id": "WER-CH51",
@@ -6412,11 +6515,11 @@
       "bonus_chapters_reviewed": 0
     },
     "weronika": {
-      "chapters_reviewed": 45,
+      "chapters_reviewed": 50,
       "chapters_total": 70,
       "bonus_chapters_total": 3,
       "bonus_chapters_reviewed": 0,
-      "completed_source_chapters": 45,
+      "completed_source_chapters": 50,
       "total_source_chapters": 70
     }
   },
