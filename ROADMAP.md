@@ -277,7 +277,9 @@ SRC-001 został zamknięty po jawnych decyzjach autora. P01 nadal trwa; tylko pi
 
 ### P08 — Produkcja wszystkich 146 grywalnych rozdziałów (punkt po punkcie)
 
-Zakres P08 obejmuje 140 rozdziałów głównych oraz 6 rozdziałów bonusowych post-game. Liczba 143 oznacza wyłącznie rekordy indeksu źródłowego (70 rozdziałów Andrzeja + 70 głównych rozdziałów Weroniki + 3 źródłowe rozdziały Aktu Łaski); nie jest liczbą wszystkich slotów grywalnych. Trzy bonusy Andrzeja są dodatkowymi treściami gry i nie tworzą nowych rozdziałów książki.\n\nKażdy wiersz to osobny punkt realizowany sekwencyjnie. W obrębie rozdziału obowiązuje ten sam pełny pipeline: źródło → scenariusz → graf wyborów → lokacje → storyboard → modele/animacje → audio/napisy → implementacja → testy → profilowanie → zapis i odbiór. Nie rozpoczynać kolejnego rozdziału, dopóki aktualny nie spełni DoD.
+Zakres P08 obejmuje 140 rozdziałów głównych oraz 6 rozdziałów bonusowych post-game. Liczba 143 oznacza wyłącznie rekordy indeksu źródłowego (70 rozdziałów Andrzeja + 70 głównych rozdziałów Weroniki + 3 źródłowe rozdziały Aktu Łaski); nie jest liczbą wszystkich slotów grywalnych. Trzy bonusy Andrzeja są dodatkowymi treściami gry i nie tworzą nowych rozdziałów książki.
+
+Każdy wiersz to osobny punkt realizowany sekwencyjnie. W obrębie rozdziału obowiązuje ten sam pełny pipeline: źródło → scenariusz → graf wyborów → lokacje → storyboard → modele/animacje → audio/napisy → implementacja → testy → profilowanie → zapis i odbiór. Nie rozpoczynać kolejnego rozdziału, dopóki aktualny nie spełni DoD.
 
 #### 8A. Kampania Andrzeja — Człowiek Roku (70 rozdziałów)
 
@@ -679,4 +681,5 @@ Zakres bieżącego punktu:
 
 | Wersja | Zmiana |
 |---|---|
-| 1.0 | Utworzenie nadrzędnej roadmapy; objęcie dwóch książek, 143 rekordów indeksu źródłowego, 140 rozdziałów głównych, sześciu bonusów post-game (146 slotów grywalnych), 82 rekordów dodatków i trzech DLC |\n| 1.1 | Ujednolicenie liczby grywalnych rozdziałów i indeksu źródeł; doprecyzowanie kryteriów QA/release; aktualizacja postępu SRC-002 do 110/140 rozdziałów głównych po przeglądzie WER-CH36–40 |
+| 1.0 | Utworzenie nadrzędnej roadmapy; objęcie dwóch książek, 143 rekordów indeksu źródłowego, 140 rozdziałów głównych, sześciu bonusów post-game (146 slotów grywalnych), 82 rekordów dodatków i trzech DLC |
+| 1.1 | Ujednolicenie liczby grywalnych rozdziałów i indeksu źródeł; doprecyzowanie kryteriów QA/release; aktualizacja postępu SRC-002 do 110/140 rozdziałów głównych po przeglądzie WER-CH36–40 |
