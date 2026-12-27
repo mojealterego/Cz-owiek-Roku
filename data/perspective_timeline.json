@@ -18,9 +18,9 @@
   },
   "scope": {
     "main_chapter_count": 140,
-    "events_registered": 15,
+    "events_registered": 18,
     "completion_claimed": false,
-    "note": "Pierwszy zestaw zdarzeń wspólnych i rozbieżnych. Nie stanowi kompletnej osi wszystkich 140 rozdziałów."
+    "note": "SRC-003 nadal IN_PROGRESS; zdarzenia obejmują obie perspektywy, ale nie są jeszcze kompletną osią wszystkich 140 rozdziałów."
   },
   "canonical_rules": [
     "Każda kampania zachowuje własną narrację, dostęp do zdarzeń i ograniczenia wiedzy.",
@@ -454,6 +454,87 @@
       ]
     },
     {
+      "id": "EVT-2024-03-03-EMERGENCY-INTERVENTION",
+      "date": {
+        "value": "2024-03-03",
+        "precision": "NIGHT_WITH_POSSIBLE_CROSSING_TO_2024-03-04",
+        "exact_day": "NIGHT_OF_3_TO_4_MARCH"
+      },
+      "location": {
+        "name": "Mieszkanie rodzinne przy ul. Konopnickiej, Cieszyn",
+        "precision": "ADDRESS_STATED_IN_WERONIKA_SOURCE"
+      },
+      "classification": "SHARED_EVENT_WITH_CONFLICTING_INTERPRETATIONS",
+      "source_alignment": "SHARED_ACTIONS; INTENT_AND_REASON_FOR_CALL_UNRESOLVED",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH14"
+          ],
+          "account_mode": "FIRST_PERSON_PARTICIPANT",
+          "summary": "Andrzej opisuje kłótnię po odtworzeniu nagrania Zuzi i własną wypowiedź o niemożności życia bez żony. Weronika interpretuje ją jako groźbę samobójczą i wzywa służby; policjanci i ratownicy przyjeżdżają do mieszkania.",
+          "limitations": [
+            "Motywacja Andrzeja i jego zamiar są opisywane wyłącznie przez niego; jego interpretacja reakcji Weroniki nie stanowi niezależnego ustalenia."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH14"
+          ],
+          "account_mode": "FIRST_PERSON_PARTICIPANT_AND_CALLER",
+          "summary": "Weronika opisuje obustronną kłótnię, wypowiedź Andrzeja o niemożności życia bez niej oraz własną obawę, że może on skrzywdzić siebie lub domowników. Wzywa służby i przedstawia funkcjonariuszom wybrany fragment rozmowy.",
+          "limitations": [
+            "Narratorka sama zaznacza, że nie może wiedzieć, co Andrzej naprawdę zamierzał; rozdział nie jest protokołem interwencji."
+          ]
+        }
+      ],
+      "shared_core": [
+        "W nocy z 3 na 4 marca 2024 w mieszkaniu doszło do kłótni po odtworzeniu nagrania Zuzi.",
+        "Wypowiedź Andrzeja o niemożności życia bez Weroniki poprzedza wezwanie służb.",
+        "Policja i ratownicy przyjeżdżają do mieszkania."
+      ],
+      "differences": [
+        {
+          "topic": "Interpretacja wypowiedzi i motywacja wezwania",
+          "andrzej": "Opisuje wypowiedź jako rozpaczliwą deklarację w kontekście próby ratowania małżeństwa.",
+          "weronika": "Interpretuje ją jako potencjalną groźbę samobójczą i obawia się także o bezpieczeństwo domowników.",
+          "assessment": "Nie rozstrzygać rzeczywistego zamiaru Andrzeja ani prawidłowości zgłoszenia na podstawie dwóch narracji."
+        }
+      ],
+      "canonical_rule": "KEEP_INTENT_UNRESOLVED_AND_ATTRIBUTE_EACH_INTERPRETATION",
+      "unresolved_questions": [
+        "Końcowe ustalenia służb i formalny wynik interwencji nie są przedstawione w tych rozdziałach."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH14",
+          "source_pdf_pages": [
+            74,
+            88
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_PARTICIPANT",
+          "account_summary": "Andrzej opisuje własne słowa i przyjazd służb.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH14",
+          "source_pdf_pages": [
+            129,
+            143
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_PARTICIPANT_AND_CALLER",
+          "account_summary": "Weronika opisuje własną decyzję o wezwaniu służb i przebieg interwencji.",
+          "limitations": []
+        }
+      ]
+    },
+    {
       "id": "EVT-2024-03-03-ZUZIA-RECORDING",
       "date": {
         "value": "2024-03-03",
@@ -560,82 +641,345 @@
       ]
     },
     {
-      "id": "EVT-2024-03-03-EMERGENCY-INTERVENTION",
+      "id": "EVT-2024-04-03-MEDIATION",
       "date": {
-        "value": "2024-03-03",
-        "precision": "NIGHT_WITH_POSSIBLE_CROSSING_TO_2024-03-04",
-        "exact_day": "NIGHT_OF_3_TO_4_MARCH"
+        "value": "2024-04-03",
+        "precision": "DAY",
+        "exact_day": "STATED_IN_BOTH_CAMPAIGNS"
       },
       "location": {
-        "name": "Mieszkanie rodzinne przy ul. Konopnickiej, Cieszyn",
-        "precision": "ADDRESS_STATED_IN_WERONIKA_SOURCE"
+        "name": "Cieszyn — biuro mediatora w biurowcu; dokładny adres niepodany",
+        "precision": "CITY_AND_BUILDING_TYPE"
       },
-      "classification": "SHARED_EVENT_WITH_CONFLICTING_INTERPRETATIONS",
-      "source_alignment": "SHARED_ACTIONS; INTENT_AND_REASON_FOR_CALL_UNRESOLVED",
+      "classification": "SHARED_PROCEDURAL_EVENT_WITH_ONE_PARTY_ABSENT",
+      "source_alignment": "Andrzej attended; Weronika intentionally did not attend",
       "perspectives": [
         {
           "campaign_id": "andrzej",
           "source_chapters": [
-            "AND-CH14"
+            "AND-CH27",
+            "AND-CH28"
           ],
-          "account_mode": "FIRST_PERSON_PARTICIPANT",
-          "summary": "Andrzej opisuje kłótnię po odtworzeniu nagrania Zuzi i własną wypowiedź o niemożności życia bez żony. Weronika interpretuje ją jako groźbę samobójczą i wzywa służby; policjanci i ratownicy przyjeżdżają do mieszkania.",
+          "account_mode": "FIRST_PERSON_ATTENDANCE_AND_FOLLOW_UP",
+          "summary": "Andrzej po wypisie ze szpitala przyjeżdża z ojcem do biura mediatora, deklaruje gotowość uzgodnienia kontaktów z Zuzią i czeka około dwudziestu minut. Weronika nie przychodzi; mediator dzwoni, ale połączenie trafia na pocztę głosową. Wieczorem Andrzej informuje o tym chorą matkę.",
           "limitations": [
-            "Motywacja Andrzeja i jego zamiar są opisywane wyłącznie przez niego; jego interpretacja reakcji Weroniki nie stanowi niezależnego ustalenia."
+            "Oceny intencji Weroniki i mediatora są interpretacją Andrzeja; brak notatki mediatora."
           ]
         },
         {
           "campaign_id": "weronika",
           "source_chapters": [
-            "WER-CH14"
+            "WER-CH26",
+            "WER-CH27"
           ],
-          "account_mode": "FIRST_PERSON_PARTICIPANT_AND_CALLER",
-          "summary": "Weronika opisuje obustronną kłótnię, wypowiedź Andrzeja o niemożności życia bez niej oraz własną obawę, że może on skrzywdzić siebie lub domowników. Wzywa służby i przedstawia funkcjonariuszom wybrany fragment rozmowy.",
+          "account_mode": "FIRST_PERSON_NONATTENDANCE_AND_INTENT",
+          "summary": "Weronika dzień wcześniej przygotowuje dokumenty i świadomie postanawia nie uczestniczyć w mediacji. 3 kwietnia pozostaje w hostelu z Zuzią, nie jedzie do biura i nie oddzwania; przyznaje, że nie wie, co dokładnie wydarzyło się po drugiej stronie.",
           "limitations": [
-            "Narratorka sama zaznacza, że nie może wiedzieć, co Andrzej naprawdę zamierzał; rozdział nie jest protokołem interwencji."
+            "Nie jest świadkiem przebiegu spotkania ani reakcji Andrzeja."
           ]
         }
       ],
       "shared_core": [
-        "W nocy z 3 na 4 marca 2024 w mieszkaniu doszło do kłótni po odtworzeniu nagrania Zuzi.",
-        "Wypowiedź Andrzeja o niemożności życia bez Weroniki poprzedza wezwanie służb.",
-        "Policja i ratownicy przyjeżdżają do mieszkania."
+        "Mediację zaplanowano na 3 kwietnia 2024 w Cieszynie.",
+        "Andrzej stawił się; Weronika świadomie nie przyszła.",
+        "Nie zawarto porozumienia."
       ],
       "differences": [
         {
-          "topic": "Interpretacja wypowiedzi i motywacja wezwania",
-          "andrzej": "Opisuje wypowiedź jako rozpaczliwą deklarację w kontekście próby ratowania małżeństwa.",
-          "weronika": "Interpretuje ją jako potencjalną groźbę samobójczą i obawia się także o bezpieczeństwo domowników.",
-          "assessment": "Nie rozstrzygać rzeczywistego zamiaru Andrzeja ani prawidłowości zgłoszenia na podstawie dwóch narracji."
+          "topic": "Dostęp do zdarzenia",
+          "andrzej": "Opisuje własną obecność, rozmowę i oczekiwanie.",
+          "weronika": "Opisuje decyzję o nieobecności i nie zna przebiegu spotkania.",
+          "assessment": "Asymetryczny dostęp; nie przypisywać Weronice szczegółów ze spotkania."
+        },
+        {
+          "topic": "Intencja nieobecności",
+          "andrzej": "Interpretuje ją jako odrzucenie.",
+          "weronika": "Przyznaje, że nieobecność była świadomą decyzją.",
+          "assessment": "Zachować dwie perspektywy, nie tworzyć jednej diagnozy."
         }
       ],
-      "canonical_rule": "KEEP_INTENT_UNRESOLVED_AND_ATTRIBUTE_EACH_INTERPRETATION",
+      "canonical_rule": "PRESERVE_ATTENDANCE_ASYMMETRY_AND_INTENTIONAL_NONATTENDANCE",
       "unresolved_questions": [
-        "Końcowe ustalenia służb i formalny wynik interwencji nie są przedstawione w tych rozdziałach."
+        "Brak notatki mediatora i dokumentacji próby mediacji."
       ],
       "source_refs": [
         {
           "campaign_id": "andrzej",
-          "chapter_id": "AND-CH14",
+          "chapter_id": "AND-CH27",
           "source_pdf_pages": [
-            74,
-            88
+            136,
+            139
           ],
           "source_status": "canonical text edition confirmed by author",
-          "account_mode": "FIRST_PERSON_PARTICIPANT",
-          "account_summary": "Andrzej opisuje własne słowa i przyjazd służb.",
+          "account_mode": "FIRST_PERSON_ATTENDANCE",
+          "account_summary": "Andrzej opisuje własny przyjazd i oczekiwanie.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH28",
+          "source_pdf_pages": [
+            140,
+            143
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "SAME_DAY_FOLLOW_UP",
+          "account_summary": "Andrzej relacjonuje wieczorny telefon do Renaty.",
           "limitations": []
         },
         {
           "campaign_id": "weronika",
-          "chapter_id": "WER-CH14",
+          "chapter_id": "WER-CH26",
           "source_pdf_pages": [
-            129,
-            143
+            260,
+            271
           ],
           "source_status": "canonical text edition confirmed by author",
-          "account_mode": "FIRST_PERSON_PARTICIPANT_AND_CALLER",
-          "account_summary": "Weronika opisuje własną decyzję o wezwaniu służb i przebieg interwencji.",
+          "account_mode": "PREPARATION_FOR_NONATTENDANCE",
+          "account_summary": "Weronika opisuje przygotowania i decyzję o nieobecności.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH27",
+          "source_pdf_pages": [
+            272,
+            282
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_NONATTENDANCE",
+          "account_summary": "Weronika opisuje dzień mediacji spędzony w hostelu.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2024-04-05-MOVING-AND-ALTERCATION",
+      "date": {
+        "value": "2024-04-05",
+        "precision": "DAY",
+        "exact_day": "STATED_IN_BOTH_CAMPAIGNS"
+      },
+      "location": {
+        "name": "Cieszyn — mieszkanie przy ul. Konopnickiej, drugie piętro i klatka schodowa",
+        "precision": "STREET_AND_BUILDING_STATED"
+      },
+      "classification": "SHARED_SCENE_WITH_DISPUTED_PROPERTY_AND_MOTIVES",
+      "source_alignment": "Both narrators directly present; physical actions align while motives and property status differ",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH29"
+          ],
+          "account_mode": "FIRST_PERSON_DIRECT_PARTICIPATION",
+          "summary": "Andrzej przyjeżdża do mieszkania i zastaje Weronikę z Dawidem wynoszących sprzęt, dyski, nagrody i kopertę. Gdy próbuje nagrywać zajście, Weronika kopie go w rękę, a telefon rozbija się o ścianę. Wiktoria interweniuje, przyjeżdża policja; po zejściu Dawida Andrzej pluje mu w twarz.",
+          "limitations": [
+            "Określenia kradzież, pułapka i własność przedmiotów są twierdzeniami/ocenami Andrzeja."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH29"
+          ],
+          "account_mode": "FIRST_PERSON_DIRECT_PARTICIPATION_AND_ADMITTED_KICK",
+          "summary": "Weronika z Dawidem wynosi pudła i sprzęt. Przy kopercie o nieustalonym dla niej właścicielu dochodzi do konfrontacji; gdy Andrzej podnosi telefon, Weronika kopie go w rękę i urządzenie rozbija się o ścianę. Wiktoria wzywa policję, a funkcjonariusz określa spór jako majątkowy.",
+          "limitations": [
+            "Weronika przyznaje kopnięcie; jej opis motywacji i własności pozostaje jej relacją."
+          ]
+        }
+      ],
+      "shared_core": [
+        "Obie narracje datują zdarzenie na 5 kwietnia 2024 i umieszczają je w mieszkaniu przy Konopnickiej.",
+        "Wynoszone są pudła, sprzęt fotograficzny, dyski i koperta.",
+        "Andrzej wchodzi do mieszkania; dochodzi do kłótni.",
+        "Weronika kopie Andrzeja w rękę, a jego telefon rozbija się o ścianę.",
+        "Wiktoria interweniuje i przyjeżdżają policjanci.",
+        "Andrzej pluje Dawidowi w twarz."
+      ],
+      "differences": [
+        {
+          "topic": "Własność rzeczy i koperty",
+          "andrzej": "Twierdzi, że przedmioty i 2 000 zł należały do niego lub matki.",
+          "weronika": "Mówi, że własność miała być wyjaśniona później i początkowo nie znała właściciela koperty.",
+          "assessment": "Nie rozstrzygać własności ani kwoty na podstawie tych narracji."
+        },
+        {
+          "topic": "Motyw nagrywania i kopnięcia",
+          "andrzej": "Opisuje własną próbę nagrywania i określa sytuację jako pułapkę.",
+          "weronika": "Opisuje własne nagrywanie i przyznaje kopnięcie jako reakcję na próbę użycia telefonu przez Andrzeja.",
+          "assessment": "Obie relacje potwierdzają fizyczny skutek; motyw i pełny kadr pozostają nieustalone."
+        }
+      ],
+      "canonical_rule": "PRESERVE_SHARED_ACTIONS; PROPERTY_AND_MOTIVE_REMAIN_UNRESOLVED",
+      "unresolved_questions": [
+        "Brak protokołu policyjnego i pełnych nagrań z obu telefonów.",
+        "Wypowiedź policjanta o majątku wspólnym nie jest orzeczeniem sądu."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH29",
+          "source_pdf_pages": [
+            144,
+            148
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_DIRECT_PARTICIPATION",
+          "account_summary": "Andrzej opisuje przyjazd, konflikt o rzeczy, kopnięcie i zniszczenie telefonu.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH29",
+          "source_pdf_pages": [
+            293,
+            303
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_DIRECT_PARTICIPATION_AND_ADMITTED_KICK",
+          "account_summary": "Weronika opisuje wynoszenie rzeczy, konfrontację, kopnięcie, telefon i policję.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2024-05-02-PROJECT-W-VERNISSAGE",
+      "date": {
+        "value": "2024-05-02",
+        "precision": "DAY",
+        "exact_day": "STATED_IN_BOTH_CAMPAIGNS"
+      },
+      "location": {
+        "name": "Restauracja „EkoTradycja”, Cieszyn — sala wystawowa",
+        "precision": "NAMED_VENUE_AND_CITY"
+      },
+      "classification": "SHARED_PUBLIC_EVENT_WITH_ASYMMETRIC_ATTENDANCE",
+      "source_alignment": "Andrzej hosts the exhibition; Weronika visits beforehand, declines the opening and later watches a recording",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH33",
+            "AND-CH34",
+            "AND-CH35",
+            "AND-CH36"
+          ],
+          "account_mode": "EXHIBITION_CREATOR_AND_HOST",
+          "summary": "Andrzej postanawia odtworzyć „Projekt W.” po usunięciu dawnego cyklu portretowego Weroniki. Prosi Wiktorię o udział, tworzy nową serię portretów, rozwiesza plakaty 30 kwietnia, montuje wystawę 1 maja i 2 maja prowadzi wernisaż.",
+          "limitations": [
+            "Oceny reakcji publiczności i motywów osób obecnych należą do narratora."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH35",
+            "WER-CH36"
+          ],
+          "account_mode": "EARLY_VISIT_AND_REMOTE_VIEWER",
+          "summary": "Weronika zauważa plakat 30 kwietnia, otrzymuje zdjęcie z datą 2 maja 1 maja, a w dniu urodzin odwiedza wcześniej restaurację i wysyła Andrzejowi sprzeciw wobec publikacji jej wizerunku. Nie uczestniczy w wieczornym otwarciu; ogląda później nagranie.",
+          "limitations": [
+            "Nie była na wieczornym wernisażu i zna jego przebieg z nagrania."
+          ]
+        }
+      ],
+      "shared_core": [
+        "2 maja 2024 w Cieszynie odbywa się wernisaż „Projektu W.” w restauracji „EkoTradycja”.",
+        "Nowa seria portretów przedstawia Wiktorię po zastąpieniu pierwotnego cyklu Weroniki.",
+        "Weronika odwiedza lokal wcześniej i sprzeciwia się publikacji własnego wizerunku.",
+        "Wieczorny wernisaż prowadzi Andrzej."
+      ],
+      "differences": [
+        {
+          "topic": "Obecność na wydarzeniu",
+          "andrzej": "Opisuje wieczorne otwarcie; Weronika i Dawid nie przybyli.",
+          "weronika": "Potwierdza brak udziału w otwarciu, ale była w lokalu wcześniej tego dnia.",
+          "assessment": "Nie pomijać wcześniejszej wizyty Weroniki."
+        },
+        {
+          "topic": "Znaczenie wystawy",
+          "andrzej": "Przedstawia projekt jako odbudowę własnej twórczości.",
+          "weronika": "Odbiera wystawę przez spór o wizerunek i rolę Wiktorii.",
+          "assessment": "Odmienne interpretacje, bez rozstrzygania motywacji."
+        }
+      ],
+      "canonical_rule": "PRESERVE_EARLY_VISIT_SEPARATELY_FROM_EVENING_OPENING",
+      "unresolved_questions": [
+        "Brak rozstrzygnięcia prawnego dotyczącego praw do wcześniejszych fotografii."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH33",
+          "source_pdf_pages": [
+            163,
+            166
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "PROJECT_DECISION",
+          "account_summary": "Andrzej opisuje decyzję o odtworzeniu projektu.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH34",
+          "source_pdf_pages": [
+            167,
+            171
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "MODEL_RECRUITMENT",
+          "account_summary": "Opisuje propozycję udziału Wiktorii.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH35",
+          "source_pdf_pages": [
+            172,
+            177
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "PREPARATION_AND_POSTERS",
+          "account_summary": "Opisuje sesje, druk, plakaty i montaż.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH36",
+          "source_pdf_pages": [
+            178,
+            182
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_HOST",
+          "account_summary": "Opisuje wernisaż.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH35",
+          "source_pdf_pages": [
+            360,
+            372
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "POSTER_OBSERVATION",
+          "account_summary": "Weronika opisuje plakat i datę wystawy.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH36",
+          "source_pdf_pages": [
+            373,
+            385
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "EARLY_VISIT_AND_RECORDING",
+          "account_summary": "Opisuje wcześniejszą wizytę, sprzeciw i nagranie.",
           "limitations": []
         }
       ]
@@ -819,6 +1163,89 @@
       ]
     },
     {
+      "id": "EVT-2025-06-END-OF-SCHOOL-YEAR",
+      "date": {
+        "value": "2025-06",
+        "precision": "MONTH",
+        "exact_day": "NOT_STATED; END_OF_SCHOOL_YEAR"
+      },
+      "location": {
+        "name": "Szkoła podstawowa Zuzi, Cieszyn; Andrzej po drugiej stronie ulicy",
+        "precision": "CITY_AND_RELATIVE_POSITION"
+      },
+      "classification": "SHARED_SCENE_FROM_OPPOSITE_POSITIONS",
+      "source_alignment": "SHARED_SPATIAL_CORE; GEST_INTENTION_UNRESOLVED",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH62"
+          ],
+          "account_mode": "FIRST_PERSON_DIRECT_OBSERVATION_FROM_DISTANCE",
+          "summary": "Andrzej stoi około stu metrów od szkoły z aparatem i widzi Zuzię w białej sukience. Odczytuje uniesienie jej dłoni jako możliwe rozpoznanie lub próbę przywitania, ale sam dopuszcza, że to może być projekcja jego pragnienia. Dawid obraca dziewczynkę i zasłania widok; Andrzej opuszcza aparat i odchodzi.",
+          "limitations": [
+            "Narrator przyznaje, że nie zna znaczenia gestu Zuzi."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH62"
+          ],
+          "account_mode": "FIRST_PERSON_DIRECT_OBSERVATION_FROM_EVENT_SIDE",
+          "summary": "Weronika widzi Andrzeja z aparatem około stu metrów od szkoły. Zuzia lekko unosi dłoń, lecz matka nie wie, czy to przywitanie, czy próba rozpoznania. Dawid obraca córkę, zasłaniając jej widok; Weronika każe mu zdjąć rękę.",
+          "limitations": [
+            "Nie ustalono, co fotografował Andrzej ani co oznaczał gest Zuzi."
+          ]
+        }
+      ],
+      "shared_core": [
+        "Obie perspektywy umieszczają zdarzenie przy zakończeniu roku szkolnego w czerwcu 2025.",
+        "Andrzej znajduje się około stu metrów od szkoły z aparatem.",
+        "Zuzia unosi dłoń; Dawid obraca ją i zasłania widok.",
+        "Nie dochodzi do bezpośredniego kontaktu."
+      ],
+      "differences": [
+        {
+          "topic": "Znaczenie uniesionej dłoni",
+          "andrzej": "Rozważa, czy córka go rozpoznała i chciała przywitać, ale nie jest pewien.",
+          "weronika": "Nie potrafi stwierdzić, czy córka chciała pomachać, czy tylko sprawdzała, kogo widzi.",
+          "assessment": "Obie narracje utrzymują niepewność; nie zamieniać gestu w potwierdzony kontakt."
+        }
+      ],
+      "canonical_rule": "PRESERVE_AMBIGUOUS_GESTURE_AND_NO_CONTACT",
+      "unresolved_questions": [
+        "Dokładna data zakończenia roku szkolnego nie została podana w rozdziałach.",
+        "Nie ustalać, czy Andrzej wykonał zdjęcie."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH62",
+          "source_pdf_pages": [
+            269,
+            271
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_DIRECT_OBSERVATION_FROM_DISTANCE",
+          "account_summary": "Andrzej opisuje scenę z miejsca obserwacji po przeciwnej stronie ulicy.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH62",
+          "source_pdf_pages": [
+            635,
+            641
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_DIRECT_OBSERVATION_FROM_EVENT_SIDE",
+          "account_summary": "Weronika opisuje uroczystość i własną obserwację Andrzeja z odległości.",
+          "limitations": []
+        }
+      ]
+    },
+    {
       "id": "EVT-2025-06-19-CORPUS-ICECREAM-ENCOUNTER",
       "date": {
         "value": "2025-06-19",
@@ -901,89 +1328,6 @@
           "source_status": "canonical text edition confirmed by author",
           "account_mode": "SECONDARY_ACCOUNT_AND_CHILD_REPORT",
           "account_summary": "Weronika wprost przyznaje, że nie widziała samego spotkania.",
-          "limitations": []
-        }
-      ]
-    },
-    {
-      "id": "EVT-2025-06-END-OF-SCHOOL-YEAR",
-      "date": {
-        "value": "2025-06",
-        "precision": "MONTH",
-        "exact_day": "NOT_STATED; END_OF_SCHOOL_YEAR"
-      },
-      "location": {
-        "name": "Szkoła podstawowa Zuzi, Cieszyn; Andrzej po drugiej stronie ulicy",
-        "precision": "CITY_AND_RELATIVE_POSITION"
-      },
-      "classification": "SHARED_SCENE_FROM_OPPOSITE_POSITIONS",
-      "source_alignment": "SHARED_SPATIAL_CORE; GEST_INTENTION_UNRESOLVED",
-      "perspectives": [
-        {
-          "campaign_id": "andrzej",
-          "source_chapters": [
-            "AND-CH62"
-          ],
-          "account_mode": "FIRST_PERSON_DIRECT_OBSERVATION_FROM_DISTANCE",
-          "summary": "Andrzej stoi około stu metrów od szkoły z aparatem i widzi Zuzię w białej sukience. Odczytuje uniesienie jej dłoni jako możliwe rozpoznanie lub próbę przywitania, ale sam dopuszcza, że to może być projekcja jego pragnienia. Dawid obraca dziewczynkę i zasłania widok; Andrzej opuszcza aparat i odchodzi.",
-          "limitations": [
-            "Narrator przyznaje, że nie zna znaczenia gestu Zuzi."
-          ]
-        },
-        {
-          "campaign_id": "weronika",
-          "source_chapters": [
-            "WER-CH62"
-          ],
-          "account_mode": "FIRST_PERSON_DIRECT_OBSERVATION_FROM_EVENT_SIDE",
-          "summary": "Weronika widzi Andrzeja z aparatem około stu metrów od szkoły. Zuzia lekko unosi dłoń, lecz matka nie wie, czy to przywitanie, czy próba rozpoznania. Dawid obraca córkę, zasłaniając jej widok; Weronika każe mu zdjąć rękę.",
-          "limitations": [
-            "Nie ustalono, co fotografował Andrzej ani co oznaczał gest Zuzi."
-          ]
-        }
-      ],
-      "shared_core": [
-        "Obie perspektywy umieszczają zdarzenie przy zakończeniu roku szkolnego w czerwcu 2025.",
-        "Andrzej znajduje się około stu metrów od szkoły z aparatem.",
-        "Zuzia unosi dłoń; Dawid obraca ją i zasłania widok.",
-        "Nie dochodzi do bezpośredniego kontaktu."
-      ],
-      "differences": [
-        {
-          "topic": "Znaczenie uniesionej dłoni",
-          "andrzej": "Rozważa, czy córka go rozpoznała i chciała przywitać, ale nie jest pewien.",
-          "weronika": "Nie potrafi stwierdzić, czy córka chciała pomachać, czy tylko sprawdzała, kogo widzi.",
-          "assessment": "Obie narracje utrzymują niepewność; nie zamieniać gestu w potwierdzony kontakt."
-        }
-      ],
-      "canonical_rule": "PRESERVE_AMBIGUOUS_GESTURE_AND_NO_CONTACT",
-      "unresolved_questions": [
-        "Dokładna data zakończenia roku szkolnego nie została podana w rozdziałach.",
-        "Nie ustalać, czy Andrzej wykonał zdjęcie."
-      ],
-      "source_refs": [
-        {
-          "campaign_id": "andrzej",
-          "chapter_id": "AND-CH62",
-          "source_pdf_pages": [
-            269,
-            271
-          ],
-          "source_status": "canonical text edition confirmed by author",
-          "account_mode": "FIRST_PERSON_DIRECT_OBSERVATION_FROM_DISTANCE",
-          "account_summary": "Andrzej opisuje scenę z miejsca obserwacji po przeciwnej stronie ulicy.",
-          "limitations": []
-        },
-        {
-          "campaign_id": "weronika",
-          "chapter_id": "WER-CH62",
-          "source_pdf_pages": [
-            635,
-            641
-          ],
-          "source_status": "canonical text edition confirmed by author",
-          "account_mode": "FIRST_PERSON_DIRECT_OBSERVATION_FROM_EVENT_SIDE",
-          "account_summary": "Weronika opisuje uroczystość i własną obserwację Andrzeja z odległości.",
           "limitations": []
         }
       ]
