@@ -11,21 +11,21 @@
     "bonus_slots_excluded": 6
   },
   "summary": {
-    "chapters_with_at_least_one_event_link": 83,
-    "chapters_pending_cross_campaign_alignment": 57,
+    "chapters_with_at_least_one_event_link": 87,
+    "chapters_pending_cross_campaign_alignment": 53,
     "exact_date_overlap_candidates": 51,
     "candidates_linked": 37,
     "candidates_pending_source_review": 0,
     "by_campaign": {
       "andrzej": {
         "total": 70,
-        "linked": 42,
-        "pending": 28
+        "linked": 44,
+        "pending": 26
       },
       "weronika": {
         "total": 70,
-        "linked": 41,
-        "pending": 29
+        "linked": 43,
+        "pending": 27
       }
     },
     "candidates_related_sequence": 1,
@@ -407,8 +407,10 @@
         "Wielka Sobota 2024 — data dzienna niepodana w treści rozdziału"
       ],
       "exact_dates": [],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-03-30-CHOCOLATE-HARE-DELIVERY"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "AND-CH24",
@@ -421,8 +423,10 @@
         "noc Wielkanocy 2024 — dokładna data dzienna niepodana"
       ],
       "exact_dates": [],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-03-31-EASTER-NIGHT-PARALLEL"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "AND-CH25",
@@ -1581,8 +1585,10 @@
       "exact_dates": [
         "2024-03-30"
       ],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-03-30-CHOCOLATE-HARE-DELIVERY"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "WER-CH24",
@@ -1600,8 +1606,10 @@
         "2024-03-31",
         "2024-04-01"
       ],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-03-31-EASTER-NIGHT-PARALLEL"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "WER-CH25",
@@ -3061,7 +3069,7 @@
       "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano osobne perspektywy i ograniczenia wiedzy."
     }
   ],
-  "timeline_event_count": 41,
+  "timeline_event_count": 43,
   "last_recalculated_from_timeline_commit": "pending-current-timeline-update",
   "last_recalculated_note": "Recalculated after adding February–June 2024 events. Exact-date overlap candidates not confirmed in both source passages remain pending and are never auto-merged."
 }
