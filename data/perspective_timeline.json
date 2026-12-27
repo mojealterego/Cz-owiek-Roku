@@ -457,7 +457,7 @@
       "id": "EVT-2024-03-03-EMERGENCY-INTERVENTION",
       "date": {
         "value": "2024-03-03",
-        "precision": "NIGHT_WITH_POSSIBLE_CROSSING_TO_2024-03-04",
+        "precision": "NIGHT_WITH_POSSIBLE_CROSSING",
         "exact_day": "NIGHT_OF_3_TO_4_MARCH"
       },
       "location": {
