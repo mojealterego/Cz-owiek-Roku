@@ -1,6 +1,6 @@
 # THE BETTER NARATIVE — MASTER ROADMAP
 
-**Wersja:** 1.7  
+**Wersja:** 1.8  
 **Data bazowa:** 2026-12-25  
 **Repozytorium:** mojealterego/Cz-owiek-Roku  
 **Gałąź wykonawcza:** main — jedyna dozwolona  
@@ -699,9 +699,4 @@ P02 pozostaje zablokowane. P01 trwa do ukończenia SRC-003…SRC-008 oraz spełn
 | 1.5 | Rozszerzenie walidatora o kontrolę indeksu 140 rozdziałów; dodanie testów pokrycia, aktualności referencji i ochrony przed fałszywym scaleniem kandydatów; łącznie 15 przypadków testowych |
 | 1.6 | Ręczne rozstrzygnięcie 14 kandydatów datowych: 1 powiązana sekwencja bez scalania i 13 przypadków bez wspólnej sceny; zachowanie 37 wcześniejszych potwierdzonych powiązań |
 | 1.7 | Korekta AND-CH12/WER-CH13: wspólny powrót dotyczy AND-CH13/WER-CH13; indeks kandydatów waliduje teraz dokładną parę źródłową i rozróżnia statusy rozstrzygnięć |
-
-
-
-
-
-
+| 1.8 | Dodanie czterech zdarzeń z lutego 2024 na podstawie porównania rozdziałów AND-CH03–05 i WER-CH03–05; pokrycie rozdziałów wzrosło do 77/140 |
