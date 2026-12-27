@@ -18,7 +18,7 @@
   },
   "scope": {
     "main_chapter_count": 140,
-    "events_registered": 40,
+    "events_registered": 41,
     "completion_claimed": false,
     "note": "SRC-003 nadal IN_PROGRESS. Oś czasu obejmuje potwierdzone sceny wspólne oraz jawnie rozdzielone zdarzenia równoległe; pokrycie wszystkich wydarzeń 140 rozdziałów nadal wymaga przeglądu."
   },
@@ -375,6 +375,96 @@
           "source_status": "canonical text edition confirmed by author",
           "account_mode": "FIRST_PERSON_AT_TABLE",
           "account_summary": "Weronika opisuje kolację i własne rozważania o znaczeniu wypowiedzi Lary.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2024-02-FAMILY-SLEEPING-ARRANGEMENT",
+      "date": {
+        "value": "2024-02",
+        "precision": "MONTH",
+        "exact_day": "NOT_STATED"
+      },
+      "location": {
+        "name": "Cieszyn — mieszkanie rodzinne przy ul. Konopnickiej, sypialnia, salon i pokój Zuzi",
+        "precision": "STREET_AND_ROOMS"
+      },
+      "classification": "SHARED_DOMESTIC_SCENE_WITH_DISPUTED_INTERPRETATION",
+      "source_alignment": "Both narrators directly describe the sleeping arrangement after Renata remains at the family home",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH08"
+          ],
+          "account_mode": "FIRST_PERSON_HUSBAND_AND_SON",
+          "summary": "Andrzej opisuje, że po wcześniejszym wyjeździe Wiesława jego matka Renata pozostaje w mieszkaniu. Wieczorem Weronika zarządza, że Renata, Weronika i Zuzia śpią w sypialni, Marek na kanapie w salonie, a Andrzej ma spać na podłodze w pokoju córki lub gdzie indziej. Renata protestuje, wskazując, że Andrzej jest u siebie w domu.",
+          "limitations": [
+            "Oceny intencji Weroniki i znaczenia przydziału miejsc pozostają interpretacją Andrzeja."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH08"
+          ],
+          "account_mode": "FIRST_PERSON_HOST_AND_PARTNER",
+          "summary": "Weronika opisuje pozostanie Renaty i Marka w mieszkaniu po wcześniejszym wyjeździe Wiesława. Decyduje, że Renata będzie spała z nią i Zuzią, Marek na kanapie, a Andrzej w pokoju Zuzi na podłodze. Gdy Renata protestuje, Weronika podtrzymuje decyzję i mówi, że nie będzie spała z mężem w jednym łóżku.",
+          "limitations": [
+            "Narratorka przedstawia własne uzasadnienie i interpretację sytuacji; nie należy dopisywać niezależnego rozstrzygnięcia co do prawa do lokalu."
+          ]
+        }
+      ],
+      "shared_core": [
+        "Renata pozostaje w mieszkaniu rodzinnym, a Wiesław wyjeżdża wcześniej.",
+        "Weronika ustala podział miejsc do spania dla Renaty, Marka, Zuzi i Andrzeja.",
+        "Andrzej ma spać poza sypialnią, na podłodze w pokoju córki lub w innym miejscu.",
+        "Renata protestuje i wskazuje, że Andrzej jest u siebie w domu.",
+        "Weronika odmawia wspólnego spania z Andrzejem."
+      ],
+      "differences": [
+        {
+          "topic": "Znaczenie przydziału miejsc",
+          "andrzej": "Odbiera decyzję jako upokorzenie we własnym domu.",
+          "weronika": "Przedstawia ją jako realizację granicy dotyczącej wspólnego łóżka.",
+          "assessment": "Zachować obie oceny; wspólne są słowa i przydział miejsc."
+        },
+        {
+          "topic": "Reakcja Renaty",
+          "andrzej": "Opisuje protest matki jako obronę jego pozycji w domu.",
+          "weronika": "Przedstawia protest Renaty jako ingerencję w jej decyzję małżeńską.",
+          "assessment": "Nie przypisywać Renacie motywacji wykraczającej poza wypowiedziane zdania."
+        }
+      ],
+      "canonical_rule": "RECORD_SLEEPING_ASSIGNMENT_AND_QUOTED_OBJECTIONS; DO_NOT_INFER_PROPERTY_RIGHTS",
+      "unresolved_questions": [
+        "Dokładny dzień lutego nie jest podany.",
+        "Nie ustalać formalnego statusu własności mieszkania na podstawie tej sceny."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH08",
+          "source_pdf_pages": [
+            46,
+            49
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_HUSBAND_AND_SON",
+          "account_summary": "Andrzej opisuje spacer z matką i wieczorny przydział miejsc do spania.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH08",
+          "source_pdf_pages": [
+            86,
+            92
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_HOST_AND_PARTNER",
+          "account_summary": "Weronika opisuje pozostanie Renaty i Marka oraz własną decyzję o miejscach do spania.",
           "limitations": []
         }
       ]
