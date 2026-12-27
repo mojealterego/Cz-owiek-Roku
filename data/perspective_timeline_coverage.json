@@ -14,8 +14,8 @@
     "chapters_with_at_least_one_event_link": 71,
     "chapters_pending_cross_campaign_alignment": 69,
     "exact_date_overlap_candidates": 51,
-    "candidates_linked": 37,
-    "candidates_pending_source_review": 14,
+    "candidates_linked": 1,
+    "candidates_pending_source_review": 0,
     "by_campaign": {
       "andrzej": {
         "total": 70,
@@ -27,7 +27,9 @@
         "linked": 35,
         "pending": 35
       }
-    }
+    },
+    "candidates_related_sequence": 1,
+    "candidates_resolved_no_shared_scene": 49
   },
   "policy": [
     "A chapter linked to one event is only partially aligned; this does not prove that all events in that chapter have been reviewed.",
@@ -2325,10 +2327,10 @@
         "AND-CH06",
         "WER-CH06"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach.",
-      "linked_event_id": "EVT-2024-02-20-KIDDY-PARK",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH06-WER-CH09",
@@ -2339,10 +2341,10 @@
         "AND-CH06",
         "WER-CH09"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
-      "linked_event_id": "EVT-2024-02-20-KIDDY-PARK",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH07-WER-CH07",
@@ -2353,10 +2355,10 @@
         "AND-CH07",
         "WER-CH07"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach.",
-      "linked_event_id": "EVT-2024-02-24-PARENTS-VISIT",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH07-WER-CH09",
@@ -2367,10 +2369,10 @@
         "AND-CH07",
         "WER-CH09"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
-      "linked_event_id": "EVT-2024-02-24-PARENTS-VISIT",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH09-WER-CH09",
@@ -2381,10 +2383,10 @@
         "AND-CH09",
         "WER-CH09"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
-      "linked_event_id": "EVT-2024-02-24-ANDRZEJ-DAWID-PHONE-CALL",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH09-WER-CH10",
@@ -2395,10 +2397,10 @@
         "AND-CH09",
         "WER-CH10"
       ],
-      "status": "PENDING_SOURCE_PASSAGE_COMPARISON",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
       "linked_event_id": null,
-      "resolution_note": "Zgodność daty jest wyłącznie sygnałem wyszukiwania. Nie łączyć bez porównania właściwych fragmentów obu PDF."
+      "resolution_note": "AND-CH09 wspomina wiadomości z 25 lutego i wcześniejszy telefon do Dawida; WER-CH10 opisuje własną kłótnię z 25 lutego oraz późniejsze spotkanie i zawiadomienie. Brak potwierdzenia, że oba rozdziały opisują tę samą scenę."
     },
     {
       "candidate_id": "CAND-AND-CH10-WER-CH09",
@@ -2409,10 +2411,10 @@
         "AND-CH10",
         "WER-CH09"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
-      "linked_event_id": "EVT-2024-02-26-CAFE-MONIKA",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH10-WER-CH10",
@@ -2424,10 +2426,10 @@
         "AND-CH10",
         "WER-CH10"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach.",
-      "linked_event_id": "EVT-2024-02-26-CAFE-MONIKA",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH12-WER-CH12",
@@ -2438,10 +2440,10 @@
         "AND-CH12",
         "WER-CH12"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
-      "linked_event_id": "EVT-2024-03-03-AQUAPARK-OUTING",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH12-WER-CH13",
@@ -2452,10 +2454,10 @@
         "AND-CH12",
         "WER-CH13"
       ],
-      "status": "PENDING_SOURCE_PASSAGE_COMPARISON",
+      "status": "LINKED_TO_REGISTERED_EVENT",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
-      "linked_event_id": null,
-      "resolution_note": "Zgodność daty jest wyłącznie sygnałem wyszukiwania. Nie łączyć bez porównania właściwych fragmentów obu PDF."
+      "linked_event_id": "EVT-2024-03-03-RETURN-FROM-ZORY-AND-PACKING",
+      "resolution_note": "Porównanie obu rozdziałów potwierdza wspólną scenę powrotu Andrzeja i Zuzi z Żor, zastania pakowania oraz rozmowy o wyprowadzce. Szczegóły wycieczki i pakowania pozostają osobnymi scenami w tych samych rozdziałach."
     },
     {
       "candidate_id": "CAND-AND-CH13-WER-CH12",
@@ -2466,10 +2468,10 @@
         "AND-CH13",
         "WER-CH12"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach.",
-      "linked_event_id": "EVT-2024-03-03-ZUZIA-RECORDING",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH13-WER-CH13",
@@ -2480,10 +2482,10 @@
         "AND-CH13",
         "WER-CH13"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach.",
-      "linked_event_id": "EVT-2024-03-03-ZUZIA-RECORDING",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH14-WER-CH12",
@@ -2494,10 +2496,10 @@
         "AND-CH14",
         "WER-CH12"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach.",
-      "linked_event_id": "EVT-2024-03-03-ZUZIA-RECORDING",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH14-WER-CH13",
@@ -2508,10 +2510,10 @@
         "AND-CH14",
         "WER-CH13"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach.",
-      "linked_event_id": "EVT-2024-03-03-ZUZIA-RECORDING",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH15-WER-CH14",
@@ -2522,10 +2524,10 @@
         "AND-CH15",
         "WER-CH14"
       ],
-      "status": "PENDING_SOURCE_PASSAGE_COMPARISON",
+      "status": "RELATED_SEQUENCE_NOT_SAME_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
       "linked_event_id": null,
-      "resolution_note": "Zgodność daty jest wyłącznie sygnałem wyszukiwania. Nie łączyć bez porównania właściwych fragmentów obu PDF."
+      "resolution_note": "WER-CH14 opisuje nocną rozmowę i interwencję służb; AND-CH15 opisuje następstwa interwencji i poranny odbiór rzeczy 4 marca. To jedna sekwencja przyczynowo-czasowa, ale nie ta sama scena."
     },
     {
       "candidate_id": "CAND-AND-CH15-WER-CH15",
@@ -2536,10 +2538,10 @@
         "AND-CH15",
         "WER-CH15"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
-      "linked_event_id": "EVT-2024-03-04-ESCORTED-MOVE-OUT",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH18-WER-CH18",
@@ -2550,10 +2552,10 @@
         "AND-CH18",
         "WER-CH18"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
-      "linked_event_id": "EVT-2024-03-21-DOM-NARODOWY",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH20-WER-CH20",
@@ -2564,10 +2566,10 @@
         "AND-CH20",
         "WER-CH20"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
-      "linked_event_id": "EVT-2024-03-27-PARALLEL-RELOCATION",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH25-WER-CH24",
@@ -2578,10 +2580,10 @@
         "AND-CH25",
         "WER-CH24"
       ],
-      "status": "PENDING_SOURCE_PASSAGE_COMPARISON",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
       "linked_event_id": null,
-      "resolution_note": "Zgodność daty jest wyłącznie sygnałem wyszukiwania. Nie łączyć bez porównania właściwych fragmentów obu PDF."
+      "resolution_note": "WER-CH24 jest osadzony głównie w nocy wielkanocnej 31 marca; 1 kwietnia pojawia się jako zapowiedź przyjazdu Dawida. Zasłabnięcie Andrzeja z AND-CH25 to odrębne zdarzenie."
     },
     {
       "candidate_id": "CAND-AND-CH25-WER-CH25",
@@ -2592,10 +2594,10 @@
         "AND-CH25",
         "WER-CH25"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
-      "linked_event_id": "EVT-2024-04-01-PARALLEL-HEALTH-CRISIS-AND-CHILD-QUESTION",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH26-WER-CH24",
@@ -2606,10 +2608,10 @@
         "AND-CH26",
         "WER-CH24"
       ],
-      "status": "PENDING_SOURCE_PASSAGE_COMPARISON",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
       "linked_event_id": null,
-      "resolution_note": "Zgodność daty jest wyłącznie sygnałem wyszukiwania. Nie łączyć bez porównania właściwych fragmentów obu PDF."
+      "resolution_note": "WER-CH24 nie opisuje wiedzy o hospitalizacji; data 1 kwietnia jest wzmianką o planowanym przyjeździe Dawida, a nie wspólną sceną."
     },
     {
       "candidate_id": "CAND-AND-CH26-WER-CH25",
@@ -2620,10 +2622,10 @@
         "AND-CH26",
         "WER-CH25"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
-      "linked_event_id": "EVT-2024-04-01-PARALLEL-HEALTH-CRISIS-AND-CHILD-QUESTION",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH27-WER-CH26",
@@ -2634,10 +2636,10 @@
         "AND-CH27",
         "WER-CH26"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach.",
-      "linked_event_id": "EVT-2024-04-03-MEDIATION",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH27-WER-CH27",
@@ -2648,10 +2650,10 @@
         "AND-CH27",
         "WER-CH27"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach.",
-      "linked_event_id": "EVT-2024-04-03-MEDIATION",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH27-WER-CH28",
@@ -2662,10 +2664,10 @@
         "AND-CH27",
         "WER-CH28"
       ],
-      "status": "PENDING_SOURCE_PASSAGE_COMPARISON",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
       "linked_event_id": null,
-      "resolution_note": "Zgodność daty jest wyłącznie sygnałem wyszukiwania. Nie łączyć bez porównania właściwych fragmentów obu PDF."
+      "resolution_note": "AND-CH27 opisuje mediację w ciągu dnia 3 kwietnia; WER-CH28 opisuje wieczorny powrót do hostelu i rozmowę z Zuzią. Wydarzenia są następujące po sobie, ale nie są tą samą sceną."
     },
     {
       "candidate_id": "CAND-AND-CH28-WER-CH26",
@@ -2676,10 +2678,10 @@
         "AND-CH28",
         "WER-CH26"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach.",
-      "linked_event_id": "EVT-2024-04-03-MEDIATION",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH28-WER-CH27",
@@ -2690,10 +2692,10 @@
         "AND-CH28",
         "WER-CH27"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach.",
-      "linked_event_id": "EVT-2024-04-03-MEDIATION",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH28-WER-CH28",
@@ -2704,10 +2706,10 @@
         "AND-CH28",
         "WER-CH28"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
-      "linked_event_id": "EVT-2024-04-03-EVENING-PARALLEL-AFTERMATH",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH29-WER-CH29",
@@ -2718,10 +2720,10 @@
         "AND-CH29",
         "WER-CH29"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach.",
-      "linked_event_id": "EVT-2024-04-05-MOVING-AND-ALTERCATION",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH29-WER-CH30",
@@ -2732,10 +2734,10 @@
         "AND-CH29",
         "WER-CH30"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
-      "linked_event_id": "EVT-2024-04-05-MOVING-AND-ALTERCATION",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH30-WER-CH29",
@@ -2746,10 +2748,10 @@
         "AND-CH30",
         "WER-CH29"
       ],
-      "status": "PENDING_SOURCE_PASSAGE_COMPARISON",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
       "linked_event_id": null,
-      "resolution_note": "Zgodność daty jest wyłącznie sygnałem wyszukiwania. Nie łączyć bez porównania właściwych fragmentów obu PDF."
+      "resolution_note": "WER-CH29 opisuje wynoszenie rzeczy 5 kwietnia; AND-CH30 opisuje późniejsze zgłoszenie Andrzeja na komisariacie, bez dokładnej daty. Nie ma podstaw do uznania ich za wspólną scenę."
     },
     {
       "candidate_id": "CAND-AND-CH30-WER-CH30",
@@ -2760,10 +2762,10 @@
         "AND-CH30",
         "WER-CH30"
       ],
-      "status": "PENDING_SOURCE_PASSAGE_COMPARISON",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
       "linked_event_id": null,
-      "resolution_note": "Zgodność daty jest wyłącznie sygnałem wyszukiwania. Nie łączyć bez porównania właściwych fragmentów obu PDF."
+      "resolution_note": "WER-CH30 opisuje wieczorny powrót do hostelu 5 kwietnia; AND-CH30 opisuje późniejsze zgłoszenie policyjne po tym zdarzeniu, z nieustaloną datą."
     },
     {
       "candidate_id": "CAND-AND-CH31-WER-CH29",
@@ -2774,10 +2776,10 @@
         "AND-CH31",
         "WER-CH29"
       ],
-      "status": "PENDING_SOURCE_PASSAGE_COMPARISON",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
       "linked_event_id": null,
-      "resolution_note": "Zgodność daty jest wyłącznie sygnałem wyszukiwania. Nie łączyć bez porównania właściwych fragmentów obu PDF."
+      "resolution_note": "AND-CH31 opisuje późniejsze czynności policyjne w kwietniu, dotyczące zarzutów odnoszących się do 5 kwietnia; WER-CH29 opisuje samo wynoszenie rzeczy."
     },
     {
       "candidate_id": "CAND-AND-CH31-WER-CH30",
@@ -2788,10 +2790,10 @@
         "AND-CH31",
         "WER-CH30"
       ],
-      "status": "PENDING_SOURCE_PASSAGE_COMPARISON",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
       "linked_event_id": null,
-      "resolution_note": "Zgodność daty jest wyłącznie sygnałem wyszukiwania. Nie łączyć bez porównania właściwych fragmentów obu PDF."
+      "resolution_note": "AND-CH31 opisuje późniejsze czynności policyjne, a WER-CH30 wieczór 5 kwietnia i pierwsze dni po przeprowadzce. Brak wspólnej sceny w tym samym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH33-WER-CH33",
@@ -2802,10 +2804,10 @@
         "AND-CH33",
         "WER-CH33"
       ],
-      "status": "PENDING_SOURCE_PASSAGE_COMPARISON",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
       "linked_event_id": null,
-      "resolution_note": "Zgodność daty jest wyłącznie sygnałem wyszukiwania. Nie łączyć bez porównania właściwych fragmentów obu PDF."
+      "resolution_note": "Oba rozdziały wspominają przyszłe urodziny 2 maja; AND-CH33 opisuje kwietniową rozmowę w fundacji, WER-CH33 kwietniowe przygotowania w hostelu."
     },
     {
       "candidate_id": "CAND-AND-CH33-WER-CH35",
@@ -2816,10 +2818,10 @@
         "AND-CH33",
         "WER-CH35"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach.",
-      "linked_event_id": "EVT-2024-05-02-PROJECT-W-VERNISSAGE",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH33-WER-CH36",
@@ -2830,10 +2832,10 @@
         "AND-CH33",
         "WER-CH36"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach.",
-      "linked_event_id": "EVT-2024-05-02-PROJECT-W-VERNISSAGE",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH34-WER-CH33",
@@ -2844,10 +2846,10 @@
         "AND-CH34",
         "WER-CH33"
       ],
-      "status": "PENDING_SOURCE_PASSAGE_COMPARISON",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
       "linked_event_id": null,
-      "resolution_note": "Zgodność daty jest wyłącznie sygnałem wyszukiwania. Nie łączyć bez porównania właściwych fragmentów obu PDF."
+      "resolution_note": "Data 2 maja jest planowanym terminem wystawy/urodzin, nie datą scen w tych rozdziałach. Oba rozdziały opisują różne kwietniowe działania."
     },
     {
       "candidate_id": "CAND-AND-CH34-WER-CH35",
@@ -2858,10 +2860,10 @@
         "AND-CH34",
         "WER-CH35"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach.",
-      "linked_event_id": "EVT-2024-05-02-PROJECT-W-VERNISSAGE",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH34-WER-CH36",
@@ -2872,10 +2874,10 @@
         "AND-CH34",
         "WER-CH36"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach.",
-      "linked_event_id": "EVT-2024-05-02-PROJECT-W-VERNISSAGE",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH35-WER-CH35",
@@ -2887,10 +2889,10 @@
         "AND-CH35",
         "WER-CH35"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach.",
-      "linked_event_id": "EVT-2024-05-02-PROJECT-W-VERNISSAGE",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH36-WER-CH33",
@@ -2901,10 +2903,10 @@
         "AND-CH36",
         "WER-CH33"
       ],
-      "status": "PENDING_SOURCE_PASSAGE_COMPARISON",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
       "linked_event_id": null,
-      "resolution_note": "Zgodność daty jest wyłącznie sygnałem wyszukiwania. Nie łączyć bez porównania właściwych fragmentów obu PDF."
+      "resolution_note": "AND-CH36 opisuje rzeczywisty wernisaż 2 maja; WER-CH33 jest rozdziałem kwietniowym, który wspomina przyszłe urodziny. WER-CH33 nie przedstawia wernisażu."
     },
     {
       "candidate_id": "CAND-AND-CH36-WER-CH35",
@@ -2915,10 +2917,10 @@
         "AND-CH36",
         "WER-CH35"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach.",
-      "linked_event_id": "EVT-2024-05-02-PROJECT-W-VERNISSAGE",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH36-WER-CH36",
@@ -2929,10 +2931,10 @@
         "AND-CH36",
         "WER-CH36"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach.",
-      "linked_event_id": "EVT-2024-05-02-PROJECT-W-VERNISSAGE",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH41-WER-CH41",
@@ -2943,10 +2945,10 @@
         "AND-CH41",
         "WER-CH41"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach.",
-      "linked_event_id": "EVT-2024-06-04-SCHOOL-DAY-GIFT",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH42-WER-CH41",
@@ -2957,10 +2959,10 @@
         "AND-CH42",
         "WER-CH41"
       ],
-      "status": "PENDING_SOURCE_PASSAGE_COMPARISON",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
       "linked_event_id": null,
-      "resolution_note": "Zgodność daty jest wyłącznie sygnałem wyszukiwania. Nie łączyć bez porównania właściwych fragmentów obu PDF."
+      "resolution_note": "WER-CH41 opisuje szkolne wydarzenie i próbę wręczenia domku 4 czerwca; AND-CH42 opisuje spotkanie z prawnikiem 5 czerwca i tylko retrospektywnie przywołuje poprzedni dzień."
     },
     {
       "candidate_id": "CAND-AND-CH42-WER-CH42",
@@ -2971,10 +2973,10 @@
         "AND-CH42",
         "WER-CH42"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
-      "linked_event_id": "EVT-2024-06-05-PARALLEL-LEGAL-AND-FAMILY-DAY",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH49-WER-CH49",
@@ -2985,10 +2987,10 @@
         "AND-CH49",
         "WER-CH49"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Identical explicit date is only a discovery signal; do not merge until both PDF passages are compared.",
-      "linked_event_id": "EVT-2024-07-30-CZECH-EXHIBITION",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH53-WER-CH53",
@@ -2999,10 +3001,10 @@
         "AND-CH53",
         "WER-CH53"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach.",
-      "linked_event_id": "EVT-2024-12-20-DIVORCE-HEARING",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH58-WER-CH58",
@@ -3013,10 +3015,10 @@
         "AND-CH58",
         "WER-CH58"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach.",
-      "linked_event_id": "EVT-2025-06-COURT-RESTRICTION-HEARING",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     },
     {
       "candidate_id": "CAND-AND-CH59-WER-CH59",
@@ -3027,10 +3029,10 @@
         "AND-CH59",
         "WER-CH59"
       ],
-      "status": "LINKED_TO_REGISTERED_EVENT",
+      "status": "RESOLVED_NO_SHARED_SCENE",
       "note": "Dokumentowane już w osi czasu; powiązanie wymaga utrzymania w obu perspektywach.",
-      "linked_event_id": "EVT-2025-06-19-CORPUS-ICECREAM-ENCOUNTER",
-      "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano tryby dostępu i ograniczenia perspektyw."
+      "linked_event_id": null,
+      "resolution_note": "Porównanie dat i zakresu rozdziałów nie potwierdza wspólnej sceny; data pojawia się jako retrospekcja, zapowiedź lub zdarzenie o innym czasie."
     }
   ],
   "timeline_event_count": 34,
