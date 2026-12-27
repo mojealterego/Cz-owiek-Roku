@@ -11,21 +11,21 @@
     "bonus_slots_excluded": 6
   },
   "summary": {
-    "chapters_with_at_least_one_event_link": 81,
-    "chapters_pending_cross_campaign_alignment": 59,
+    "chapters_with_at_least_one_event_link": 83,
+    "chapters_pending_cross_campaign_alignment": 57,
     "exact_date_overlap_candidates": 51,
     "candidates_linked": 37,
     "candidates_pending_source_review": 0,
     "by_campaign": {
       "andrzej": {
         "total": 70,
-        "linked": 41,
-        "pending": 29
+        "linked": 42,
+        "pending": 28
       },
       "weronika": {
         "total": 70,
-        "linked": 40,
-        "pending": 30
+        "linked": 41,
+        "pending": 29
       }
     },
     "candidates_related_sequence": 1,
@@ -158,8 +158,10 @@
       ],
       "date_strings": [],
       "exact_dates": [],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-02-FAMILY-SLEEPING-ARRANGEMENT"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "AND-CH09",
@@ -1304,8 +1306,10 @@
         "noc po spacerze; kolejny poranek zapowiedziany, ale nieopisany"
       ],
       "exact_dates": [],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-02-FAMILY-SLEEPING-ARRANGEMENT"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "WER-CH09",
@@ -3057,7 +3061,7 @@
       "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano osobne perspektywy i ograniczenia wiedzy."
     }
   ],
-  "timeline_event_count": 40,
+  "timeline_event_count": 41,
   "last_recalculated_from_timeline_commit": "pending-current-timeline-update",
   "last_recalculated_note": "Recalculated after adding February–June 2024 events. Exact-date overlap candidates not confirmed in both source passages remain pending and are never auto-merged."
 }
