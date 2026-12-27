@@ -1,12 +1,12 @@
 # THE BETTER NARATIVE — MASTER ROADMAP
 
-**Wersja:** 1.0  
+**Wersja:** 1.2  
 **Data bazowa:** 2026-12-25  
 **Repozytorium:** mojealterego/Cz-owiek-Roku  
 **Gałąź wykonawcza:** main — jedyna dozwolona  
 **Źródło prawdy:** ten plik.  
 **Stan planu:** BASELINE USTALONY; PRODUKT NIEUKOŃCZONY.  
-**Aktualny punkt:** SRC-002 — przegląd treści źródłowych; stan: Andrzej 70/70, Weronika 65/70 rozdziałów głównych.
+**Aktualny punkt:** SRC-003 — dwugłosowa oś czasu wydarzeń i rejestr scen wspólnych/rozbieżnych; SRC-002 zamknięty (140/140 rozdziałów głównych).
 
 ---
 
@@ -179,8 +179,8 @@ SRC-001 został zamknięty po jawnych decyzjach autora. P01 nadal trwa; tylko pi
 | ID | Zadanie | Status | Kryterium zamknięcia |
 |---|---|---|---|
 | SRC-001 | Zidentyfikować tekstowe wydania kanoniczne obu książek, kompletność, wersje, SHA-256 i numerację stron; odróżnić tekst kanoniczny od wariantów graficznych. Autor zatwierdził `14Final` jako tekstowy kanon Człowieka Roku i potwierdził, że wariant Ultrarozszerzona nie jest potrzebny. Autor jawnie zatwierdził `OCZAMI ALIENATORKI SZACH MAT.pdf` (Katowice 2026, SHA-256 bee7d7...) jako kanoniczne wydanie tekstowe kampanii Weroniki; zweryfikowano integralność, 905 stron, numerację głównej narracji i klasyfikację dodatków. | **DONE** | manifest źródeł z identyfikatorami, rolami tekst/obraz, hashami, liczbą stron i rozdzieloną numeracją; obie decyzje kanoniczne zapisane; brak blokad wejściowych |
-| SRC-002 | Odtworzyć tabelę 70 głównych rozdziałów każdej kampanii oraz oddzielny rejestr sześciu bonusów post-game; zachować mapowanie źródłowego Aktu Łaski 71–73 do bonusów Weroniki | **ACTIVE** | 70/70 głównych pozycji każdej kampanii ma wymagane pola; 6 bonusów ma ID, warunek odblokowania i status źródła |
-| SRC-003 | Zbudować dwugłosową oś czasu wydarzeń i rejestr scen wspólnych/rozbieżnych | NOT_STARTED | każde zdarzenie ma własną perspektywę, źródło, datę i regułę kanoniczną; konflikty nie są automatycznie rozstrzygane |
+| SRC-002 | Odtworzyć tabelę 70 głównych rozdziałów każdej kampanii oraz oddzielny rejestr sześciu bonusów post-game; zachować mapowanie źródłowego Aktu Łaski 71–73 do bonusów Weroniki | **DONE** | 140/140 rozdziałów głównych ma streszczenie, obsadę, daty (lub jawny status braku daty), lokacje, źródło, zweryfikowane granice PDF i status przeglądu; 6 bonusów ma ID, warunek odblokowania i status źródła; WER-CH71–73 mapują się do WER-BONUS-01–03 |
+| SRC-003 | Zbudować dwugłosową oś czasu wydarzeń i rejestr scen wspólnych/rozbieżnych | **ACTIVE** | każde zdarzenie ma własną perspektywę, źródło, datę i regułę kanoniczną; konflikty nie są automatycznie rozstrzygane |
 | SRC-004 | Sporządzić atlas lokacji dla obu książek: adres/obszar, współrzędne, data, pora dnia, ujęcie i zakres geometryczny wymagany w scenie | NOT_STARTED | każda scena z lokacją ma wpis; brak lokacji nie jest zgadywany |
 | SRC-005 | Sporządzić rejestr postaci, pseudonimów, aliasów, wieku kanonicznego, relacji i wyglądu | NOT_STARTED | wszystkie postacie obu książek i 55 profili postaci mają stabilne ID; aliasy nie łączą różnych osób automatycznie |
 | SRC-006 | Oznaczyć cytaty, dialogi chronione, oryginalne nagrania, głos dziecka, prywatne materiały i prawa do assetów | NOT_STARTED | każdy materiał ma status źródła i publikacji; chronione teksty/media nie trafiają do publicznych katalogów |
@@ -664,18 +664,19 @@ Zasady dodatkowe:
 
 GOV-001 i GOV-002 są zamykane przez commit dodający ten plik i wskazanie go w README oraz docs/DELIVERY_ROADMAP.md.
 
-Bieżący punkt wykonawczy: **SRC-002 — ukończenie źródłowego przeglądu metadanych 70 rozdziałów głównych każdej kampanii oraz walidacja sześciu bonusów post-game.**
+Bieżący punkt wykonawczy: **SRC-003 — dwugłosowa oś czasu wydarzeń i rejestr scen wspólnych/rozbieżnych.**
 
-Aktualny postęp przeglądu treści: Andrzej 70/70, Weronika 65/70 (łącznie 135/140 rozdziałów głównych). Sześć slotów bonusowych ma osobne identyfikatory, warunki odblokowania i status źródła; nie oznacza to ukończenia ich adaptacji ani produkcji.
+SRC-002 został zamknięty po kontroli 140/140 rozdziałów głównych, weryfikacji granic źródeł i zgodności sześciu slotów bonusowych. Rejestr i raport walidacji zachowują 143 rekordy indeksu źródłowego oraz 146 grywalnych slotów (140 głównych + 6 post-game). Adaptacja bonusów pozostaje NOT_STARTED.
 
-Zakres bieżącego punktu:
-1. przejrzeć WER-CH41–70 na podstawie kanonicznego PDF, zapisując osobno fakty, relację narratorki i nierozstrzygnięte kwestie;
-2. zweryfikować granice stron, daty, postacie i miejsca każdego rozdziału;
-3. utrzymać WER-CH71–73 jako źródłowe rozdziały Aktu Łaski mapowane na WER-BONUS-01–03;
-4. utrzymać AND-BONUS-01–03 jako oryginalne sloty gry oczekujące na autorskie opracowanie;
-5. nie rozpoczynać P02, dopóki SRC-002 i pozostałe punkty P01 nie przejdą kryteriów akceptacji.
+Zakres SRC-003:
+1. wydzielić zdarzenia z obu perspektyw bez łączenia ich w jedną narrację;
+2. dla każdego zdarzenia zapisać osobne źródło i rozdział, datę albo jawny przedział/niepewność, lokalizację tylko w granicach potwierdzonych w źródle;
+3. powiązać relacje o tym samym zdarzeniu, zachowując zgodności, rozbieżności, milczenie i informacje z drugiej ręki;
+4. nie rozstrzygać konfliktów na podstawie tonu narratora, przypuszczeń ani pozornie precyzyjnej chronologii;
+5. zapisać regułę kanoniczną dla każdej rozbieżności: fakt wspólny, perspektywa A/B, nierozstrzygnięte albo wymaga decyzji autora;
+6. przygotować schemat i testy walidujące identyfikatory, referencje źródłowe i brak fałszywych połączeń zdarzeń.
 
-**SRC-001 jest zamknięty. SRC-002 pozostaje ACTIVE; ARCH-001 i punkty aplikacyjne pozostają zablokowane do zamknięcia P01.**
+P02 pozostaje zablokowane. P01 trwa do ukończenia SRC-003…SRC-008 oraz spełnienia całej bramki P01.
 
 ## 8. Historia aktualizacji
 
@@ -683,3 +684,4 @@ Zakres bieżącego punktu:
 |---|---|
 | 1.0 | Utworzenie nadrzędnej roadmapy; objęcie dwóch książek, 143 rekordów indeksu źródłowego, 140 rozdziałów głównych, sześciu bonusów post-game (146 slotów grywalnych), 82 rekordów dodatków i trzech DLC |
 | 1.1 | Ujednolicenie liczby grywalnych rozdziałów i indeksu źródeł; doprecyzowanie kryteriów QA/release; aktualizacja postępu SRC-002 do 135/140 rozdziałów głównych po przeglądzie WER-CH36–65 |
+| 1.2 | Zamknięcie SRC-002 po przeglądzie 140/140 rozdziałów głównych; walidacja sześciu slotów post-game; aktywacja SRC-003 jako jedynego bieżącego punktu P01 |
