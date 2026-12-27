@@ -11,21 +11,21 @@
     "bonus_slots_excluded": 6
   },
   "summary": {
-    "chapters_with_at_least_one_event_link": 77,
-    "chapters_pending_cross_campaign_alignment": 63,
+    "chapters_with_at_least_one_event_link": 81,
+    "chapters_pending_cross_campaign_alignment": 59,
     "exact_date_overlap_candidates": 51,
     "candidates_linked": 37,
     "candidates_pending_source_review": 0,
     "by_campaign": {
       "andrzej": {
         "total": 70,
-        "linked": 39,
-        "pending": 31
+        "linked": 41,
+        "pending": 29
       },
       "weronika": {
         "total": 70,
-        "linked": 38,
-        "pending": 32
+        "linked": 40,
+        "pending": 30
       }
     },
     "candidates_related_sequence": 1,
@@ -311,8 +311,10 @@
       ],
       "date_strings": [],
       "exact_dates": [],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-03-REKOLEKCJE-GRANDPARENTS"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "AND-CH18",
@@ -343,8 +345,10 @@
         "koniec marca 2024 — dokładny dzień niepodany"
       ],
       "exact_dates": [],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-03-SCHOOL-PICKUP-DOOR"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "AND-CH20",
@@ -1475,8 +1479,10 @@
         "marzec 2024 — dzień rekolekcji; dokładna data niepodana"
       ],
       "exact_dates": [],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-03-REKOLEKCJE-GRANDPARENTS"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "WER-CH18",
@@ -1507,8 +1513,10 @@
         "koniec marca 2024 — dokładna data niepodana"
       ],
       "exact_dates": [],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-03-SCHOOL-PICKUP-DOOR"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "WER-CH20",
@@ -3049,7 +3057,7 @@
       "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano osobne perspektywy i ograniczenia wiedzy."
     }
   ],
-  "timeline_event_count": 38,
+  "timeline_event_count": 40,
   "last_recalculated_from_timeline_commit": "pending-current-timeline-update",
   "last_recalculated_note": "Recalculated after adding February–June 2024 events. Exact-date overlap candidates not confirmed in both source passages remain pending and are never auto-merged."
 }
