@@ -18,7 +18,7 @@
   },
   "scope": {
     "main_chapter_count": 140,
-    "events_registered": 34,
+    "events_registered": 38,
     "completion_claimed": false,
     "note": "SRC-003 nadal IN_PROGRESS. Oś czasu obejmuje potwierdzone sceny wspólne oraz jawnie rozdzielone zdarzenia równoległe; pokrycie wszystkich wydarzeń 140 rozdziałów nadal wymaga przeglądu."
   },
@@ -133,6 +133,342 @@
       ]
     },
     {
+      "id": "EVT-2024-02-BALCONY-CONFRONTATION",
+      "date": {
+        "value": "2024-02",
+        "precision": "MONTH",
+        "exact_day": "NOT_STATED_IN_BOTH_SOURCES"
+      },
+      "location": {
+        "name": "Cieszyn — mieszkanie przy ul. Konopnickiej, balkon na drugim piętrze",
+        "precision": "STREET_AND_FLOOR"
+      },
+      "classification": "SHARED_SCENE_WITH_DIRECT_VISUAL_OBSERVATION",
+      "source_alignment": "Both narrators describe being together on the balcony as Andrzej returns from work",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH05"
+          ],
+          "account_mode": "FIRST_PERSON_RETURNING_HUSBAND",
+          "summary": "Andrzej wraca z pracy i widzi Weronikę oraz Dawida stojących blisko siebie na balkonie i palących papierosy. Wchodzi do mieszkania, gdzie obecność Dawida i zachowanie Weroniki wzmacniają jego poczucie wykluczenia.",
+          "limitations": [
+            "Porównanie ich zachowania do relacji kochanków jest interpretacją Andrzeja."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH05"
+          ],
+          "account_mode": "FIRST_PERSON_ON_BALCONY",
+          "summary": "Weronika opisuje, że stoi na balkonie z Dawidem, kiedy Andrzej wraca z pracy. Nie ukrywa obecności Dawida ani papierosów; przedstawia własne odczytanie reakcji męża i późniejszą rozmowę w mieszkaniu.",
+          "limitations": [
+            "Interpretacja emocji Andrzeja i jego intencji pozostaje narratorska."
+          ]
+        }
+      ],
+      "shared_core": [
+        "Andrzej wraca z pracy do mieszkania przy Konopnickiej.",
+        "Weronika i Dawid stoją razem na balkonie i palą papierosy.",
+        "Andrzej widzi ich z dołu i następnie wchodzi do mieszkania."
+      ],
+      "differences": [
+        {
+          "topic": "Znaczenie bliskości",
+          "andrzej": "Odbiera bliskość Weroniki i Dawida jako potwierdzenie zdrady.",
+          "weronika": "Opisuje obecność Dawida jako świadomą i nieukrywaną.",
+          "assessment": "Zachować wspólną obserwację, nie rozstrzygać ponad tekst o statusie relacji w tym konkretnym momencie."
+        }
+      ],
+      "canonical_rule": "RECORD_BALCONY_OBSERVATION; KEEP_INTERPRETATIONS_ATTRIBUTED",
+      "unresolved_questions": [
+        "Dokładny dzień lutego nie jest podany.",
+        "Nie określać dokładnej godziny ani czasu trwania sceny."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH05",
+          "source_pdf_pages": [
+            34,
+            39
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_RETURNING_HUSBAND",
+          "account_summary": "Andrzej opisuje powrót z pracy i widok Weroniki z Dawidem na balkonie.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH05",
+          "source_pdf_pages": [
+            61,
+            70
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_ON_BALCONY",
+          "account_summary": "Weronika opisuje własną obecność na balkonie z Dawidem.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2024-02-FALSE-COLLISION-RETURN",
+      "date": {
+        "value": "2024-02",
+        "precision": "MONTH",
+        "exact_day": "NOT_STATED_IN_BOTH_SOURCES"
+      },
+      "location": {
+        "name": "Cieszyn — mieszkanie przy ul. Konopnickiej, przedpokój i sypialnia",
+        "precision": "STREET_AND_INSTITUTION"
+      },
+      "classification": "SHARED_SCENE_WITH_ADMITTED_FALSE_EXPLANATION",
+      "source_alignment": "Both narrators directly describe the late return and the exchange about the alleged car collision",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH03"
+          ],
+          "account_mode": "FIRST_PERSON_WAITING_HUSBAND",
+          "summary": "Andrzej otrzymuje wiadomość o rzekomej stłuczce, odbiera Zuzię i bezskutecznie próbuje dodzwonić się do Weroniki. Po jej późnym powrocie pyta, gdzie naprawiano samochód i czy zna mechanika. Weronika nie podaje nazwiska ani konkretnego warsztatu i kończy rozmowę, kierując się do sypialni.",
+          "limitations": [
+            "Jego przekonanie o zdradzie i ocena zapachu/perfum pozostają interpretacją narratora."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH03"
+          ],
+          "account_mode": "FIRST_PERSON_VISITOR_AND_RETURNING_PARTNER",
+          "summary": "Weronika opisuje wizytę w warsztacie Dawida, świadome przedłużenie spotkania i wysłanie Andrzejowi nieprawdziwej informacji o stłuczce. Po powrocie słyszy pytania męża o mechanika i warsztat; odpowiada wymijająco, przyznając w narracji, że podana historia była kłamstwem.",
+          "limitations": [
+            "Opis intencji i emocji Andrzeja pozostaje interpretacją Weroniki."
+          ]
+        }
+      ],
+      "shared_core": [
+        "Weronika wysyła Andrzejowi wiadomość o stłuczce, która nie miała miejsca.",
+        "Weronika wraca późno do mieszkania przy Konopnickiej.",
+        "Andrzej pyta, gdzie samochód był naprawiany i jaki mechanik wykonywał usługę.",
+        "Weronika nie podaje konkretnej nazwy warsztatu i kończy rozmowę."
+      ],
+      "differences": [
+        {
+          "topic": "Dostęp do wizyty w warsztacie",
+          "andrzej": "Nie uczestniczy w wizycie; rekonstruuje ją z wiadomości, wyszukania warsztatu i zachowania Weroniki.",
+          "weronika": "Opisuje własną wizytę u Dawida i przyznaje, że historia o stłuczce była nieprawdziwa.",
+          "assessment": "Wspólny jest późny powrót i rozmowa; sama wizyta pozostaje bezpośrednio znana tylko Weronice."
+        }
+      ],
+      "canonical_rule": "PRESERVE_ADMITTED_FALSE_COLLISION_CLAIM; DO_NOT_PRESENT_ANDRZEJ_AS_WITNESS_TO_WORKSHOP_VISIT",
+      "unresolved_questions": [
+        "Dokładny dzień i godzina nie są podane; data ma precyzję miesiąca.",
+        "Nie ustalać szczegółów samej wizyty poza tym, co opisuje Weronika."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH03",
+          "source_pdf_pages": [
+            26,
+            29
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_WAITING_HUSBAND",
+          "account_summary": "Andrzej opisuje wiadomość, opiekę nad Zuzią, próby kontaktu i rozmowę po powrocie.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH03",
+          "source_pdf_pages": [
+            44,
+            52
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_VISITOR_AND_RETURNING_PARTNER",
+          "account_summary": "Weronika opisuje wizytę w warsztacie Dawida, fałszywą wiadomość i rozmowę po powrocie.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2024-02-FAMILY-DINNER-LARA-MAMA",
+      "date": {
+        "value": "2024-02",
+        "precision": "MONTH",
+        "exact_day": "NOT_STATED_IN_BOTH_SOURCES"
+      },
+      "location": {
+        "name": "Cieszyn — mieszkanie przy ul. Konopnickiej, kuchnia i stół",
+        "precision": "STREET_AND_ROOM"
+      },
+      "classification": "SHARED_SCENE_WITH_CHILD_LANGUAGE_AMBIGUITY",
+      "source_alignment": "Both narrators directly describe the dinner and Lara addressing Weronika as mother",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH05"
+          ],
+          "account_mode": "FIRST_PERSON_AT_FAMILY_TABLE",
+          "summary": "Andrzej przygotowuje spaghetti dla wszystkich. Podczas kolacji Lara zwraca się do Weroniki słowem „mamo” i prosi o dokładkę. Andrzej reaguje silnym poruszeniem; po kolacji Weronika poleca mu zostać i posprzątać, a sama odwozi Dawida i Larę.",
+          "limitations": [
+            "Interpretacja, że Dawid próbuje go zastąpić, pozostaje oceną Andrzeja; nie jest potwierdzonym zamiarem Lary ani Dawida."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH05"
+          ],
+          "account_mode": "FIRST_PERSON_AT_TABLE",
+          "summary": "Weronika opisuje kolację i moment, w którym Lara zwraca się do niej „mamo”. Sama rozważa kilka możliwych wyjaśnień: przejęzyczenie, powtórzenie słowa po Zuzi lub brak zastanowienia nad nazwą relacji. Przyznaje, że Andrzej usłyszał to słowo.",
+          "limitations": [
+            "Weronika nie ustala, dlaczego Lara użyła tego określenia; nie należy przypisywać dziewczynce świadomej decyzji o zmianie relacji."
+          ]
+        }
+      ],
+      "shared_core": [
+        "Andrzej gotuje spaghetti dla obecnych w mieszkaniu.",
+        "Lara zwraca się do Weroniki słowem „mamo” i prosi o dokładkę.",
+        "Andrzej słyszy to określenie i reaguje; po kolacji zostaje w mieszkaniu, podczas gdy pozostali odjeżdżają."
+      ],
+      "differences": [
+        {
+          "topic": "Znaczenie słowa „mamo”",
+          "andrzej": "Odbiera je jako symbol zastępowania go w rodzinie.",
+          "weronika": "Dopuszcza przejęzyczenie lub spontaniczne użycie słowa bez świadomego zamiaru.",
+          "assessment": "Zapisuje się wypowiedź Lary i reakcje dorosłych; nie rozstrzyga intencji dziecka."
+        }
+      ],
+      "canonical_rule": "RECORD_EXACT_CHILD_UTTERANCE; DO_NOT_INFER_LARA_INTENT",
+      "unresolved_questions": [
+        "Nie wiadomo, dlaczego Lara użyła tego słowa.",
+        "Dokładny dzień lutego nie jest podany."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH05",
+          "source_pdf_pages": [
+            34,
+            39
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_AT_FAMILY_TABLE",
+          "account_summary": "Andrzej opisuje przygotowanie kolacji i reakcję na słowo Lary.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH05",
+          "source_pdf_pages": [
+            61,
+            70
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_AT_TABLE",
+          "account_summary": "Weronika opisuje kolację i własne rozważania o znaczeniu wypowiedzi Lary.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2024-02-ICE-RINK-RETURN",
+      "date": {
+        "value": "2024-02",
+        "precision": "MONTH",
+        "exact_day": "NOT_STATED_IN_BOTH_SOURCES"
+      },
+      "location": {
+        "name": "Lodowisko w Cieszynie; następnie mieszkanie przy ul. Konopnickiej",
+        "precision": "CITY_AND_STREET; ANDRZEJ_PRESENT_ONLY_AT_HOME"
+      },
+      "classification": "SHARED_RETURN_SCENE_WITH_ASYMMETRIC_ATTENDANCE",
+      "source_alignment": "Weronika directly attends the skating outing; both narrators describe the subsequent home scene",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH04"
+          ],
+          "account_mode": "FIRST_PERSON_AT_HOME_AWAITING_RETURN",
+          "summary": "Andrzej wraca z pracy do pustego mieszkania i czeka na Weronikę oraz Zuzię. Po ich powrocie dowiaduje się od córki, że była na lodowisku z Larą i Dawidem oraz że Dawid kupił jej nowe łyżwy. Pyta Weronikę o określenie Dawida jako wujka i o prezent; rozmowa kończy się odejściem matki i córki do pokoju Zuzi.",
+          "limitations": [
+            "Andrzej nie był na lodowisku; zna wycieczkę z relacji córki i obserwacji po powrocie."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH04"
+          ],
+          "account_mode": "FIRST_PERSON_OUTING_AND_RETURNING_MOTHER",
+          "summary": "Weronika opisuje wspólny pobyt na lodowisku z Dawidem, Zuzią i Larą. Zuzia śmieje się i trzyma Larę za rękę; Dawid pomaga dziewczynkom. Po powrocie do mieszkania dochodzi do rozmowy z Andrzejem o nowych łyżwach i zachowaniu Dawida; Weronika przyznaje, że spór rozgrywa się przy dziecku.",
+          "limitations": [
+            "Oceny intencji Andrzeja i jego stanu emocjonalnego pozostają interpretacją narratorki."
+          ]
+        }
+      ],
+      "shared_core": [
+        "Weronika wraca z Zuzią z lodowiska do mieszkania przy Konopnickiej.",
+        "Zuzia opowiada ojcu o wyjściu z Larą i Dawidem oraz o nowych łyżwach.",
+        "Andrzej pyta o określenie Dawida jako wujka i o zakup prezentu.",
+        "Dochodzi do kłótni w obecności Zuzi."
+      ],
+      "differences": [
+        {
+          "topic": "Obecność na lodowisku",
+          "andrzej": "Nie uczestniczy w wyjściu; poznaje jego szczegóły od córki.",
+          "weronika": "Jest na lodowisku i opisuje własne obserwacje.",
+          "assessment": "Nie przedstawiać Andrzeja jako uczestnika wycieczki."
+        },
+        {
+          "topic": "Stan Zuzi po powrocie",
+          "andrzej": "Opisuje jej entuzjazm przy opowiadaniu o łyżwach.",
+          "weronika": "Opisuje radość na lodowisku i napięcie po powrocie.",
+          "assessment": "Oddzielić radość dziecka podczas wyjścia od późniejszej kłótni dorosłych."
+        }
+      ],
+      "canonical_rule": "KEEP_OUTING_AND_HOME_RETURN_AS_SEPARATE_PHASES; PRESERVE_ASYMMETRIC_ATTENDANCE",
+      "unresolved_questions": [
+        "Dokładny dzień lutego nie jest podany.",
+        "Nie rozstrzygać praw własności do prezentu ani motywów jego zakupu."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH04",
+          "source_pdf_pages": [
+            30,
+            33
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_AT_HOME_AWAITING_RETURN",
+          "account_summary": "Andrzej opisuje oczekiwanie i rozmowę po powrocie żony i córki.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH04",
+          "source_pdf_pages": [
+            53,
+            60
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_OUTING_AND_RETURNING_MOTHER",
+          "account_summary": "Weronika opisuje pobyt na lodowisku i późniejszą rozmowę w domu.",
+          "limitations": []
+        }
+      ]
+    },
+    {
       "id": "EVT-2024-02-20-KIDDY-PARK",
       "date": {
         "value": "2024-02-20",
@@ -229,6 +565,96 @@
       ]
     },
     {
+      "id": "EVT-2024-02-24-ANDRZEJ-DAWID-PHONE-CALL",
+      "date": {
+        "value": "2024-02-24",
+        "precision": "DAY",
+        "exact_day": "STATED_IN_WERONIKA_SOURCE; CONSISTENT_WITH_ANDRZEJ_SEQUENCE"
+      },
+      "location": {
+        "name": "Cieszyn — mieszkanie rodzinne przy ul. Konopnickiej oraz nieustalone miejsce pobytu Dawida; połączenie telefoniczne",
+        "precision": "CALL_PARTICIPANTS_IN_DIFFERENT_LOCATIONS"
+      },
+      "classification": "SHARED_EVENT_WITH_REMOTE_LISTENER",
+      "source_alignment": "Andrzej makes the call; Weronika directly hears the call while with Dawid",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH09"
+          ],
+          "account_mode": "FIRST_PERSON_CALLER",
+          "summary": "Po nocy po Kiddy Parku Andrzej dzwoni do Dawida, żądając, by odsunął się od jego żony i rodziny. Dawid odpowiada drwiąco, że Weronika sama wybiera, z kim chce być. Andrzej opisuje własną złość i rozpacz; dalsze wiadomości od Ewy pojawiają się następnego dnia.",
+          "limitations": [
+            "Andrzej nie opisuje miejsca pobytu Dawida w chwili rozmowy.",
+            "Oceny motywów Dawida i Weroniki są interpretacją narratora."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH09"
+          ],
+          "account_mode": "FIRST_PERSON_REMOTE_LISTENER",
+          "summary": "Weronika opisuje, że 24 lutego 2024 była przy Dawidzie, gdy na jego ekranie pojawiło się nazwisko Andrzeja. Słyszała rozmowę przez głośnik: Andrzej żądał, by Dawid odsunął się od żony i rodziny; Dawid odpowiadał szyderczo i podkreślał, że Weronika wybrała jego. Weronika przyznaje, że nie była obok Andrzeja, kiedy wybierał numer, i nie znała jego myśli.",
+          "limitations": [
+            "Weronika słyszy tylko stronę rozmowy odtwarzaną przez telefon Dawida; nie wie, co Andrzej widział ani gdzie się znajdował."
+          ]
+        }
+      ],
+      "shared_core": [
+        "24 lutego 2024 Andrzej dzwoni do Dawida, a Weronika jest przy Dawidzie i słyszy jego stronę rozmowy przez głośnik.",
+        "Andrzej żąda, by Dawid odsunął się od Weroniki i rodziny.",
+        "Dawid odpowiada, że to Weronika wybiera, z kim chce być.",
+        "Obie perspektywy opisują rozmowę jako konfliktową; Weronika słyszy ją z drugiego końca połączenia."
+      ],
+      "differences": [
+        {
+          "topic": "Dostęp do rozmowy",
+          "andrzej": "Jest rozmówcą i opisuje własne wypowiedzi oraz odpowiedzi Dawida.",
+          "weronika": "Słyszy rozmowę przez głośnik, będąc obok Dawida; nie słyszy strony Andrzeja bezpośrednio poza tym połączeniem.",
+          "assessment": "Zachować różnicę między uczestnikiem a zdalnym słuchaczem; nie dopisywać tonu ani wypowiedzi spoza przytoczonego dialogu."
+        },
+        {
+          "topic": "Interpretacja wymiany",
+          "andrzej": "Opisuje odpowiedź Dawida jako szyderczą i prowokującą.",
+          "weronika": "Zwraca uwagę, że obaj mężczyźni mówią o niej jak o przedmiocie sporu.",
+          "assessment": "Wspólny przebieg dialogu, odmienne znaczenie przypisane rozmowie."
+        }
+      ],
+      "canonical_rule": "PRESERVE_CALL_CONTENT_AND_ASYMMETRIC_ACCESS",
+      "unresolved_questions": [
+        "Dokładne miejsce Dawida w chwili połączenia nie jest podane.",
+        "Nie rekonstruować niewypowiedzianych intencji rozmówców."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH09",
+          "source_pdf_pages": [
+            50,
+            54
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_CALLER",
+          "account_summary": "Andrzej opisuje telefon do Dawida po wydarzeniach w Kiddy Parku.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH09",
+          "source_pdf_pages": [
+            93,
+            99
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_REMOTE_LISTENER",
+          "account_summary": "Weronika opisuje, że słyszała rozmowę przez głośnik, będąc przy Dawidzie.",
+          "limitations": []
+        }
+      ]
+    },
+    {
       "id": "EVT-2024-02-24-PARENTS-VISIT",
       "date": {
         "value": "2024-02-24",
@@ -320,96 +746,6 @@
           "limitations": [
             "To wzmianka retrospektywna, nie nowa obserwacja."
           ]
-        }
-      ]
-    },
-    {
-      "id": "EVT-2024-02-24-ANDRZEJ-DAWID-PHONE-CALL",
-      "date": {
-        "value": "2024-02-24",
-        "precision": "DAY",
-        "exact_day": "STATED_IN_WERONIKA_SOURCE; CONSISTENT_WITH_ANDRZEJ_SEQUENCE"
-      },
-      "location": {
-        "name": "Cieszyn — mieszkanie rodzinne przy ul. Konopnickiej oraz nieustalone miejsce pobytu Dawida; połączenie telefoniczne",
-        "precision": "CALL_PARTICIPANTS_IN_DIFFERENT_LOCATIONS"
-      },
-      "classification": "SHARED_EVENT_WITH_REMOTE_LISTENER",
-      "source_alignment": "Andrzej makes the call; Weronika directly hears the call while with Dawid",
-      "perspectives": [
-        {
-          "campaign_id": "andrzej",
-          "source_chapters": [
-            "AND-CH09"
-          ],
-          "account_mode": "FIRST_PERSON_CALLER",
-          "summary": "Po nocy po Kiddy Parku Andrzej dzwoni do Dawida, żądając, by odsunął się od jego żony i rodziny. Dawid odpowiada drwiąco, że Weronika sama wybiera, z kim chce być. Andrzej opisuje własną złość i rozpacz; dalsze wiadomości od Ewy pojawiają się następnego dnia.",
-          "limitations": [
-            "Andrzej nie opisuje miejsca pobytu Dawida w chwili rozmowy.",
-            "Oceny motywów Dawida i Weroniki są interpretacją narratora."
-          ]
-        },
-        {
-          "campaign_id": "weronika",
-          "source_chapters": [
-            "WER-CH09"
-          ],
-          "account_mode": "FIRST_PERSON_REMOTE_LISTENER",
-          "summary": "Weronika opisuje, że 24 lutego 2024 była przy Dawidzie, gdy na jego ekranie pojawiło się nazwisko Andrzeja. Słyszała rozmowę przez głośnik: Andrzej żądał, by Dawid odsunął się od żony i rodziny; Dawid odpowiadał szyderczo i podkreślał, że Weronika wybrała jego. Weronika przyznaje, że nie była obok Andrzeja, kiedy wybierał numer, i nie znała jego myśli.",
-          "limitations": [
-            "Weronika słyszy tylko stronę rozmowy odtwarzaną przez telefon Dawida; nie wie, co Andrzej widział ani gdzie się znajdował."
-          ]
-        }
-      ],
-      "shared_core": [
-        "24 lutego 2024 Andrzej dzwoni do Dawida, a Weronika jest przy Dawidzie i słyszy jego stronę rozmowy przez głośnik.",
-        "Andrzej żąda, by Dawid odsunął się od Weroniki i rodziny.",
-        "Dawid odpowiada, że to Weronika wybiera, z kim chce być.",
-        "Obie perspektywy opisują rozmowę jako konfliktową; Weronika słyszy ją z drugiego końca połączenia."
-      ],
-      "differences": [
-        {
-          "topic": "Dostęp do rozmowy",
-          "andrzej": "Jest rozmówcą i opisuje własne wypowiedzi oraz odpowiedzi Dawida.",
-          "weronika": "Słyszy rozmowę przez głośnik, będąc obok Dawida; nie słyszy strony Andrzeja bezpośrednio poza tym połączeniem.",
-          "assessment": "Zachować różnicę między uczestnikiem a zdalnym słuchaczem; nie dopisywać tonu ani wypowiedzi spoza przytoczonego dialogu."
-        },
-        {
-          "topic": "Interpretacja wymiany",
-          "andrzej": "Opisuje odpowiedź Dawida jako szyderczą i prowokującą.",
-          "weronika": "Zwraca uwagę, że obaj mężczyźni mówią o niej jak o przedmiocie sporu.",
-          "assessment": "Wspólny przebieg dialogu, odmienne znaczenie przypisane rozmowie."
-        }
-      ],
-      "canonical_rule": "PRESERVE_CALL_CONTENT_AND_ASYMMETRIC_ACCESS",
-      "unresolved_questions": [
-        "Dokładne miejsce Dawida w chwili połączenia nie jest podane.",
-        "Nie rekonstruować niewypowiedzianych intencji rozmówców."
-      ],
-      "source_refs": [
-        {
-          "campaign_id": "andrzej",
-          "chapter_id": "AND-CH09",
-          "source_pdf_pages": [
-            50,
-            54
-          ],
-          "source_status": "canonical text edition confirmed by author",
-          "account_mode": "FIRST_PERSON_CALLER",
-          "account_summary": "Andrzej opisuje telefon do Dawida po wydarzeniach w Kiddy Parku.",
-          "limitations": []
-        },
-        {
-          "campaign_id": "weronika",
-          "chapter_id": "WER-CH09",
-          "source_pdf_pages": [
-            93,
-            99
-          ],
-          "source_status": "canonical text edition confirmed by author",
-          "account_mode": "FIRST_PERSON_REMOTE_LISTENER",
-          "account_summary": "Weronika opisuje, że słyszała rozmowę przez głośnik, będąc przy Dawidzie.",
-          "limitations": []
         }
       ]
     },
@@ -677,6 +1013,94 @@
       ]
     },
     {
+      "id": "EVT-2024-03-03-AQUAPARK-OUTING",
+      "date": {
+        "value": "2024-03-03",
+        "precision": "DAY",
+        "exact_day": "EXPLICIT_IN_BOTH_CHAPTER_CONTEXTS"
+      },
+      "location": {
+        "name": "Żory — aquapark; Cieszyn — mieszkanie przy ul. Konopnickiej, w którym Weronika pakuje rzeczy",
+        "precision": "TWO_SEPARATE_SITES"
+      },
+      "classification": "PARALLEL_EVENTS_SAME_DATE",
+      "source_alignment": "Same-day parallel activity; Andrzej and Zuzia are at the aquapark while Weronika remains at the family home",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH12"
+          ],
+          "account_mode": "FIRST_PERSON_PARENT_AND_CHILD_OUTING",
+          "summary": "3 marca 2024 Andrzej zabiera Zuzię do aquaparku w Żorach, chcąc spędzić z nią dzień poza domowym konfliktem. Dziewczynka prosi o telefon do matki; po braku odpowiedzi pyta o miłość rodziców i możliwość istnienia dwóch rodzin. Andrzej zapewnia ją, że zawsze będzie ją kochał.",
+          "limitations": [
+            "Opis rozmowy ojca z córką pochodzi z perspektywy Andrzeja; Weronika nie była obecna w aquaparku."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH12"
+          ],
+          "account_mode": "FIRST_PERSON_AT_HOME_DURING_ABSENCE",
+          "summary": "Weronika opisuje wyjście Andrzeja z Zuzią z mieszkania przy Konopnickiej i wykorzystuje ich nieobecność do pakowania rzeczy. Dzwoni do Dawida po kartony i rozważa, co zabrać; nie uczestniczy w wycieczce i nie słyszy rozmów ojca z córką.",
+          "limitations": [
+            "Nie opisuje przebiegu wycieczki ani rozmowy w aquaparku; jej wiedza ogranicza się do wyjścia i powrotu."
+          ]
+        }
+      ],
+      "shared_core": [
+        "3 marca 2024 Andrzej wychodzi z Zuzią z mieszkania; tego dnia dziewczynka spędza czas z ojcem w aquaparku w Żorach.",
+        "Weronika pozostaje w mieszkaniu i wykorzystuje nieobecność ojca z córką do pakowania.",
+        "To dwie równoległe aktywności, nie wspólna scena."
+      ],
+      "differences": [
+        {
+          "topic": "Dostęp do wycieczki",
+          "andrzej": "Opisuje bezpośrednio pobyt w aquaparku i rozmowę z córką.",
+          "weronika": "Opisuje jedynie wyjście ojca z córką i własne pakowanie.",
+          "assessment": "Nie przypisywać Weronice wiedzy o szczegółach wycieczki."
+        },
+        {
+          "topic": "Znaczenie nieobecności",
+          "andrzej": "Przedstawia dzień jako próbę spokojnego kontaktu z córką.",
+          "weronika": "Opisuje nieobecność jako okazję do pakowania rzeczy.",
+          "assessment": "Nie łączyć motywów obu narratorów w jedną przyczynę."
+        }
+      ],
+      "canonical_rule": "PARALLEL_SAME_DATE_NOT_A_SHARED_SCENE; KEEP_SEPARATE_LOCATIONS_AND_KNOWLEDGE",
+      "unresolved_questions": [
+        "Nie ustalać dokładnych godzin wycieczki i pakowania.",
+        "Nie rekonstruować treści rozmowy matki z córką na podstawie relacji ojca."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH12",
+          "source_pdf_pages": [
+            65,
+            70
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_PARENT_AND_CHILD_OUTING",
+          "account_summary": "Andrzej opisuje wyjazd i pobyt z Zuzią w aquaparku.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH12",
+          "source_pdf_pages": [
+            113,
+            118
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_AT_HOME_DURING_ABSENCE",
+          "account_summary": "Weronika opisuje wyjście ojca z córką i własne pakowanie.",
+          "limitations": []
+        }
+      ]
+    },
+    {
       "id": "EVT-2024-03-03-EMERGENCY-INTERVENTION",
       "date": {
         "value": "2024-03-03",
@@ -753,6 +1177,94 @@
           "source_status": "canonical text edition confirmed by author",
           "account_mode": "FIRST_PERSON_PARTICIPANT_AND_CALLER",
           "account_summary": "Weronika opisuje własną decyzję o wezwaniu służb i przebieg interwencji.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2024-03-03-RETURN-FROM-ZORY-AND-PACKING",
+      "date": {
+        "value": "2024-03-03",
+        "precision": "DAY",
+        "exact_day": "STATED_IN_BOTH_CAMPAIGNS"
+      },
+      "location": {
+        "name": "Cieszyn — mieszkanie przy ul. Konopnickiej, salon i przedpokój; powrót z Żor",
+        "precision": "STREET_AND_CITY"
+      },
+      "classification": "SHARED_SCENE_WITH_CHILD_PRESENT",
+      "source_alignment": "BOTH NARRATORS PRESENT AT RETURN; DIFFERENT INTERPRETATION OF PACKING",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH13"
+          ],
+          "account_mode": "FIRST_PERSON_RETURNING_RESIDENT",
+          "summary": "Po powrocie z aquaparku w Żorach Andrzej zastaje Weronikę pakującą rzeczy i przygotowującą wyprowadzkę. Pyta, co się dzieje, i próbuje zrozumieć, dlaczego żona odchodzi. Zuzia jest obecna w mieszkaniu; później nagrywa wiadomość skierowaną do obojga rodziców.",
+          "limitations": [
+            "Interpretacja zachowania Weroniki i motywów wyprowadzki należy do Andrzeja."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH13"
+          ],
+          "account_mode": "FIRST_PERSON_RESIDENT_PACKING",
+          "summary": "Weronika pakuje rzeczy podczas nieobecności Andrzeja i Zuzi. Po ich powrocie dochodzi do rozmowy o wyprowadzce; narratorka opisuje własną decyzję odejścia oraz napięcie córki. Zuzia nagrywa wiadomość do rodziców, prosząc ich o zaprzestanie kłótni.",
+          "limitations": [
+            "Weronika nie opisuje wszystkich myśli Andrzeja; jej własny opis pozostaje perspektywą osoby pakującej."
+          ]
+        }
+      ],
+      "shared_core": [
+        "3 marca 2024 Andrzej wraca z Zuzią z aquaparku w Żorach do mieszkania przy Konopnickiej.",
+        "Po powrocie zastaje Weronikę pakującą rzeczy.",
+        "W mieszkaniu dochodzi do rozmowy o wyprowadzce, a Zuzia jest obecna.",
+        "Tego samego dnia Zuzia nagrywa wiadomość dla obojga rodziców."
+      ],
+      "differences": [
+        {
+          "topic": "Znaczenie pakowania",
+          "andrzej": "Odbiera pakowanie jako nagłą decyzję i próbuje ustalić jej powód.",
+          "weronika": "Przedstawia pakowanie jako wykonanie wcześniejszej decyzji o odejściu.",
+          "assessment": "Wspólny fakt pakowania; różne narracyjne rozumienie przyczyny i czasu decyzji."
+        },
+        {
+          "topic": "Treść i dostęp do nagrania",
+          "andrzej": "Opisuje, że nie zauważył momentu nagrywania przez Zuzię.",
+          "weronika": "Opisuje wiadomość i jej późniejsze odtworzenie w obecności dorosłych.",
+          "assessment": "Nie rekonstruować oryginalnego pliku audio; szczegóły procesu nagrywania z perspektywy obu rozdziałów pozostają odrębne."
+        }
+      ],
+      "canonical_rule": "PRESERVE_RETURN_AND_PACKING_AS_SHARED_SCENE; KEEP_CHILD_RECORDING_AS_SEPARATE_EVENT",
+      "unresolved_questions": [
+        "Nie ma pierwotnego pliku audio; zachowujemy wyłącznie treści jawnie przytoczone w obu książkach."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH13",
+          "source_pdf_pages": [
+            71,
+            73
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_RETURNING_RESIDENT",
+          "account_summary": "Andrzej opisuje powrót z Żor i zastanie pakowania.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH13",
+          "source_pdf_pages": [
+            119,
+            128
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_RESIDENT_PACKING",
+          "account_summary": "Weronika opisuje pakowanie, rozmowę po powrocie Andrzeja i nagranie Zuzi.",
           "limitations": []
         }
       ]
@@ -859,182 +1371,6 @@
           "source_status": "canonical text edition confirmed by author",
           "account_mode": "LATER_PLAYBACK_HEARD_BY_MOTHER",
           "account_summary": "Kontynuacja sceny pakowania i reakcji na nagranie.",
-          "limitations": []
-        }
-      ]
-    },
-    {
-      "id": "EVT-2024-03-03-AQUAPARK-OUTING",
-      "date": {
-        "value": "2024-03-03",
-        "precision": "DAY",
-        "exact_day": "EXPLICIT_IN_BOTH_CHAPTER_CONTEXTS"
-      },
-      "location": {
-        "name": "Żory — aquapark; Cieszyn — mieszkanie przy ul. Konopnickiej, w którym Weronika pakuje rzeczy",
-        "precision": "TWO_SEPARATE_SITES"
-      },
-      "classification": "PARALLEL_EVENTS_SAME_DATE",
-      "source_alignment": "Same-day parallel activity; Andrzej and Zuzia are at the aquapark while Weronika remains at the family home",
-      "perspectives": [
-        {
-          "campaign_id": "andrzej",
-          "source_chapters": [
-            "AND-CH12"
-          ],
-          "account_mode": "FIRST_PERSON_PARENT_AND_CHILD_OUTING",
-          "summary": "3 marca 2024 Andrzej zabiera Zuzię do aquaparku w Żorach, chcąc spędzić z nią dzień poza domowym konfliktem. Dziewczynka prosi o telefon do matki; po braku odpowiedzi pyta o miłość rodziców i możliwość istnienia dwóch rodzin. Andrzej zapewnia ją, że zawsze będzie ją kochał.",
-          "limitations": [
-            "Opis rozmowy ojca z córką pochodzi z perspektywy Andrzeja; Weronika nie była obecna w aquaparku."
-          ]
-        },
-        {
-          "campaign_id": "weronika",
-          "source_chapters": [
-            "WER-CH12"
-          ],
-          "account_mode": "FIRST_PERSON_AT_HOME_DURING_ABSENCE",
-          "summary": "Weronika opisuje wyjście Andrzeja z Zuzią z mieszkania przy Konopnickiej i wykorzystuje ich nieobecność do pakowania rzeczy. Dzwoni do Dawida po kartony i rozważa, co zabrać; nie uczestniczy w wycieczce i nie słyszy rozmów ojca z córką.",
-          "limitations": [
-            "Nie opisuje przebiegu wycieczki ani rozmowy w aquaparku; jej wiedza ogranicza się do wyjścia i powrotu."
-          ]
-        }
-      ],
-      "shared_core": [
-        "3 marca 2024 Andrzej wychodzi z Zuzią z mieszkania; tego dnia dziewczynka spędza czas z ojcem w aquaparku w Żorach.",
-        "Weronika pozostaje w mieszkaniu i wykorzystuje nieobecność ojca z córką do pakowania.",
-        "To dwie równoległe aktywności, nie wspólna scena."
-      ],
-      "differences": [
-        {
-          "topic": "Dostęp do wycieczki",
-          "andrzej": "Opisuje bezpośrednio pobyt w aquaparku i rozmowę z córką.",
-          "weronika": "Opisuje jedynie wyjście ojca z córką i własne pakowanie.",
-          "assessment": "Nie przypisywać Weronice wiedzy o szczegółach wycieczki."
-        },
-        {
-          "topic": "Znaczenie nieobecności",
-          "andrzej": "Przedstawia dzień jako próbę spokojnego kontaktu z córką.",
-          "weronika": "Opisuje nieobecność jako okazję do pakowania rzeczy.",
-          "assessment": "Nie łączyć motywów obu narratorów w jedną przyczynę."
-        }
-      ],
-      "canonical_rule": "PARALLEL_SAME_DATE_NOT_A_SHARED_SCENE; KEEP_SEPARATE_LOCATIONS_AND_KNOWLEDGE",
-      "unresolved_questions": [
-        "Nie ustalać dokładnych godzin wycieczki i pakowania.",
-        "Nie rekonstruować treści rozmowy matki z córką na podstawie relacji ojca."
-      ],
-      "source_refs": [
-        {
-          "campaign_id": "andrzej",
-          "chapter_id": "AND-CH12",
-          "source_pdf_pages": [
-            65,
-            70
-          ],
-          "source_status": "canonical text edition confirmed by author",
-          "account_mode": "FIRST_PERSON_PARENT_AND_CHILD_OUTING",
-          "account_summary": "Andrzej opisuje wyjazd i pobyt z Zuzią w aquaparku.",
-          "limitations": []
-        },
-        {
-          "campaign_id": "weronika",
-          "chapter_id": "WER-CH12",
-          "source_pdf_pages": [
-            113,
-            118
-          ],
-          "source_status": "canonical text edition confirmed by author",
-          "account_mode": "FIRST_PERSON_AT_HOME_DURING_ABSENCE",
-          "account_summary": "Weronika opisuje wyjście ojca z córką i własne pakowanie.",
-          "limitations": []
-        }
-      ]
-    },
-    {
-      "id": "EVT-2024-03-03-RETURN-FROM-ZORY-AND-PACKING",
-      "date": {
-        "value": "2024-03-03",
-        "precision": "DAY",
-        "exact_day": "STATED_IN_BOTH_CAMPAIGNS"
-      },
-      "location": {
-        "name": "Cieszyn — mieszkanie przy ul. Konopnickiej, salon i przedpokój; powrót z Żor",
-        "precision": "STREET_AND_CITY"
-      },
-      "classification": "SHARED_SCENE_WITH_CHILD_PRESENT",
-      "source_alignment": "BOTH NARRATORS PRESENT AT RETURN; DIFFERENT INTERPRETATION OF PACKING",
-      "perspectives": [
-        {
-          "campaign_id": "andrzej",
-          "source_chapters": [
-            "AND-CH13"
-          ],
-          "account_mode": "FIRST_PERSON_RETURNING_RESIDENT",
-          "summary": "Po powrocie z aquaparku w Żorach Andrzej zastaje Weronikę pakującą rzeczy i przygotowującą wyprowadzkę. Pyta, co się dzieje, i próbuje zrozumieć, dlaczego żona odchodzi. Zuzia jest obecna w mieszkaniu; później nagrywa wiadomość skierowaną do obojga rodziców.",
-          "limitations": [
-            "Interpretacja zachowania Weroniki i motywów wyprowadzki należy do Andrzeja."
-          ]
-        },
-        {
-          "campaign_id": "weronika",
-          "source_chapters": [
-            "WER-CH13"
-          ],
-          "account_mode": "FIRST_PERSON_RESIDENT_PACKING",
-          "summary": "Weronika pakuje rzeczy podczas nieobecności Andrzeja i Zuzi. Po ich powrocie dochodzi do rozmowy o wyprowadzce; narratorka opisuje własną decyzję odejścia oraz napięcie córki. Zuzia nagrywa wiadomość do rodziców, prosząc ich o zaprzestanie kłótni.",
-          "limitations": [
-            "Weronika nie opisuje wszystkich myśli Andrzeja; jej własny opis pozostaje perspektywą osoby pakującej."
-          ]
-        }
-      ],
-      "shared_core": [
-        "3 marca 2024 Andrzej wraca z Zuzią z aquaparku w Żorach do mieszkania przy Konopnickiej.",
-        "Po powrocie zastaje Weronikę pakującą rzeczy.",
-        "W mieszkaniu dochodzi do rozmowy o wyprowadzce, a Zuzia jest obecna.",
-        "Tego samego dnia Zuzia nagrywa wiadomość dla obojga rodziców."
-      ],
-      "differences": [
-        {
-          "topic": "Znaczenie pakowania",
-          "andrzej": "Odbiera pakowanie jako nagłą decyzję i próbuje ustalić jej powód.",
-          "weronika": "Przedstawia pakowanie jako wykonanie wcześniejszej decyzji o odejściu.",
-          "assessment": "Wspólny fakt pakowania; różne narracyjne rozumienie przyczyny i czasu decyzji."
-        },
-        {
-          "topic": "Treść i dostęp do nagrania",
-          "andrzej": "Opisuje, że nie zauważył momentu nagrywania przez Zuzię.",
-          "weronika": "Opisuje wiadomość i jej późniejsze odtworzenie w obecności dorosłych.",
-          "assessment": "Nie rekonstruować oryginalnego pliku audio; szczegóły procesu nagrywania z perspektywy obu rozdziałów pozostają odrębne."
-        }
-      ],
-      "canonical_rule": "PRESERVE_RETURN_AND_PACKING_AS_SHARED_SCENE; KEEP_CHILD_RECORDING_AS_SEPARATE_EVENT",
-      "unresolved_questions": [
-        "Nie ma pierwotnego pliku audio; zachowujemy wyłącznie treści jawnie przytoczone w obu książkach."
-      ],
-      "source_refs": [
-        {
-          "campaign_id": "andrzej",
-          "chapter_id": "AND-CH13",
-          "source_pdf_pages": [
-            71,
-            73
-          ],
-          "source_status": "canonical text edition confirmed by author",
-          "account_mode": "FIRST_PERSON_RETURNING_RESIDENT",
-          "account_summary": "Andrzej opisuje powrót z Żor i zastanie pakowania.",
-          "limitations": []
-        },
-        {
-          "campaign_id": "weronika",
-          "chapter_id": "WER-CH13",
-          "source_pdf_pages": [
-            119,
-            128
-          ],
-          "source_status": "canonical text edition confirmed by author",
-          "account_mode": "FIRST_PERSON_RESIDENT_PACKING",
-          "account_summary": "Weronika opisuje pakowanie, rozmowę po powrocie Andrzeja i nagranie Zuzi.",
           "limitations": []
         }
       ]
@@ -1423,6 +1759,95 @@
       ]
     },
     {
+      "id": "EVT-2024-04-03-EVENING-PARALLEL-AFTERMATH",
+      "date": {
+        "value": "2024-04-03",
+        "precision": "DAY",
+        "exact_day": "EXPLICIT_IN_BOTH_CHAPTER_CONTEXTS"
+      },
+      "location": {
+        "name": "Fundacja „Anielski Młyn”, Cieszyn — pokój Andrzeja; hostel „Być Razem”, Cieszyn — pokój Weroniki i Zuzi",
+        "precision": "MULTIPLE_SITES_IN_CIESZYN"
+      },
+      "classification": "PARALLEL_EVENTS_SAME_DATE",
+      "source_alignment": "Same-evening parallel events after mediation: Andrzej calls his mother; Weronika receives a missed call and discusses Renata and a drawing with Zuzia",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH28"
+          ],
+          "account_mode": "FIRST_PERSON_PHONE_CALL_TO_MOTHER",
+          "summary": "Wieczorem 3 kwietnia Andrzej, wyczerpany po mediacji i niedawnym pobycie w szpitalu, dzwoni z pokoju fundacji do matki Renaty. Przekazuje jej, że Weronika nie przyszła na spotkanie i nie odbierała telefonu. Renata mówi o tęsknocie za Zuzią i obawie, że nie zdąży jej ponownie zobaczyć; Andrzej obiecuje, że zrobi wszystko, by do spotkania doszło.",
+          "limitations": [
+            "Rozmowa jest relacją Andrzeja; nie ma niezależnego zapisu połączenia."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH28"
+          ],
+          "account_mode": "FIRST_PERSON_HOSTEL_SCENE_AND_UNANSWERED_CALL",
+          "summary": "Wieczorem Weronika wraca myślami do nieobecności na mediacji i otrzymuje nieodebrane połączenie z numeru, który kojarzy ze sprawą spotkania. Zuzia pyta o chorą babcię Renatę i chce przekazać jej rysunek; mówi też, że ojciec powinien wiedzieć, że córka o nim pamięta. Weronika przyjmuje kartkę, ale nie wysyła jej ani nie przekazuje wiadomości Andrzejowi.",
+          "limitations": [
+            "Weronika nie wie, czy nieodebrane połączenie pochodziło bezpośrednio od mediatora, Andrzeja czy innego uczestnika sprawy, dopóki nie ma potwierdzenia numeru."
+          ]
+        }
+      ],
+      "shared_core": [
+        "3 kwietnia 2024 wieczorem, po mediacji, oboje narratorzy pozostają w Cieszynie, ale w różnych miejscach.",
+        "Andrzej dzwoni do Renaty i informuje ją o nieobecności Weroniki na mediacji.",
+        "Weronika otrzymuje nieodebrane połączenie i rozmawia z Zuzią o Renacie oraz rysunku dla babci.",
+        "Brak potwierdzenia, że telefon Andrzeja do matki lub jego rozmowa z Renatą były znane Weronice tego wieczoru."
+      ],
+      "differences": [
+        {
+          "topic": "Kontakt z Renatą",
+          "andrzej": "Bezpośrednio rozmawia z matką i relacjonuje jej nieudaną mediację.",
+          "weronika": "Rozmawia z córką o chorobie Renaty i prośbie o przekazanie rysunku.",
+          "assessment": "To dwa równoległe kontakty, nie wspólna rozmowa ani potwierdzona wymiana informacji."
+        },
+        {
+          "topic": "Nieodebrane połączenie",
+          "andrzej": "Opisuje własny telefon do matki, a nie do Weroniki.",
+          "weronika": "Otrzymuje nieodebrane połączenie z numeru kojarzonego ze sprawą mediacji.",
+          "assessment": "Nie utożsamiać tych połączeń; ich związek nie jest potwierdzony."
+        }
+      ],
+      "canonical_rule": "PARALLEL_SAME_DATE_NOT_A_SHARED_CALL; DO_NOT_MERGE_UNRELATED_PHONE_CONTACTS",
+      "unresolved_questions": [
+        "Brak identyfikacji numeru nieodebranego połączenia w rozdziale Weroniki.",
+        "Nie wiadomo, czy rysunek Zuzi dotarł kiedykolwiek do Renaty."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH28",
+          "source_pdf_pages": [
+            140,
+            143
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_PHONE_CALL_TO_MOTHER",
+          "account_summary": "Andrzej opisuje rozmowę telefoniczną z matką Renatą.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH28",
+          "source_pdf_pages": [
+            283,
+            292
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_HOSTEL_SCENE_AND_UNANSWERED_CALL",
+          "account_summary": "Weronika opisuje nieodebrane połączenie i prośbę Zuzi o rysunek dla babci.",
+          "limitations": []
+        }
+      ]
+    },
+    {
       "id": "EVT-2024-04-03-MEDIATION",
       "date": {
         "value": "2024-04-03",
@@ -1531,95 +1956,6 @@
           "source_status": "canonical text edition confirmed by author",
           "account_mode": "FIRST_PERSON_NONATTENDANCE",
           "account_summary": "Weronika opisuje dzień mediacji spędzony w hostelu.",
-          "limitations": []
-        }
-      ]
-    },
-    {
-      "id": "EVT-2024-04-03-EVENING-PARALLEL-AFTERMATH",
-      "date": {
-        "value": "2024-04-03",
-        "precision": "DAY",
-        "exact_day": "EXPLICIT_IN_BOTH_CHAPTER_CONTEXTS"
-      },
-      "location": {
-        "name": "Fundacja „Anielski Młyn”, Cieszyn — pokój Andrzeja; hostel „Być Razem”, Cieszyn — pokój Weroniki i Zuzi",
-        "precision": "MULTIPLE_SITES_IN_CIESZYN"
-      },
-      "classification": "PARALLEL_EVENTS_SAME_DATE",
-      "source_alignment": "Same-evening parallel events after mediation: Andrzej calls his mother; Weronika receives a missed call and discusses Renata and a drawing with Zuzia",
-      "perspectives": [
-        {
-          "campaign_id": "andrzej",
-          "source_chapters": [
-            "AND-CH28"
-          ],
-          "account_mode": "FIRST_PERSON_PHONE_CALL_TO_MOTHER",
-          "summary": "Wieczorem 3 kwietnia Andrzej, wyczerpany po mediacji i niedawnym pobycie w szpitalu, dzwoni z pokoju fundacji do matki Renaty. Przekazuje jej, że Weronika nie przyszła na spotkanie i nie odbierała telefonu. Renata mówi o tęsknocie za Zuzią i obawie, że nie zdąży jej ponownie zobaczyć; Andrzej obiecuje, że zrobi wszystko, by do spotkania doszło.",
-          "limitations": [
-            "Rozmowa jest relacją Andrzeja; nie ma niezależnego zapisu połączenia."
-          ]
-        },
-        {
-          "campaign_id": "weronika",
-          "source_chapters": [
-            "WER-CH28"
-          ],
-          "account_mode": "FIRST_PERSON_HOSTEL_SCENE_AND_UNANSWERED_CALL",
-          "summary": "Wieczorem Weronika wraca myślami do nieobecności na mediacji i otrzymuje nieodebrane połączenie z numeru, który kojarzy ze sprawą spotkania. Zuzia pyta o chorą babcię Renatę i chce przekazać jej rysunek; mówi też, że ojciec powinien wiedzieć, że córka o nim pamięta. Weronika przyjmuje kartkę, ale nie wysyła jej ani nie przekazuje wiadomości Andrzejowi.",
-          "limitations": [
-            "Weronika nie wie, czy nieodebrane połączenie pochodziło bezpośrednio od mediatora, Andrzeja czy innego uczestnika sprawy, dopóki nie ma potwierdzenia numeru."
-          ]
-        }
-      ],
-      "shared_core": [
-        "3 kwietnia 2024 wieczorem, po mediacji, oboje narratorzy pozostają w Cieszynie, ale w różnych miejscach.",
-        "Andrzej dzwoni do Renaty i informuje ją o nieobecności Weroniki na mediacji.",
-        "Weronika otrzymuje nieodebrane połączenie i rozmawia z Zuzią o Renacie oraz rysunku dla babci.",
-        "Brak potwierdzenia, że telefon Andrzeja do matki lub jego rozmowa z Renatą były znane Weronice tego wieczoru."
-      ],
-      "differences": [
-        {
-          "topic": "Kontakt z Renatą",
-          "andrzej": "Bezpośrednio rozmawia z matką i relacjonuje jej nieudaną mediację.",
-          "weronika": "Rozmawia z córką o chorobie Renaty i prośbie o przekazanie rysunku.",
-          "assessment": "To dwa równoległe kontakty, nie wspólna rozmowa ani potwierdzona wymiana informacji."
-        },
-        {
-          "topic": "Nieodebrane połączenie",
-          "andrzej": "Opisuje własny telefon do matki, a nie do Weroniki.",
-          "weronika": "Otrzymuje nieodebrane połączenie z numeru kojarzonego ze sprawą mediacji.",
-          "assessment": "Nie utożsamiać tych połączeń; ich związek nie jest potwierdzony."
-        }
-      ],
-      "canonical_rule": "PARALLEL_SAME_DATE_NOT_A_SHARED_CALL; DO_NOT_MERGE_UNRELATED_PHONE_CONTACTS",
-      "unresolved_questions": [
-        "Brak identyfikacji numeru nieodebranego połączenia w rozdziale Weroniki.",
-        "Nie wiadomo, czy rysunek Zuzi dotarł kiedykolwiek do Renaty."
-      ],
-      "source_refs": [
-        {
-          "campaign_id": "andrzej",
-          "chapter_id": "AND-CH28",
-          "source_pdf_pages": [
-            140,
-            143
-          ],
-          "source_status": "canonical text edition confirmed by author",
-          "account_mode": "FIRST_PERSON_PHONE_CALL_TO_MOTHER",
-          "account_summary": "Andrzej opisuje rozmowę telefoniczną z matką Renatą.",
-          "limitations": []
-        },
-        {
-          "campaign_id": "weronika",
-          "chapter_id": "WER-CH28",
-          "source_pdf_pages": [
-            283,
-            292
-          ],
-          "source_status": "canonical text edition confirmed by author",
-          "account_mode": "FIRST_PERSON_HOSTEL_SCENE_AND_UNANSWERED_CALL",
-          "account_summary": "Weronika opisuje nieodebrane połączenie i prośbę Zuzi o rysunek dla babci.",
           "limitations": []
         }
       ]
@@ -2776,88 +3112,6 @@
       ]
     },
     {
-      "id": "EVT-2025-07-JEEP-POSSESSION-HEARING",
-      "date": {
-        "value": "2025-07",
-        "precision": "MONTH",
-        "exact_day": "NOT_STATED"
-      },
-      "location": {
-        "name": "Sąd Rejonowy w Cieszynie, sala posiedzeń",
-        "precision": "COURT_AND_CITY"
-      },
-      "classification": "SHARED_PROCEDURAL_EVENT",
-      "source_alignment": "SAME_HEARING; INCOMPLETE_TRANSCRIPT_AND_NO_OUTCOME",
-      "perspectives": [
-        {
-          "campaign_id": "andrzej",
-          "source_chapters": [
-            "AND-CH60"
-          ],
-          "account_mode": "FIRST_PERSON_COURT_PARTICIPANT",
-          "summary": "Andrzej opisuje rozprawę o wydanie Jeepa i odpowiedzi Weroniki oraz jej pełnomocnika o miejscu przechowywania auta, naprawie i osobie zajmującej się pojazdem.",
-          "limitations": [
-            "Interpretacja odpowiedzi jako unikania wykonania orzeczenia należy do narratora; rozdział nie zawiera niezależnego potwierdzenia lokalizacji pojazdu."
-          ]
-        },
-        {
-          "campaign_id": "weronika",
-          "source_chapters": [
-            "WER-CH60"
-          ],
-          "account_mode": "FIRST_PERSON_COURT_PARTICIPANT_WITH_INCOMPLETE_TRANSCRIPT",
-          "summary": "Weronika opisuje posiedzenie dotyczące przywrócenia Andrzejowi posiadania Jeepa. Przytacza niepełną transkrypcję, w której nie potrafi podać aktualnego miejsca pojazdu ani zakończenia naprawy.",
-          "limitations": [
-            "Transkrypcja jest niekompletna i urywa się; narratorka nie dopisuje brakujących zeznań. Posiedzenie nie ma w rozdziale opisanego rozstrzygnięcia."
-          ]
-        }
-      ],
-      "shared_core": [
-        "Oboje opisują posiedzenie w lipcu 2025 dotyczące Jeepa.",
-        "Pytania sądu dotyczą miejsca pojazdu i powodów, dla których nie został przekazany Andrzejowi.",
-        "Rozdziały nie podają końcowego rozstrzygnięcia z tego posiedzenia."
-      ],
-      "differences": [
-        {
-          "topic": "Przedstawienie stanu pojazdu i odpowiedzi Weroniki",
-          "andrzej": "Eksponuje sprzeczności w odpowiedziach oraz interpretuje je jako uchylanie się od zwrotu auta.",
-          "weronika": "Przytacza niepełną transkrypcję, początkową informację o parkingu i późniejsze przyznanie, że nie zna aktualnego miejsca pojazdu.",
-          "assessment": "Nie wyciągać wniosku o własności ani końcowym wyniku postępowania; sprawa w tych rozdziałach dotyczy posiadania."
-        }
-      ],
-      "canonical_rule": "PRESERVE_INCOMPLETE_TRANSCRIPT; DO_NOT_INFER_OWNERSHIP_OR_OUTCOME",
-      "unresolved_questions": [
-        "Aktualna lokalizacja Jeepa pozostaje nieustalona w obu opisach.",
-        "Brak rozstrzygnięcia z lipcowego posiedzenia w obu rozdziałach."
-      ],
-      "source_refs": [
-        {
-          "campaign_id": "andrzej",
-          "chapter_id": "AND-CH60",
-          "source_pdf_pages": [
-            262,
-            266
-          ],
-          "source_status": "canonical text edition confirmed by author",
-          "account_mode": "FIRST_PERSON_COURT_PARTICIPANT",
-          "account_summary": "Opis uczestnictwa Andrzeja w rozprawie.",
-          "limitations": []
-        },
-        {
-          "campaign_id": "weronika",
-          "chapter_id": "WER-CH60",
-          "source_pdf_pages": [
-            607,
-            629
-          ],
-          "source_status": "canonical text edition confirmed by author",
-          "account_mode": "FIRST_PERSON_COURT_PARTICIPANT_WITH_INCOMPLETE_TRANSCRIPT",
-          "account_summary": "Opis uczestnictwa Weroniki i niepełnej transkrypcji.",
-          "limitations": []
-        }
-      ]
-    },
-    {
       "id": "EVT-2025-07-BIRTHDAY-GIFT-ATTEMPT",
       "date": {
         "value": "2025-07",
@@ -2947,82 +3201,163 @@
       ]
     },
     {
-      "id": "EVT-2025-10-OZSS-SESSION",
+      "id": "EVT-2025-07-JEEP-POSSESSION-HEARING",
+      "date": {
+        "value": "2025-07",
+        "precision": "MONTH",
+        "exact_day": "NOT_STATED"
+      },
+      "location": {
+        "name": "Sąd Rejonowy w Cieszynie, sala posiedzeń",
+        "precision": "COURT_AND_CITY"
+      },
+      "classification": "SHARED_PROCEDURAL_EVENT",
+      "source_alignment": "SAME_HEARING; INCOMPLETE_TRANSCRIPT_AND_NO_OUTCOME",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH60"
+          ],
+          "account_mode": "FIRST_PERSON_COURT_PARTICIPANT",
+          "summary": "Andrzej opisuje rozprawę o wydanie Jeepa i odpowiedzi Weroniki oraz jej pełnomocnika o miejscu przechowywania auta, naprawie i osobie zajmującej się pojazdem.",
+          "limitations": [
+            "Interpretacja odpowiedzi jako unikania wykonania orzeczenia należy do narratora; rozdział nie zawiera niezależnego potwierdzenia lokalizacji pojazdu."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH60"
+          ],
+          "account_mode": "FIRST_PERSON_COURT_PARTICIPANT_WITH_INCOMPLETE_TRANSCRIPT",
+          "summary": "Weronika opisuje posiedzenie dotyczące przywrócenia Andrzejowi posiadania Jeepa. Przytacza niepełną transkrypcję, w której nie potrafi podać aktualnego miejsca pojazdu ani zakończenia naprawy.",
+          "limitations": [
+            "Transkrypcja jest niekompletna i urywa się; narratorka nie dopisuje brakujących zeznań. Posiedzenie nie ma w rozdziale opisanego rozstrzygnięcia."
+          ]
+        }
+      ],
+      "shared_core": [
+        "Oboje opisują posiedzenie w lipcu 2025 dotyczące Jeepa.",
+        "Pytania sądu dotyczą miejsca pojazdu i powodów, dla których nie został przekazany Andrzejowi.",
+        "Rozdziały nie podają końcowego rozstrzygnięcia z tego posiedzenia."
+      ],
+      "differences": [
+        {
+          "topic": "Przedstawienie stanu pojazdu i odpowiedzi Weroniki",
+          "andrzej": "Eksponuje sprzeczności w odpowiedziach oraz interpretuje je jako uchylanie się od zwrotu auta.",
+          "weronika": "Przytacza niepełną transkrypcję, początkową informację o parkingu i późniejsze przyznanie, że nie zna aktualnego miejsca pojazdu.",
+          "assessment": "Nie wyciągać wniosku o własności ani końcowym wyniku postępowania; sprawa w tych rozdziałach dotyczy posiadania."
+        }
+      ],
+      "canonical_rule": "PRESERVE_INCOMPLETE_TRANSCRIPT; DO_NOT_INFER_OWNERSHIP_OR_OUTCOME",
+      "unresolved_questions": [
+        "Aktualna lokalizacja Jeepa pozostaje nieustalona w obu opisach.",
+        "Brak rozstrzygnięcia z lipcowego posiedzenia w obu rozdziałach."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH60",
+          "source_pdf_pages": [
+            262,
+            266
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_COURT_PARTICIPANT",
+          "account_summary": "Opis uczestnictwa Andrzeja w rozprawie.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH60",
+          "source_pdf_pages": [
+            607,
+            629
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_COURT_PARTICIPANT_WITH_INCOMPLETE_TRANSCRIPT",
+          "account_summary": "Opis uczestnictwa Weroniki i niepełnej transkrypcji.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2025-10-APPEAL-ORDER",
       "date": {
         "value": "2025-10",
         "precision": "MONTH",
         "exact_day": "NOT_STATED"
       },
       "location": {
-        "name": "Placówka OZSS w Cieszynie",
-        "precision": "INSTITUTION_AND_CITY"
+        "name": "Sąd Apelacyjny — siedziba i miejscowość nieustalone w tych rozdziałach",
+        "precision": "COURT_LEVEL_ONLY"
       },
-      "classification": "SHARED_PROCEDURAL_EVENT_WITH_REPORTED_DETAIL",
-      "source_alignment": "BOTH_PRESENT; ROOM_LOCKING_DETAIL_HAS_ASYMMETRIC_SOURCE",
+      "classification": "SHARED_PROCEDURAL_DECISION_REPORTED_BY_COUNSEL",
+      "source_alignment": "SAME_OUTCOME_REPORTED; DIFFERENT_CHANNEL_AND_INTERPRETATION",
       "perspectives": [
         {
           "campaign_id": "andrzej",
           "source_chapters": [
-            "AND-CH65"
+            "AND-CH68"
           ],
-          "account_mode": "FIRST_PERSON_DIRECT_PARTICIPANT",
-          "summary": "Andrzej opisuje przyjazd na badanie OZSS, odprowadzenie do małego pomieszczenia bez okien i zamknięcie drzwi na klucz; słyszy, że ma to związek z zakazem zbliżania i obecnością córki w placówce.",
+          "account_mode": "OUTCOME_RELAYED_BY_HIS_LAWYER_BY_PHONE",
+          "summary": "Andrzej otrzymuje telefon od pełnomocnika, który informuje o oddaleniu apelacji i czyta wybrane fragmenty uzasadnienia; Andrzej zaprzecza przytoczonym zarzutom.",
           "limitations": [
-            "Interpretacja procedury jako potraktowania go jak zagrożenia jest oceną narratora."
+            "Narrator nie ma w tym rozdziale pełnego egzemplarza uzasadnienia."
           ]
         },
         {
           "campaign_id": "weronika",
           "source_chapters": [
-            "WER-CH65"
+            "WER-CH68"
           ],
-          "account_mode": "DIRECT_PRESENCE; ROOM_DETAIL_RELAYED_LATER",
-          "summary": "Weronika przyjeżdża z Zuzią, widzi Andrzeja na korytarzu i obserwuje rozdzielenie dróg rodziców. O zamknięciu go w pomieszczeniu dowiaduje się później z jego relacji; nie widzi samego zdarzenia.",
+          "account_mode": "OUTCOME_RELAYED_TO_HER_BY_MESSAGE_OR_COUNSEL",
+          "summary": "Weronika otrzymuje wiadomość o nieuwzględnieniu żądania Andrzeja i utrzymaniu zakazu; przytacza wybrane fragmenty uzasadnienia i opisuje własną reakcję.",
           "limitations": [
-            "Nie opisuje przebiegu badania Andrzeja ani prywatnej rozmowy Zuzi."
+            "Nie przedstawia pełnego pisemnego rozstrzygnięcia ani wszystkich motywów sądu."
           ]
         }
       ],
       "shared_core": [
-        "Oboje opisują badanie OZSS w październiku 2025 w Cieszynie.",
-        "Andrzej i Weronika przebywają w tym samym obiekcie, a Zuzia jest badana osobno."
+        "Obie narracje podają, że w październiku 2025 apelacja Andrzeja nie została uwzględniona, a zakaz pozostał w mocy.",
+        "Obie przytaczają fragmenty uzasadnienia odnoszące się do zarzutów inwigilacji, nagrywania i gróźb."
       ],
       "differences": [
         {
-          "topic": "Zamknięcie Andrzeja w osobnym pomieszczeniu",
-          "andrzej": "Opisuje je jako bezpośrednie doświadczenie.",
-          "weronika": "Nie obserwuje zamknięcia; przytacza je jako późniejszą relację Andrzeja.",
-          "assessment": "Zdarzenie ma bezpośredni opis tylko w narracji Andrzeja; wersja Weroniki nie jest niezależnym potwierdzeniem."
+          "topic": "Sposób otrzymania decyzji i jej znaczenie",
+          "andrzej": "Otrzymuje informację telefonicznie od swojego pełnomocnika i kwestionuje zarzuty.",
+          "weronika": "Otrzymuje wiadomość o wyniku i reaguje ulgą, lecz konfrontuje ją z treścią opinii OZSS.",
+          "assessment": "Wspólny raportowany wynik; kanał i emocjonalna interpretacja różne. Nie zastępować pełnego uzasadnienia streszczeniami narratorów."
         }
       ],
-      "canonical_rule": "MARK_SECONDARY_ACCOUNT_EXPLICITLY; DO_NOT_COUNT_AS_INDEPENDENT_CORROBORATION",
+      "canonical_rule": "RECORD_REPORTED_OUTCOME; DO_NOT_RECONSTRUCT_MISSING_JUDGMENT",
       "unresolved_questions": [
-        "Nie ma pełnego protokołu badania ani końcowej opinii w tych rozdziałach.",
-        "Treść osobnej rozmowy Zuzi nie jest ujawniona."
+        "Dokładny dzień decyzji, pełne uzasadnienie i pełny zakres rozstrzygnięcia nie są dostępne w tych rozdziałach."
       ],
       "source_refs": [
         {
           "campaign_id": "andrzej",
-          "chapter_id": "AND-CH65",
+          "chapter_id": "AND-CH68",
           "source_pdf_pages": [
-            279,
-            281
+            288,
+            290
           ],
           "source_status": "canonical text edition confirmed by author",
-          "account_mode": "FIRST_PERSON_DIRECT_PARTICIPANT",
-          "account_summary": "Andrzej opisuje własne oczekiwanie i pomieszczenie.",
+          "account_mode": "OUTCOME_RELAYED_BY_COUNSEL",
+          "account_summary": "Andrzej otrzymuje telefoniczny przekaz od swojego pełnomocnika.",
           "limitations": []
         },
         {
           "campaign_id": "weronika",
-          "chapter_id": "WER-CH65",
+          "chapter_id": "WER-CH68",
           "source_pdf_pages": [
-            655,
-            660
+            675,
+            681
           ],
           "source_status": "canonical text edition confirmed by author",
-          "account_mode": "DIRECT_PRESENCE_WITH_LATER_RELAYED_DETAIL",
-          "account_summary": "Weronika widzi obecność Andrzeja, ale opis zamknięcia przypisuje jego późniejszej relacji.",
+          "account_mode": "OUTCOME_RELAYED_TO_HER",
+          "account_summary": "Weronika otrzymuje wiadomość i czyta wybrane fragmenty uzasadnienia.",
           "limitations": []
         }
       ]
@@ -3109,81 +3444,82 @@
       ]
     },
     {
-      "id": "EVT-2025-10-APPEAL-ORDER",
+      "id": "EVT-2025-10-OZSS-SESSION",
       "date": {
         "value": "2025-10",
         "precision": "MONTH",
         "exact_day": "NOT_STATED"
       },
       "location": {
-        "name": "Sąd Apelacyjny — siedziba i miejscowość nieustalone w tych rozdziałach",
-        "precision": "COURT_LEVEL_ONLY"
+        "name": "Placówka OZSS w Cieszynie",
+        "precision": "INSTITUTION_AND_CITY"
       },
-      "classification": "SHARED_PROCEDURAL_DECISION_REPORTED_BY_COUNSEL",
-      "source_alignment": "SAME_OUTCOME_REPORTED; DIFFERENT_CHANNEL_AND_INTERPRETATION",
+      "classification": "SHARED_PROCEDURAL_EVENT_WITH_REPORTED_DETAIL",
+      "source_alignment": "BOTH_PRESENT; ROOM_LOCKING_DETAIL_HAS_ASYMMETRIC_SOURCE",
       "perspectives": [
         {
           "campaign_id": "andrzej",
           "source_chapters": [
-            "AND-CH68"
+            "AND-CH65"
           ],
-          "account_mode": "OUTCOME_RELAYED_BY_HIS_LAWYER_BY_PHONE",
-          "summary": "Andrzej otrzymuje telefon od pełnomocnika, który informuje o oddaleniu apelacji i czyta wybrane fragmenty uzasadnienia; Andrzej zaprzecza przytoczonym zarzutom.",
+          "account_mode": "FIRST_PERSON_DIRECT_PARTICIPANT",
+          "summary": "Andrzej opisuje przyjazd na badanie OZSS, odprowadzenie do małego pomieszczenia bez okien i zamknięcie drzwi na klucz; słyszy, że ma to związek z zakazem zbliżania i obecnością córki w placówce.",
           "limitations": [
-            "Narrator nie ma w tym rozdziale pełnego egzemplarza uzasadnienia."
+            "Interpretacja procedury jako potraktowania go jak zagrożenia jest oceną narratora."
           ]
         },
         {
           "campaign_id": "weronika",
           "source_chapters": [
-            "WER-CH68"
+            "WER-CH65"
           ],
-          "account_mode": "OUTCOME_RELAYED_TO_HER_BY_MESSAGE_OR_COUNSEL",
-          "summary": "Weronika otrzymuje wiadomość o nieuwzględnieniu żądania Andrzeja i utrzymaniu zakazu; przytacza wybrane fragmenty uzasadnienia i opisuje własną reakcję.",
+          "account_mode": "DIRECT_PRESENCE; ROOM_DETAIL_RELAYED_LATER",
+          "summary": "Weronika przyjeżdża z Zuzią, widzi Andrzeja na korytarzu i obserwuje rozdzielenie dróg rodziców. O zamknięciu go w pomieszczeniu dowiaduje się później z jego relacji; nie widzi samego zdarzenia.",
           "limitations": [
-            "Nie przedstawia pełnego pisemnego rozstrzygnięcia ani wszystkich motywów sądu."
+            "Nie opisuje przebiegu badania Andrzeja ani prywatnej rozmowy Zuzi."
           ]
         }
       ],
       "shared_core": [
-        "Obie narracje podają, że w październiku 2025 apelacja Andrzeja nie została uwzględniona, a zakaz pozostał w mocy.",
-        "Obie przytaczają fragmenty uzasadnienia odnoszące się do zarzutów inwigilacji, nagrywania i gróźb."
+        "Oboje opisują badanie OZSS w październiku 2025 w Cieszynie.",
+        "Andrzej i Weronika przebywają w tym samym obiekcie, a Zuzia jest badana osobno."
       ],
       "differences": [
         {
-          "topic": "Sposób otrzymania decyzji i jej znaczenie",
-          "andrzej": "Otrzymuje informację telefonicznie od swojego pełnomocnika i kwestionuje zarzuty.",
-          "weronika": "Otrzymuje wiadomość o wyniku i reaguje ulgą, lecz konfrontuje ją z treścią opinii OZSS.",
-          "assessment": "Wspólny raportowany wynik; kanał i emocjonalna interpretacja różne. Nie zastępować pełnego uzasadnienia streszczeniami narratorów."
+          "topic": "Zamknięcie Andrzeja w osobnym pomieszczeniu",
+          "andrzej": "Opisuje je jako bezpośrednie doświadczenie.",
+          "weronika": "Nie obserwuje zamknięcia; przytacza je jako późniejszą relację Andrzeja.",
+          "assessment": "Zdarzenie ma bezpośredni opis tylko w narracji Andrzeja; wersja Weroniki nie jest niezależnym potwierdzeniem."
         }
       ],
-      "canonical_rule": "RECORD_REPORTED_OUTCOME; DO_NOT_RECONSTRUCT_MISSING_JUDGMENT",
+      "canonical_rule": "MARK_SECONDARY_ACCOUNT_EXPLICITLY; DO_NOT_COUNT_AS_INDEPENDENT_CORROBORATION",
       "unresolved_questions": [
-        "Dokładny dzień decyzji, pełne uzasadnienie i pełny zakres rozstrzygnięcia nie są dostępne w tych rozdziałach."
+        "Nie ma pełnego protokołu badania ani końcowej opinii w tych rozdziałach.",
+        "Treść osobnej rozmowy Zuzi nie jest ujawniona."
       ],
       "source_refs": [
         {
           "campaign_id": "andrzej",
-          "chapter_id": "AND-CH68",
+          "chapter_id": "AND-CH65",
           "source_pdf_pages": [
-            288,
-            290
+            279,
+            281
           ],
           "source_status": "canonical text edition confirmed by author",
-          "account_mode": "OUTCOME_RELAYED_BY_COUNSEL",
-          "account_summary": "Andrzej otrzymuje telefoniczny przekaz od swojego pełnomocnika.",
+          "account_mode": "FIRST_PERSON_DIRECT_PARTICIPANT",
+          "account_summary": "Andrzej opisuje własne oczekiwanie i pomieszczenie.",
           "limitations": []
         },
         {
           "campaign_id": "weronika",
-          "chapter_id": "WER-CH68",
+          "chapter_id": "WER-CH65",
           "source_pdf_pages": [
-            675,
-            681
+            655,
+            660
           ],
           "source_status": "canonical text edition confirmed by author",
-          "account_mode": "OUTCOME_RELAYED_TO_HER",
-          "account_summary": "Weronika otrzymuje wiadomość i czyta wybrane fragmenty uzasadnienia.",
+          "account_mode": "DIRECT_PRESENCE_WITH_LATER_RELAYED_DETAIL",
+          "account_summary": "Weronika widzi obecność Andrzeja, ale opis zamknięcia przypisuje jego późniejszej relacji.",
           "limitations": []
         }
       ]
