@@ -6,7 +6,7 @@
 **Gałąź wykonawcza:** main — jedyna dozwolona  
 **Źródło prawdy:** ten plik.  
 **Stan planu:** BASELINE USTALONY; PRODUKT NIEUKOŃCZONY.  
-**Aktualny punkt:** SRC-002 — kompletna tabela rozdziałów obu kampanii.
+**Aktualny punkt:** SRC-002 — przegląd treści źródłowych; stan: Andrzej 70/70, Weronika 40/70 rozdziałów głównych.
 
 ---
 
@@ -184,7 +184,7 @@ SRC-001 został zamknięty po jawnych decyzjach autora. P01 nadal trwa; tylko pi
 | SRC-004 | Sporządzić atlas lokacji dla obu książek: adres/obszar, współrzędne, data, pora dnia, ujęcie i zakres geometryczny wymagany w scenie | NOT_STARTED | każda scena z lokacją ma wpis; brak lokacji nie jest zgadywany |
 | SRC-005 | Sporządzić rejestr postaci, pseudonimów, aliasów, wieku kanonicznego, relacji i wyglądu | NOT_STARTED | wszystkie postacie obu książek i 55 profili postaci mają stabilne ID; aliasy nie łączą różnych osób automatycznie |
 | SRC-006 | Oznaczyć cytaty, dialogi chronione, oryginalne nagrania, głos dziecka, prywatne materiały i prawa do assetów | NOT_STARTED | każdy materiał ma status źródła i publikacji; chronione teksty/media nie trafiają do publicznych katalogów |
-| SRC-007 | Sklasyfikować dodatki PDF: 55 profili postaci, 18 rozdziałów „Ten, który to pisał”, „List do Zuzi”, 9 części „Listu Otwartego”, materiały końcowe innych tytułów, prologi, zakończenia, galerie i trzy DLC | NOT_STARTED | kompletna lista dodatkowych pozycji z określoną formą użycia; paratekst i promocja nie są mylone z 143 rozdziałami kampanii ani trzema DLC |
+| SRC-007 | Sklasyfikować dodatki PDF: 55 profili postaci, 18 rozdziałów „Ten, który to pisał”, „List do Zuzi”, 9 części „Listu Otwartego”, materiały końcowe innych tytułów, prologi, zakończenia, galerie i trzy DLC | NOT_STARTED | kompletna lista dodatkowych pozycji z określoną formą użycia; paratekst i promocja nie są mylone ze 140 rozdziałami głównymi, 6 bonusami post-game (146 slotów grywalnych), 143 rekordami indeksu źródłowego ani trzema DLC |
 | SRC-008 | Wprowadzić walidator kompletności manifestu źródeł i testy pokrycia | NOT_STARTED | test wykrywa brak ID, stron, aktu, statusu źródła, duplikaty oraz pomieszanie kampanii |
 
 **Gate P01:** 100% z 140 głównych rozdziałów ma źródło i metadane; sześć bonusów ma osobne ID, warunki odblokowania i status źródła; wszystkie dodatki są zinwentaryzowane. Wszystkie sprzeczności są zapisane jawnie. Dopiero wtedy aktywujemy P02.
@@ -220,7 +220,7 @@ SRC-001 został zamknięty po jawnych decyzjach autora. P01 nadal trwa; tylko pi
 | ID | Zadanie | Status | Kryterium zamknięcia |
 |---|---|---|---|
 | NAR-001 | Ukończyć CampaignRouter i izolację dwóch kampanii | PARTIAL — routing w kodzie | test pełnego cyklu start/continue/save/replay obu kampanii bez wycieku stanu |
-| NAR-002 | Zrealizować NarrativeGraph i progresję 143 rozdziałów | NOT_STARTED | brak przeskakiwania, duplikowania i wejścia do rozdziału bez spełnionych warunków |
+| NAR-002 | Zrealizować NarrativeGraph i progresję 146 grywalnych rozdziałów (140 głównych + 6 bonusów post-game) | NOT_STARTED | brak przeskakiwania, duplikowania i wejścia do rozdziału bez spełnionych warunków; bonus bez ukończenia 70 rozdziałów właściwej kampanii pozostaje zablokowany |
 | NAR-003 | Zrealizować niezmienny ChoiceLedger z idempotencją, replay i wersjonowaniem decyzji | PARTIAL — część kontraktu stanu | każda decyzja ma ID, kampanię, źródło, opcje, warunki, konsekwencje i konwergencję |
 | NAR-004 | Zbudować dialogi: drzewo, wybór, timing, reakcje, napisy i synchronizacja audio | NOT_STARTED | wszystkie gałęzie i odmiany PL/EN testowane; żadna kwestia nie jest brakującym kluczem |
 | NAR-005 | Zbudować QTE oraz alternatywy dostępności | NOT_STARTED | sukces, porażka, timeout, assist/no-time i pauza mają deterministyczne wyniki |
@@ -235,7 +235,7 @@ SRC-001 został zamknięty po jawnych decyzjach autora. P01 nadal trwa; tylko pi
 
 | ID | Zadanie | Status | Kryterium zamknięcia |
 |---|---|---|---|
-| WORLD-001 | Powiązać wszystkie sceny 143 rozdziałów z mapą lokacji z SRC-004 | NOT_STARTED | każda scena ma miasto, zakres, współrzędne, datę i obszar gry |
+| WORLD-001 | Powiązać sceny wszystkich 146 grywalnych rozdziałów (140 głównych + 6 bonusów) z mapą lokacji z SRC-004 | NOT_STARTED | każda scena ma miasto, zakres, współrzędne, datę i obszar gry; sloty bonusowe są mapowane oddzielnie od głównej progresji |
 | WORLD-002 | Dokończyć rejestr licencji, proweniencji, epok i hashy źródeł PL/CZ | PARTIAL — OSM attribution istnieje | każda warstwa ma legalny status, źródło, datę, CRS i SHA-256 |
 | WORLD-003 | Uzupełnić rzeczywiste dane OSM/BDOT10k/ČÚZK dla lokacji wykorzystywanych przez fabułę | PARTIAL — 397 budynków/145 dróg z częściowych wycinków | komplet geometrii potrzebnej do wszystkich scen, bez fikcyjnego domykania ulic |
 | WORLD-004 | Pobrać i zaimportować oryginalne CityGML LoD1/LoD2 GUGiK dla obszarów fabularnych | PARTIAL — importer, bez pełnej paczki | rzeczywiste budynki, potwierdzony CRS, osie, wysokości i geometrię |
@@ -275,9 +275,9 @@ SRC-001 został zamknięty po jawnych decyzjach autora. P01 nadal trwa; tylko pi
 
 **Gate P07:** oba rozdziały referencyjne spełniają standard DoD. Nie rozpoczynać masowej produkcji kolejnych rozdziałów przed zaliczeniem obu.
 
-### P08 — Produkcja wszystkich 143 rozdziałów (punkt po punkcie)
+### P08 — Produkcja wszystkich 146 grywalnych rozdziałów (punkt po punkcie)
 
-Każdy wiersz to osobny punkt realizowany sekwencyjnie. W obrębie rozdziału obowiązuje ten sam pełny pipeline: źródło → scenariusz → graf wyborów → lokacje → storyboard → modele/animacje → audio/napisy → implementacja → testy → profilowanie → zapis i odbiór. Nie rozpoczynać kolejnego rozdziału, dopóki aktualny nie spełni DoD.
+Zakres P08 obejmuje 140 rozdziałów głównych oraz 6 rozdziałów bonusowych post-game. Liczba 143 oznacza wyłącznie rekordy indeksu źródłowego (70 rozdziałów Andrzeja + 70 głównych rozdziałów Weroniki + 3 źródłowe rozdziały Aktu Łaski); nie jest liczbą wszystkich slotów grywalnych. Trzy bonusy Andrzeja są dodatkowymi treściami gry i nie tworzą nowych rozdziałów książki.\n\nKażdy wiersz to osobny punkt realizowany sekwencyjnie. W obrębie rozdziału obowiązuje ten sam pełny pipeline: źródło → scenariusz → graf wyborów → lokacje → storyboard → modele/animacje → audio/napisy → implementacja → testy → profilowanie → zapis i odbiór. Nie rozpoczynać kolejnego rozdziału, dopóki aktualny nie spełni DoD.
 
 #### 8A. Kampania Andrzeja — Człowiek Roku (70 rozdziałów)
 
@@ -464,7 +464,7 @@ Każdy wiersz to osobny punkt realizowany sekwencyjnie. W obrębie rozdziału ob
 
 ### P09 — Dodatki, galerie, portrety i DLC
 
-Materiały poniżej są osobnymi rekordami. Nie wliczają się do liczby 143 rozdziałów głównych.
+Materiały poniżej są osobnymi rekordami. Nie wliczają się do 140 rozdziałów głównych ani 6 slotów bonusowych post-game; pozostają zasobami dodatkowymi poza 146 grywalnymi rozdziałami. Liczba 143 dotyczy indeksu źródłowego, nie liczby rozdziałów głównych.
 
 #### 9A. Pionki na szachownicy — 55 portretów Weroniki
 
@@ -587,7 +587,7 @@ Dla każdego DLC wymagane są: źródło, zakres, lista scen/assetów, odrębny 
 
 | ID | Zadanie | Status | Kryterium zamknięcia |
 |---|---|---|---|
-| QA-001 | Zbudować pełną macierz testów funkcjonalnych 143 rozdziałów i dodatków | NOT_STARTED | każdy content ID ma test źródła, wejścia, wyboru, zakończenia i zapisu |
+| QA-001 | Zbudować pełną macierz testów funkcjonalnych 146 grywalnych rozdziałów oraz dodatków | NOT_STARTED | każdy content ID, w tym 6 bonusów post-game, ma test źródła/pochodzenia, wejścia, wyboru, zakończenia, blokady odblokowania i zapisu |
 | QA-002 | Uzyskać 100% pokrycia gałęzi krytycznej logiki | NOT_STARTED | ChoiceLedger, NarrativeGraph, SaveStore, CampaignRouter, questy, galeria i DLC: 100% gałęzi |
 | QA-003 | Testować wszystkie warianty wyborów i konwergencji | NOT_STARTED | żadna gałąź bez testu; replays i idempotencja sprawdzone |
 | QA-004 | Dostosować release gate do lokalnych dowodów i symulacji | PARTIAL — schema 2 istnieje | lokalne testy/raporty/hash wystarczają; brak wymogu zewnętrznego audytu lub niedostępnego URL |
@@ -596,7 +596,7 @@ Dla każdego DLC wymagane są: źródło, zakres, lista scen/assetów, odrębny 
 | QA-007 | Zmierzyć p50/p95/p99 frametime, FPS, RAM/VRAM, loading, streaming, draw calls i rozmiary assetów | PARTIAL — instrumentacja referencyjna | raport dla low/mid/high profilu i każdej sceny krytycznej |
 | QA-008 | Przetestować długie sesje, zmianę scen, temperaturę modelowaną i degradację zasobów | NOT_STARTED | brak narastającego wycieku; system quality scaler utrzymuje budżety |
 | QA-009 | Sprawdzić całkowitą zgodność wersji, migracji, backupów i reinstalacji | NOT_STARTED | save upgrade matrix wszystkich poprzednich schematów i dwóch kampanii |
-| QA-010 | Zbudować raport pokrycia wszystkich 143 rozdziałów i wszystkich dodatków | NOT_STARTED | 0 pozycji bez statusu i 0 fałszywie zaakceptowanych pozycji |
+| QA-010 | Zbudować raport pokrycia wszystkich 146 grywalnych rozdziałów i wszystkich dodatków | NOT_STARTED | 0 pozycji bez statusu i 0 fałszywie zaakceptowanych pozycji; 143 rekordy źródłowe są raportowane osobno od 146 slotów grywalnych |
 | QA-011 | Uruchomić cały zestaw testów lokalnie, deterministycznie i odtworzalnie | NOT_STARTED | komplet komend z exit code 0; GitHub Actions nie jest jedynym dowodem |
 | QA-012 | Wykonać test aktualizacji APK, awarii i rollbacku | NOT_STARTED | aplikacja wraca do poprzedniego poprawnego stanu, zapisy obu kampanii zachowane |
 
@@ -610,7 +610,7 @@ Dla każdego DLC wymagane są: źródło, zakres, lista scen/assetów, odrębny 
 | REL-004 | Zbudować paczkę wydania: binaria, manifest assetów, licencje, changelog, hash | NOT_STARTED | kompletna, odtwarzalna dystrybucja w jednym archiwum |
 | REL-005 | Przygotować privacy policy, informacje o danych offline i kontrolę zgód | NOT_STARTED | brak niejawnego transferu danych; logi bez danych wrażliwych |
 | REL-006 | Przygotować procedurę rollbacku i odzyskania stanu użytkownika | NOT_STARTED | przetestowany rollback aplikacji i migracji zapisów |
-| REL-007 | Zamknąć finalny raport produktu | NOT_STARTED | 143/143 rozdziałów, dodatki, testy, wydajność, geodata i build mają prawdziwe dowody |
+| REL-007 | Zamknąć finalny raport produktu | NOT_STARTED | 146/146 grywalnych rozdziałów (140 głównych + 6 bonusów) oraz dodatki, testy, wydajność, geodata i build mają prawdziwe dowody |
 
 ---
 
@@ -618,7 +618,7 @@ Dla każdego DLC wymagane są: źródło, zakres, lista scen/assetów, odrębny 
 
 | Domena | Zakres do pokrycia | Punkty roadmapy | Minimalny dowód 100% |
 |---|---|---|---|
-| Kanon i źródła | obie książki, 143 pozycje, strony, cytaty, chronologia | SRC-001…SRC-008 | 100% rekordów źródłowych |
+| Kanon i źródła | obie książki, 143 rekordy indeksu źródłowego (140 głównych + 3 źródłowe rozdziały Aktu Łaski), strony, cytaty i chronologia | SRC-001…SRC-008 | 100% rekordów źródłowych; trzy oryginalne bonusy Andrzeja oznaczone oddzielnie jako treści gry |
 | Główna kampania Andrzeja | CH01–CH70, 4 akty, kanoniczny finał | P08 / AND-01…70 | 70/70 zaliczone; 3 bonusy post-game osobno |
 | Główna kampania Weroniki | CH01–CH70 | P08 / WER-01…70 | 70/70 zaliczone; 3 bonusy post-game osobno |
 | Dwugłos | zdarzenia wspólne, sprzeczności narracji, osobne perspektywy | SRC-003, NAR-001…010 | brak mieszania kampanii |
@@ -646,7 +646,7 @@ Dla każdego DLC wymagane są: źródło, zakres, lista scen/assetów, odrębny 
 
 Kolejność nadrzędna:
 
-GOV → SRC → ARCH → APP → NAR → WORLD → ART/CIN → VSLICE → 143 CHAPTERS → EXTRAS/DLC → QA → RELEASE
+GOV → SRC → ARCH → APP → NAR → WORLD → ART/CIN → VSLICE → 146 PLAYABLE CHAPTERS (140 MAIN + 6 POST-GAME) → EXTRAS/DLC → QA → RELEASE
 
 Zasady dodatkowe:
 - P08 nie rozpoczyna się bez dwóch zaliczonych vertical slices P07.
@@ -662,19 +662,21 @@ Zasady dodatkowe:
 
 GOV-001 i GOV-002 są zamykane przez commit dodający ten plik i wskazanie go w README oraz docs/DELIVERY_ROADMAP.md.
 
-Bieżący punkt wykonawczy: SRC-001 — inwentaryzacja i zamrożenie źródeł kanonicznych.
+Bieżący punkt wykonawczy: **SRC-002 — ukończenie źródłowego przeglądu metadanych 70 rozdziałów głównych każdej kampanii oraz walidacja sześciu bonusów post-game.**
 
-Zakres tego punktu:
-1. potwierdzić wydania i kompletność Człowieka Roku oraz Oczami Alienatorki;
-2. uzgodnić źródła PDF i strony drukowane;
-3. policzyć i zahashować materiały źródłowe bez publikowania ich treści;
-4. wskazać wszystkie treści główne i dodatkowe;
-5. odnotować konflikty/rozbieżności zamiast rozstrzygać je domysłem.
+Aktualny postęp przeglądu treści: Andrzej 70/70, Weronika 40/70 (łącznie 110/140 rozdziałów głównych). Sześć slotów bonusowych ma osobne identyfikatory, warunki odblokowania i status źródła; nie oznacza to ukończenia ich adaptacji ani produkcji.
 
-**SRC-001 jest zamknięty. Bieżący punkt to SRC-002; ARCH-001 i punkty aplikacyjne pozostają zablokowane do zamknięcia P01.**
+Zakres bieżącego punktu:
+1. przejrzeć WER-CH41–70 na podstawie kanonicznego PDF, zapisując osobno fakty, relację narratorki i nierozstrzygnięte kwestie;
+2. zweryfikować granice stron, daty, postacie i miejsca każdego rozdziału;
+3. utrzymać WER-CH71–73 jako źródłowe rozdziały Aktu Łaski mapowane na WER-BONUS-01–03;
+4. utrzymać AND-BONUS-01–03 jako oryginalne sloty gry oczekujące na autorskie opracowanie;
+5. nie rozpoczynać P02, dopóki SRC-002 i pozostałe punkty P01 nie przejdą kryteriów akceptacji.
+
+**SRC-001 jest zamknięty. SRC-002 pozostaje ACTIVE; ARCH-001 i punkty aplikacyjne pozostają zablokowane do zamknięcia P01.**
 
 ## 8. Historia aktualizacji
 
 | Wersja | Zmiana |
 |---|---|
-| 1.0 | Utworzenie nadrzędnej roadmapy; objęcie dwóch kampanii, 143 rozdziałów, 82 rekordów dodatków, trzech DLC, świata 1:1, architektury, cinematic, QA i Android release |
+| 1.0 | Utworzenie nadrzędnej roadmapy; objęcie dwóch książek, 143 rekordów indeksu źródłowego, 140 rozdziałów głównych, sześciu bonusów post-game (146 slotów grywalnych), 82 rekordów dodatków i trzech DLC |\n| 1.1 | Ujednolicenie liczby grywalnych rozdziałów i indeksu źródeł; doprecyzowanie kryteriów QA/release; aktualizacja postępu SRC-002 do 110/140 rozdziałów głównych po przeglądzie WER-CH36–40 |
