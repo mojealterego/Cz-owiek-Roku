@@ -445,15 +445,19 @@ def validate_coverage(coverage: dict[str, Any], timeline: dict[str, Any], regist
             ]
             if linked_to not in {event.get("id") for event in matching}:
                 errors.append(f"{where}.linked_event_id does not connect both chapters")
-        elif status == "PENDING_SOURCE_PASSAGE_COMPARISON":
+        elif status in {"PENDING_SOURCE_PASSAGE_COMPARISON", "RELATED_SEQUENCE_NOT_SAME_SCENE", "RESOLVED_NO_SHARED_SCENE"}:
             if linked_to is not None:
-                errors.append(f"{where} pending candidate must have null linked_event_id")
+                errors.append(f"{where} unresolved or non-shared candidate must have null linked_event_id")
+            if not _is_nonempty_string(candidate.get("resolution_note")):
+                errors.append(f"{where}.resolution_note is required")
         else:
             errors.append(f"{where}.status is unsupported")
     expected_candidate_summary = {
         "exact_date_overlap_candidates": len(candidates),
         "candidates_linked": sum(x.get("status") == "LINKED_TO_REGISTERED_EVENT" for x in candidates),
         "candidates_pending_source_review": sum(x.get("status") == "PENDING_SOURCE_PASSAGE_COMPARISON" for x in candidates),
+        "candidates_related_sequence": sum(x.get("status") == "RELATED_SEQUENCE_NOT_SAME_SCENE" for x in candidates),
+        "candidates_resolved_no_shared_scene": sum(x.get("status") == "RESOLVED_NO_SHARED_SCENE" for x in candidates),
     }
     for key, value in expected_candidate_summary.items():
         if summary.get(key) != value:
