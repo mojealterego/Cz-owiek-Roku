@@ -11,21 +11,21 @@
     "bonus_slots_excluded": 6
   },
   "summary": {
-    "chapters_with_at_least_one_event_link": 71,
-    "chapters_pending_cross_campaign_alignment": 69,
+    "chapters_with_at_least_one_event_link": 77,
+    "chapters_pending_cross_campaign_alignment": 63,
     "exact_date_overlap_candidates": 51,
     "candidates_linked": 37,
     "candidates_pending_source_review": 0,
     "by_campaign": {
       "andrzej": {
         "total": 70,
-        "linked": 36,
-        "pending": 34
+        "linked": 39,
+        "pending": 31
       },
       "weronika": {
         "total": 70,
-        "linked": 35,
-        "pending": 35
+        "linked": 38,
+        "pending": 32
       }
     },
     "candidates_related_sequence": 1,
@@ -79,8 +79,10 @@
         "luty 2024"
       ],
       "exact_dates": [],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-02-FALSE-COLLISION-RETURN"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "AND-CH04",
@@ -91,8 +93,10 @@
       ],
       "date_strings": [],
       "exact_dates": [],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-02-ICE-RINK-RETURN"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "AND-CH05",
@@ -103,8 +107,11 @@
       ],
       "date_strings": [],
       "exact_dates": [],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-02-BALCONY-CONFRONTATION",
+        "EVT-2024-02-FAMILY-DINNER-LARA-MAMA"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "AND-CH06",
@@ -239,8 +246,8 @@
         "2024-03-03"
       ],
       "linked_event_ids": [
-        "EVT-2024-03-03-ZUZIA-RECORDING",
-        "EVT-2024-03-03-RETURN-FROM-ZORY-AND-PACKING"
+        "EVT-2024-03-03-RETURN-FROM-ZORY-AND-PACKING",
+        "EVT-2024-03-03-ZUZIA-RECORDING"
       ],
       "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
@@ -479,8 +486,8 @@
         "2024-04-03"
       ],
       "linked_event_ids": [
-        "EVT-2024-04-03-MEDIATION",
-        "EVT-2024-04-03-EVENING-PARALLEL-AFTERMATH"
+        "EVT-2024-04-03-EVENING-PARALLEL-AFTERMATH",
+        "EVT-2024-04-03-MEDIATION"
       ],
       "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
@@ -1207,8 +1214,10 @@
         "późny wieczór i powrót po północy — czas opisanych zdarzeń"
       ],
       "exact_dates": [],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-02-FALSE-COLLISION-RETURN"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "WER-CH04",
@@ -1221,8 +1230,10 @@
         "luty 2024 — wieczór na lodowisku i powrót do mieszkania; dokładny dzień niepodany"
       ],
       "exact_dates": [],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-02-ICE-RINK-RETURN"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "WER-CH05",
@@ -1235,8 +1246,11 @@
         "luty 2024 — dzień opisany w rozdziale; dokładna data niepodana"
       ],
       "exact_dates": [],
-      "linked_event_ids": [],
-      "alignment_status": "PENDING_CROSS_CAMPAIGN_ALIGNMENT"
+      "linked_event_ids": [
+        "EVT-2024-02-BALCONY-CONFRONTATION",
+        "EVT-2024-02-FAMILY-DINNER-LARA-MAMA"
+      ],
+      "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
     {
       "chapter_id": "WER-CH06",
@@ -1313,8 +1327,8 @@
       ],
       "linked_event_ids": [
         "EVT-2024-02-20-KIDDY-PARK",
-        "EVT-2024-02-24-PARENTS-VISIT",
         "EVT-2024-02-24-ANDRZEJ-DAWID-PHONE-CALL",
+        "EVT-2024-02-24-PARENTS-VISIT",
         "EVT-2024-02-25-DAWID-POLICE-CALL",
         "EVT-2024-02-26-CAFE-MONIKA"
       ],
@@ -1374,8 +1388,8 @@
         "2024-03-03"
       ],
       "linked_event_ids": [
-        "EVT-2024-03-03-ZUZIA-RECORDING",
-        "EVT-2024-03-03-AQUAPARK-OUTING"
+        "EVT-2024-03-03-AQUAPARK-OUTING",
+        "EVT-2024-03-03-ZUZIA-RECORDING"
       ],
       "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
@@ -1394,8 +1408,8 @@
         "2024-03-03"
       ],
       "linked_event_ids": [
-        "EVT-2024-03-03-ZUZIA-RECORDING",
-        "EVT-2024-03-03-RETURN-FROM-ZORY-AND-PACKING"
+        "EVT-2024-03-03-RETURN-FROM-ZORY-AND-PACKING",
+        "EVT-2024-03-03-ZUZIA-RECORDING"
       ],
       "alignment_status": "PARTIAL_EVENT_ALIGNMENT_REVIEWED"
     },
@@ -3035,7 +3049,7 @@
       "resolution_note": "Oba rozdziały są przypisane do tego samego rekordu osi czasu; zachowano osobne perspektywy i ograniczenia wiedzy."
     }
   ],
-  "timeline_event_count": 34,
+  "timeline_event_count": 38,
   "last_recalculated_from_timeline_commit": "pending-current-timeline-update",
   "last_recalculated_note": "Recalculated after adding February–June 2024 events. Exact-date overlap candidates not confirmed in both source passages remain pending and are never auto-merged."
 }
