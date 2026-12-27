@@ -5723,7 +5723,7 @@
       "campaign_id": "weronika",
       "chapter_number": 51,
       "act": "III",
-      "act_title": null,
+      "act_title": "PROTOKÓŁ WŁADZY",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -5736,26 +5736,48 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Jesienią 2024 Weronika ogląda w mieszkaniu Dawida telewizyjny wywiad z Andrzejem. Prowadząca przedstawia go jako ojca skrzywdzonego przez system, a Andrzej mówi, że żona zabrała mu córkę i system na to pozwolił; nie wymienia Weroniki z nazwiska. Dawid zachęca Weronikę, by wystąpiła w telewizji z własną wersją, lecz ona odmawia i ogląda fragment programu do przerwy reklamowej. Następnego dnia pokazuje krótki fragment wywiadu w warsztacie; anonimowy mechanik komentuje, że człowiek z problemem może próbować coś z nim zrobić, nie opowiadając się jednoznacznie po żadnej stronie. Przy szkole inna matka pyta o występ Andrzeja, a później Zuzia pyta, czy tata był w telewizji i czy może go zobaczyć. Weronika odmawia, odkładając to na czas po zadaniu z matematyki. Wieczorem ogląda kolejny fragment, w którym Andrzej mówi o nieuwzględnionych nagraniach, zdjęciach i zeznaniach świadków; relację zna wyłącznie z programu, nie z akt sprawy. Rozdział nie przedstawia pełnego wywiadu ani niezależnej weryfikacji wypowiedzi Andrzeja.",
+      "characters": [
+        "Weronika",
+        "Andrzej (występuje w programie telewizyjnym)",
+        "Dawid",
+        "Zuzia",
+        "prowadząca program (bez imienia)",
+        "mechanik w warsztacie (bez imienia)",
+        "matka uczennicy (bez imienia)"
+      ],
+      "dates": [
+        "jesień 2024 — dzień emisji wywiadu i następny dzień; dokładne daty niepodane"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie Dawida, salon",
+        "Cieszyn — warsztat samochodowy Dawida",
+        "Cieszyn — szkoła Zuzi i okolice wejścia"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          547,
+          552
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "SEASON_ONLY_TWO_CONSECUTIVE_DAYS_EXPLICITLY_STATED"
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Telewizyjny wywiad Andrzeja o rozstaniu i jego prośba o odzyskanie kontaktu z córką w oczach widzów",
+      "date_status": "SEASON_ONLY_TWO_CONSECUTIVE_DAYS_EXPLICITLY_STATED"
     },
     {
       "id": "WER-CH52",
       "campaign_id": "weronika",
       "chapter_number": 52,
       "act": "III",
-      "act_title": null,
+      "act_title": "PROTOKÓŁ WŁADZY",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -5768,26 +5790,44 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Jesienią 2024, w mieszkaniu Dawida w Cieszynie, Weronika znajduje Zuzię przy biurku, która zamiast odrabiać matematykę wyjmuje z głębokiej szuflady wspólną fotografię z Andrzejem z wycieczki do Żor. Na zdjęciu ojciec i córka siedzą na ławce, umazani czekoladą. Zuzia wygładza zagięty róg i przesuwa palcem po twarzy ojca. Weronika wyrywa jej fotografię z ręki, krzyczy, że miała wyrzucić wszystkie rzeczy Andrzeja, i pyta, czy chce być taka jak on. Zuzia odpowiada, że to tylko zdjęcie i że Andrzej jest jej tatą. Weronika rozrywa fotografię na kawałki, mówi córce, że ojciec nie istnieje i że ma nowego, lepszego tatę — Dawida. Zuzia milknie, odchodzi do kuchni i nie zbiera skrawków. Przy posiłku siedzi sztywno i nie patrzy na Dawida; matka później znajduje w rękawie jeden fragment i zgniata go pod stołem. Wieczorem nie mówi córce dobranoc. Rozdział potwierdza zniszczenie konkretnej fotografii i wypowiedziane słowa Weroniki; nie potwierdza, że Zuzia zapomniała ojca ani że uznała Dawida za ojca.",
+      "characters": [
+        "Weronika",
+        "Zuzia",
+        "Andrzej (na fotografii i w rozmowie)",
+        "Dawid"
+      ],
+      "dates": [
+        "jesień 2024 — dokładny dzień niepodany"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie Dawida",
+        "Cieszyn — pokój Zuzi i kuchnia mieszkania"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          553,
+          559
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "SEASON_ONLY_EXACT_DATE_NOT_STATED"
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Zuzia wyjmuje wspólną fotografię z ojcem z wycieczki do Żor; Weronika ją rozrywa",
+      "date_status": "SEASON_ONLY_EXACT_DATE_NOT_STATED"
     },
     {
       "id": "WER-CH53",
       "campaign_id": "weronika",
       "chapter_number": 53,
       "act": "III",
-      "act_title": null,
+      "act_title": "PROTOKÓŁ WŁADZY",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -5800,26 +5840,61 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "Rozdział obejmuje kilka etapów od jesieni 2024 do 20 grudnia 2024 roku. Jesienią Weronika spotyka Andrzeja na korytarzu sądu w Cieszynie przed odroczoną rozprawą, której przedmiotu sama już nie pamięta. Proponuje spacer; Andrzej odmawia i proponuje zakończenie małżeństwa za porozumieniem stron, bez orzekania o winie, z celem uzyskania normalnych kontaktów z Zuzią. Żartuje, że chce ponownie się ożenić. W późniejszą sobotę Weronika, będąca wówczas przez pewien czas osobno od Dawida, dzwoni na nowy numer Andrzeja; rozmawiają ponad półtorej godziny. Weronika chce także wybadać, czy Andrzej nadal mógłby być wobec niej bliski. Gdy zaprasza Zuzię do rozmowy z ojcem, córka odmawia i prosi, by przekazała mu, że nie chce z nim rozmawiać. Po tej rozmowie Weronika dowiaduje się o dorosłej kobiecie o imieniu Zuzanna, z którą związany jest Andrzej, około dwadzieścia lat młodszej od niego; nie zna wszystkich szczegółów, ale informacja zmienia jej stanowisko. 20 grudnia 2024 w sądzie w Bielsku-Białej jej pełnomocnik Wojciech odmawia zgody na rozwód za porozumieniem stron i wnosi o rozwód z wyłącznej winy Andrzeja, wymieniając zarzuty zdrady oraz przemocy fizycznej, psychicznej i ekonomicznej. Na rozprawie występują świadkowie; Renata zeznaje, że Andrzej nigdy nie podniósł na Weronikę ręki i że to ona była agresywna. Dawid mówi, że jest bezrobotny i określa swój wiek niedokładnie; Weronika podaje, że ma 43 lata. Na pytanie o powrót do relacji odpowiada, że połączyły ich „sprawy sądowe”. Rozdział nie przedstawia wyroku ani końcowego rozstrzygnięcia rozwodu. Wszystkie wypowiedzi i interpretacje są zapisane z perspektywy Weroniki; zarzuty procesowe nie są tu samodzielnie zweryfikowanymi ustaleniami sądu.",
+      "characters": [
+        "Weronika",
+        "Andrzej",
+        "Wojciech (pełnomocnik Weroniki)",
+        "Bartek (pełnomocnik Andrzeja)",
+        "Dawid",
+        "Zuzia",
+        "Zuzanna (dorosła kobieta związana z Andrzejem, odrębna od córki)",
+        "Renata",
+        "Wiesław",
+        "Wiktoria",
+        "Monika",
+        "Grzegorz",
+        "Samuel",
+        "Łukasz",
+        "drugi Andrzej (świadek, bez dalszego rozróżnienia)",
+        "Michał ze Słowacji",
+        "sędzia (bez imienia)",
+        "pozostali uczestnicy rozprawy (bez imion)"
+      ],
+      "dates": [
+        "jesień 2024 — spotkanie Weroniki i Andrzeja na korytarzu sądu w Cieszynie; dokładny dzień niepodany",
+        "późniejsza sobota jesienią 2024 — telefon Weroniki do Andrzeja; dokładna data niepodana",
+        "20 grudnia 2024 — rozprawa w sądzie w Bielsku-Białej"
+      ],
+      "locations": [
+        "Cieszyn — sąd i korytarz sądowy",
+        "Cieszyn — mieszkanie Weroniki, miejsce sobotniej rozmowy telefonicznej",
+        "Bielsko-Biała — sąd, sala rozpraw"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          560,
+          566
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "MULTI_EVENT_RANGE_AUTUMN_2024_TO_20_DECEMBER_2024"
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Spotkanie na korytarzu sądu, propozycja rozwodu za porozumieniem, późniejsza zmiana stanowiska i rozprawa 20 grudnia",
+      "date_status": "MULTI_EVENT_RANGE_AUTUMN_2024_TO_20_DECEMBER_2024"
     },
     {
       "id": "WER-CH54",
       "campaign_id": "weronika",
       "chapter_number": 54,
       "act": "III",
-      "act_title": null,
+      "act_title": "PROTOKÓŁ WŁADZY",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -5832,26 +5907,46 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W styczniu 2025 Weronika opisuje powrót do Dawida po okresie rozłąki. Na kuchennym stole porządkuje dokumenty dotyczące sprawy rozwodowej i rozmawia telefonicznie z własnym pełnomocnikiem Wojciechem. Z postępowania dowiaduje się, że Andrzej ma nowego pełnomocnika o imieniu Przemysław; nie była obecna przy jego rozmowie w kancelarii i nie zna jej treści. Wojciech odpowiada na pytania o dokumenty i dalsze czynności, nie obiecując wygranej. W pokoju Zuzi Weronika widzi zabawę lalkami: jedna nie może wrócić do domu, bo ktoś zgubił jej klucz. Zeszyt córki zawiera rysunek dwóch domów i drogi między nimi; matka nie wymusza wyjaśnienia, który dom jest który. Później Zuzia pyta, czy ktoś, kto nie chce zapomnieć, może tak postępować. Weronika odpowiada, że pamięć nie działa na rozkaz. Wieczorem wraca do dokumentów i nie potrafi wpisać w kalendarzu terminu, w którym córka przestanie pamiętać. Rozdział nie przedstawia treści nowego pełnomocnictwa Andrzeja ani strategii jego prawnika; te informacje pozostają relacją Weroniki z postępowania.",
+      "characters": [
+        "Weronika",
+        "Dawid",
+        "Zuzia",
+        "Andrzej (wspominany)",
+        "Wojciech (pełnomocnik Weroniki)",
+        "Przemysław (nowy pełnomocnik Andrzeja, nazwisko niepodane)"
+      ],
+      "dates": [
+        "styczeń 2025 — dokładny dzień niepodany"
+      ],
+      "locations": [
+        "Cieszyn — mieszkanie Dawida, kuchnia i pokój Zuzi",
+        "Cieszyn — warsztat samochodowy Dawida"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          567,
+          573
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED"
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Nowy pełnomocnik Andrzeja, rysunek Zuzi z dwoma domami i pytanie o prawo do pamiętania",
+      "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED"
     },
     {
       "id": "WER-CH55",
       "campaign_id": "weronika",
       "chapter_number": 55,
       "act": "III",
-      "act_title": null,
+      "act_title": "PROTOKÓŁ WŁADZY",
       "source_id": "WER-PDF-KATOWICE-2026",
       "source_file": "OCZAMI ALIENATORKI SZACH MAT.pdf",
       "source_pages_pdf": {
@@ -5864,19 +5959,39 @@
       },
       "title": null,
       "title_status": "NO_SEPARATE_CHAPTER_TITLE_IDENTIFIED_IN_SOURCE; NUMBERED_CHAPTER_WITH_OPENING_EPIGRAPH",
-      "summary": null,
-      "characters": [],
-      "dates": [],
-      "locations": [],
-      "metadata_status": "PAGE_RANGE_VERIFIED; CONTENT_METADATA_PENDING",
+      "summary": "W lutym 2025 pierwsze teksty Andrzeja docierają do Weroniki jako linki do jego profilu na Facebooku. W warsztacie Dawida czyta wpis o życiu, kłamstwie, relacjach i wymazywaniu człowieka z historii. Nie wszystkie zdania wymieniają ją z nazwiska, ale Weronika sądzi, że znajomi mogą rozpoznać, kogo dotyczą. Pod wpisem pojawiają się komentarze osób opowiadających o własnych rozstaniach i okazujących Andrzejowi wsparcie. Dawid bagatelizuje publikację, lecz Weronika wraca do telefonu i śledzi reakcje. W mieszkaniu Zuzia pyta, dlaczego ludzie piszą o sobie w internecie, a następnie pyta, czy może przeczytać tekst ojca. Weronika odmawia, mówiąc, że gdy będzie starsza, sama zdecyduje. Później przyznaje, że śledzi profil Andrzeja i notuje datę, temat oraz reakcje odbiorców, choć publicznie deklaruje, że jego twórczość jej nie interesuje. Wieczorem Zuzia pyta, czy napisane słowa pozostają na zawsze; Weronika odpowiada, że zależy to od tego, kto je przeczyta. Rozdział nie przytacza pełnego tekstu Andrzeja ani nie ustala, kto dokładnie przesłał go Zuzi lub powiedział jej o publikacjach.",
+      "characters": [
+        "Weronika",
+        "Andrzej (autor publikacji internetowych)",
+        "Dawid",
+        "Zuzia",
+        "znajoma przesyłająca link (bez imienia)",
+        "inni komentujący (bez imion)"
+      ],
+      "dates": [
+        "luty 2025 — dokładny dzień publikacji i otrzymania linku niepodany"
+      ],
+      "locations": [
+        "Cieszyn — warsztat samochodowy Dawida",
+        "Cieszyn — mieszkanie Dawida, pokój Zuzi i kuchnia"
+      ],
+      "metadata_status": "CONTENT_REVIEWED; SUMMARY_AND_ENTITIES_EXTRACTED",
       "evidence": {
         "page_start_method": "PDF heading 'ROZDZIAŁ n' in body; contents pages excluded",
-        "page_end_method": "page before next numbered chapter; chapter 73 ends at page 709 before end matter",
+        "page_end_method": "last body page before the next numbered chapter heading; verified against extracted canonical PDF text",
         "printed_page_start_source": "canonical table of contents",
-        "printed_page_end_method": "one page before next chapter TOC start; verify boundary against body during content pass",
-        "source_status": "canonical text edition confirmed by author"
+        "printed_page_end_method": "printed pagination reconciled with physical PDF page range; body boundary checked",
+        "source_status": "canonical text edition confirmed by author",
+        "reviewed_pdf_pages": [
+          574,
+          579
+        ],
+        "page_boundaries_verified_against_body": true,
+        "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED"
       },
-      "content_role": "MAIN_CAMPAIGN_CHAPTER"
+      "content_role": "MAIN_CAMPAIGN_CHAPTER",
+      "opening_marker": "Pierwsze publikacje Andrzeja na Facebooku i prośba Zuzi o możliwość ich przeczytania",
+      "date_status": "MONTH_ONLY_EXACT_DATE_NOT_STATED"
     },
     {
       "id": "WER-CH56",
@@ -6515,11 +6630,11 @@
       "bonus_chapters_reviewed": 0
     },
     "weronika": {
-      "chapters_reviewed": 50,
+      "chapters_reviewed": 55,
       "chapters_total": 70,
       "bonus_chapters_total": 3,
       "bonus_chapters_reviewed": 0,
-      "completed_source_chapters": 50,
+      "completed_source_chapters": 55,
       "total_source_chapters": 70
     }
   },
