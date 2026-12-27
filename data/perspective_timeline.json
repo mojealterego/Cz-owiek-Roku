@@ -18,9 +18,9 @@
   },
   "scope": {
     "main_chapter_count": 140,
-    "events_registered": 23,
+    "events_registered": 26,
     "completion_claimed": false,
-    "note": "SRC-003 nadal IN_PROGRESS; rejestr obejmuje wybrane wspólne i rozbieżne zdarzenia, nie kompletną oś wszystkich 140 rozdziałów."
+    "note": "SRC-003 nadal IN_PROGRESS. Oś czasu zawiera potwierdzone wspólne i rozbieżne zdarzenia; pełne pokrycie wszystkich zdarzeń 140 rozdziałów nadal wymaga weryfikacji."
   },
   "canonical_rules": [
     "Każda kampania zachowuje własną narrację, dostęp do zdarzeń i ograniczenia wiedzy.",
@@ -637,6 +637,200 @@
           "account_mode": "LATER_PLAYBACK_HEARD_BY_MOTHER",
           "account_summary": "Kontynuacja sceny pakowania i reakcji na nagranie.",
           "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2024-03-04-ESCORTED-MOVE-OUT",
+      "date": {
+        "value": "2024-03-04",
+        "precision": "DAY",
+        "exact_day": "STATED_IN_BOTH_CAMPAIGNS"
+      },
+      "location": {
+        "name": "Cieszyn — mieszkanie przy ul. Konopnickiej, sypialnia, przedpokój i winda; hostel dla ofiar przemocy, nazwa niepodana",
+        "precision": "STREET_AND_INSTITUTION_TYPE"
+      },
+      "classification": "SHARED_SCENE_WITH_DISPUTED_INTERPRETATION_OF_POLICE_ROLE",
+      "source_alignment": "Both narrators directly present; physical removal and police escort align, interpretation of the escort differs",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH15"
+          ],
+          "account_mode": "FIRST_PERSON_RESIDENT_AND_OBSERVER",
+          "summary": "Po interwencji służb z poprzedniej nocy Andrzej pozostaje sam w mieszkaniu. Rankiem 4 marca przyjeżdżają dwaj policjanci z Weroniką, aby zabrać jej pozostałe rzeczy. Policjant wyjaśnia, że eskortują ją ze względu na jej bezpieczeństwo. Andrzej pyta, gdzie będzie mieszkać córka; Weronika odpowiada, że w hostelu dla ofiar przemocy i dodaje, że będą tam bezpieczne „od niego”.",
+          "limitations": [
+            "Narrator interpretuje eskortę jako formalne uznanie go za sprawcę, ale rozdział nie przedstawia takiego prawnego rozstrzygnięcia."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH15"
+          ],
+          "account_mode": "FIRST_PERSON_RESIDENT_AND_ESCORTED_PARTY",
+          "summary": "Weronika 4 marca wraca do mieszkania przy ul. Konopnickiej w asyście dwóch policjantów, aby zabrać pozostałe rzeczy swoje i dziecka. W tekście wyjaśnia, że funkcjonariusze mają jej towarzyszyć przy odbiorze rzeczy, a ich obecność nie rozstrzyga całego konfliktu małżeńskiego. Przy windzie mówi Andrzejowi, że ona i Zuzia będą w hostelu dla ofiar przemocy i że tam będą bezpieczne od niego.",
+          "limitations": [
+            "Narratorka nie przedstawia dokumentacji policyjnej ani formalnej decyzji potwierdzającej jej twierdzenia o zagrożeniu."
+          ]
+        }
+      ],
+      "shared_core": [
+        "4 marca 2024 Weronika wraca do mieszkania przy ul. Konopnickiej w asyście dwóch policjantów.",
+        "Weronika zabiera pozostałe rzeczy swoje i Zuzi.",
+        "Andrzej pyta, gdzie będzie mieszkać córka; Weronika odpowiada, że w hostelu dla ofiar przemocy.",
+        "Po wyjściu Weroniki Andrzej pozostaje w mieszkaniu."
+      ],
+      "differences": [
+        {
+          "topic": "Znaczenie eskorty policyjnej",
+          "andrzej": "Odbiera wypowiedź policjanta i eskortę jako przypisanie mu roli sprawcy bez procesu.",
+          "weronika": "Wyjaśnia, że policjanci towarzyszą jej przy zabraniu rzeczy, ale ich obecność nie rozstrzyga konfliktu.",
+          "assessment": "Wspólny fakt eskorty; nie traktować jej jako wyroku ani formalnego ustalenia odpowiedzialności."
+        },
+        {
+          "topic": "Stan i motywacje uczestników",
+          "andrzej": "Opisuje własne poczucie wykluczenia i interpretuje reakcje Weroniki.",
+          "weronika": "Wprost zaznacza, że nie zna myśli Andrzeja i nie może wiedzieć, co czuje.",
+          "assessment": "Zachować rozdział wiedzy narratora od interpretacji cudzych stanów wewnętrznych."
+        }
+      ],
+      "canonical_rule": "RECORD_ESCORT_AND_REMOVAL; DO_NOT_TREAT_POLICE_PRESENCE_AS_JUDICIAL_FINDING",
+      "unresolved_questions": [
+        "Nie ma protokołu czynności policyjnych ani decyzji sądu w tych rozdziałach.",
+        "Dokładna nazwa i adres hostelu nie są podane."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH15",
+          "source_pdf_pages": [
+            89,
+            92
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_RESIDENT_AND_OBSERVER",
+          "account_summary": "Andrzej opisuje eskortowany powrót Weroniki i odbiór pozostałych rzeczy.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH15",
+          "source_pdf_pages": [
+            145,
+            154
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_RESIDENT_AND_ESCORTED_PARTY",
+          "account_summary": "Weronika opisuje odbiór rzeczy i własne zastrzeżenia dotyczące roli policjantów.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2024-03-21-DOM-NARODOWY",
+      "date": {
+        "value": "2024-03-21",
+        "precision": "DAY",
+        "exact_day": "STATED_IN_BOTH_CAMPAIGNS"
+      },
+      "location": {
+        "name": "Cieszyn — Dom Narodowy, korytarz przy sali zajęć plastycznych i schody",
+        "precision": "NAMED_VENUE_AND_CITY"
+      },
+      "classification": "SHARED_SCENE_WITH_DIFFERENT_ACCESS_TO_AUDIO_RECORDING",
+      "source_alignment": "Both narrators directly present; the recording device is reported by Andrzej, while Weronika explicitly says she did not know what was in his hand",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH18"
+          ],
+          "account_mode": "FIRST_PERSON_DIRECT_PARTICIPATION",
+          "summary": "Andrzej przychodzi do Domu Narodowego, aby zobaczyć Zuzię po zajęciach plastycznych. Dziewczynka robi krok w jego stronę i unosi rękę, po czym reaguje na twarz matki. Weronika przyciąga córkę do siebie; Dawid podchodzi i kieruje pod adresem Andrzeja agresywne słowa. Andrzej wycofuje się, sięga do kieszeni i według własnej relacji dyskretnie włącza nagrywanie dźwięku zapasowym telefonem.",
+          "limitations": [
+            "Oceny intencji Weroniki i Dawida, odczucia Zuzi i przekonanie o pułapce są interpretacjami Andrzeja.",
+            "Nagrywanie zapasowym telefonem jest podane tylko w relacji Andrzeja; Weronika widzi ruch dłoni przy kieszeni, ale nie wie, co Andrzej wyjmował."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH18"
+          ],
+          "account_mode": "FIRST_PERSON_DIRECT_PARTICIPATION",
+          "summary": "Weronika przychodzi odebrać Zuzię z zajęć plastycznych. Córka zauważa Andrzeja, uśmiecha się, unosi rękę i robi krok w jego stronę; po spojrzeniu na matkę zatrzymuje się. Weronika przyciąga ją do siebie. Dawid podchodzi i obraża Andrzeja; Weronika przyznaje, że milczy, gdy Dawid krzyczy. Następnie wyciąga telefon i mówi, że dzwoni na policję, ale wyraźnie zapisuje, że nie wykonuje połączenia. Widzi, że Andrzej porusza ręką przy kieszeni, lecz nie wie, czy szuka kluczy, telefonu czy czegoś innego. Andrzej odchodzi, a później Zuzia pyta, czy przyszedł właśnie do niej.",
+          "limitations": [
+            "Weronika nie potwierdza, że Andrzej nagrywał dźwięk; przyznaje, że nie widziała zawartości jego dłoni.",
+            "Jej oceny motywów Dawida i Andrzeja pozostają narratorskie."
+          ]
+        }
+      ],
+      "shared_core": [
+        "Obie narracje datują spotkanie na 21 marca 2024 i umieszczają je w Domu Narodowym w Cieszynie.",
+        "Andrzej przychodzi po to, by zobaczyć Zuzię po zajęciach plastycznych.",
+        "Zuzia uśmiecha się, robi krok w stronę ojca i unosi rękę, a następnie reaguje na spojrzenie matki.",
+        "Weronika przyciąga córkę do siebie.",
+        "Dawid podchodzi do Andrzeja i kieruje do niego agresywne słowa.",
+        "Weronika grozi wezwaniem policji, lecz w swoim rozdziale wyraźnie zaznacza, że nie dzwoni.",
+        "Andrzej wycofuje się z korytarza."
+      ],
+      "differences": [
+        {
+          "topic": "Stan emocjonalny Zuzi",
+          "andrzej": "Opisuje ją jako drżącą i przerażoną.",
+          "weronika": "Opisuje drżenie ramienia i palców, ale także początkową radość i późniejsze pytania córki.",
+          "assessment": "Fizyczne oznaki napięcia są opisywane przez oboje; etykieta „terroru” pozostaje interpretacją Andrzeja."
+        },
+        {
+          "topic": "Telefon i nagrywanie",
+          "andrzej": "Twierdzi, że dyskretnie włącza nagrywanie dźwięku na zapasowym telefonie.",
+          "weronika": "Widziała ruch jego dłoni przy kieszeni, ale nie wiedziała, co robi; sama nie zadzwoniła na policję.",
+          "assessment": "Nie przedstawiać nagrania jako niezależnie dołączonego dowodu ani nie twierdzić, że Weronika widziała uruchomienie rejestracji."
+        },
+        {
+          "topic": "Reakcja na zachowanie Dawida",
+          "andrzej": "Postrzega jego zachowanie jako prowokację i próbę wywołania bójki.",
+          "weronika": "Przyznaje, że Dawid krzyczał, a ona nie powstrzymała go od razu; później mówi mu, by nie krzyczał przy dziecku.",
+          "assessment": "Wspólny przebieg słowny, odmienna ocena intencji i znaczenia."
+        }
+      ],
+      "canonical_rule": "KEEP_SHARED_VISIBLE_ACTIONS; SEPARATE_UNCONFIRMED_RECORDING_AND_NON-CALL",
+      "unresolved_questions": [
+        "Nie ma w tych rozdziałach niezależnego pliku audio ani transkrypcji nagrania.",
+        "Nie rozstrzygać, co Andrzej wyjął z kieszeni na podstawie obserwacji Weroniki.",
+        "Nie przedstawiać groźby wezwania policji jako faktycznego połączenia — WER-CH18 mówi, że Weronika nie zadzwoniła."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH18",
+          "source_pdf_pages": [
+            99,
+            102
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_DIRECT_PARTICIPATION_AND_REPORTED_AUDIO_RECORDING",
+          "account_summary": "Andrzej opisuje własny przyjazd, zachowanie Zuzi, konfrontację, wycofanie i deklarowane nagranie dźwięku.",
+          "limitations": [
+            "Nagrywanie jest wyłącznie w jego relacji; brak źródłowego pliku audio."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH18",
+          "source_pdf_pages": [
+            174,
+            183
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_DIRECT_PARTICIPATION_AND_EXPLICIT_NON_CALL",
+          "account_summary": "Weronika opisuje odbiór Zuzi, przyciągnięcie jej do siebie, słowną konfrontację, groźbę wezwania policji i brak wykonanego połączenia.",
+          "limitations": [
+            "Weronika nie rozpoznaje przedmiotu w dłoni Andrzeja i nie potwierdza nagrywania."
+          ]
         }
       ]
     },
@@ -1271,6 +1465,95 @@
           "source_status": "canonical text edition confirmed by author",
           "account_mode": "FIRST_PERSON_RESPONSE_AND_POLICE_CALL",
           "account_summary": "Weronika opisuje telefon ze szkoły, przyjazd i interwencję policji.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2024-07-30-CZECH-EXHIBITION",
+      "date": {
+        "value": "2024-07-30",
+        "precision": "DAY",
+        "exact_day": "STATED_IN_BOTH_CAMPAIGNS"
+      },
+      "location": {
+        "name": "Czeska strona granicy przy moście na Olzie; mała galeria o niepodanej nazwie i miejscowości",
+        "precision": "COUNTRY_SIDE_AND_RIVER_CROSSING; EXACT_VENUE_UNKNOWN"
+      },
+      "classification": "SHARED_PUBLIC_EVENT_WITH_REMOTE_VIEWER",
+      "source_alignment": "Andrzej directly attends and presents; Weronika remains in Cieszyn and sees a social-media post",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH49"
+          ],
+          "account_mode": "FIRST_PERSON_EXHIBITION_HOST",
+          "summary": "30 lipca 2024 Andrzej przekracza most na Olzie na czeską stronę, gdzie w małej galerii z ceglanego budynku prezentuje cykl „Sceny z życia”. Opisuje kilkunastu czeskich gości, rozmowy o fotografii, krótkie wywiady po czesku i własne poczucie uznania po drugiej stronie granicy.",
+          "limitations": [
+            "Nazwa galerii, dokładna miejscowość i jej adres nie są podane.",
+            "Wypowiedzi o tym, jak postrzegali go goście, są obserwacją i interpretacją narratora."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH49"
+          ],
+          "account_mode": "REMOTE_VIEWER_OF_SOCIAL_MEDIA_POST",
+          "summary": "Weronika 30 lipca pozostaje w Cieszynie, w warsztacie Dawida, i widzi wpis z fotografiami z wystawy Andrzeja po czeskiej stronie. Nie zna pełnego kontekstu ani osób z galerii. Zuzia pyta, czy mogą zobaczyć wystawę; Weronika odmawia, choć wcześniej mówiła, że pójdą nad Olzę. Nie udaje się na wernisaż.",
+          "limitations": [
+            "Weronika nie przekracza granicy i nie uczestniczy w wystawie; szczegóły zna z wpisu internetowego."
+          ]
+        }
+      ],
+      "shared_core": [
+        "Obie narracje odnoszą się do 30 lipca 2024 i wystawy Andrzeja po czeskiej stronie granicy w rejonie Olzy.",
+        "Andrzej bezpośrednio prowadzi/uczestniczy w wystawie fotograficznej „Sceny z życia” w małej galerii po czeskiej stronie.",
+        "Weronika widzi w mediach społecznościowych fotografie z tego wydarzenia i odmawia Zuzi wspólnej wizyty."
+      ],
+      "differences": [
+        {
+          "topic": "Fizyczna obecność",
+          "andrzej": "Jest na miejscu, prezentuje zdjęcia i rozmawia z gośćmi.",
+          "weronika": "Pozostaje w Cieszynie, widzi tylko wpis i fotografie w internecie.",
+          "assessment": "Nie pokazywać Weroniki jako uczestniczki wernisażu ani nie sugerować, że oboje byli w galerii."
+        },
+        {
+          "topic": "Znaczenie wydarzenia",
+          "andrzej": "Przedstawia czeską wystawę jako uznanie artystyczne i kontrast wobec doświadczeń w Polsce.",
+          "weronika": "Odczuwa obecność wystawy jako zakłócenie planów i musi odpowiedzieć na prośbę córki o wizytę.",
+          "assessment": "Oddzielić bezpośrednie doświadczenie Andrzeja od reakcji Weroniki na post i pytań Zuzi."
+        }
+      ],
+      "canonical_rule": "KEEP_DIRECT_ATTENDANCE_AND_REMOTE_SOCIAL_MEDIA_ACCESS_SEPARATE",
+      "unresolved_questions": [
+        "Nie podawać nazwy galerii, czeskiej miejscowości ani adresu — źródło ich nie określa.",
+        "Nie twierdzić, że Weronika była po czeskiej stronie lub widziała całą wystawę."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH49",
+          "source_pdf_pages": [
+            224,
+            226
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_EXHIBITION_HOST",
+          "account_summary": "Andrzej opisuje przekroczenie mostu na Olzie, galerię, gości, fotografie i wywiady.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH49",
+          "source_pdf_pages": [
+            535,
+            540
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "REMOTE_VIEWER_OF_SOCIAL_MEDIA_POST",
+          "account_summary": "Weronika opisuje wpis internetowy widziany w warsztacie Dawida oraz odmowę wizyty z Zuzią.",
           "limitations": []
         }
       ]
