@@ -18,7 +18,7 @@
   },
   "scope": {
     "main_chapter_count": 140,
-    "events_registered": 41,
+    "events_registered": 43,
     "completion_claimed": false,
     "note": "SRC-003 nadal IN_PROGRESS. Oś czasu obejmuje potwierdzone sceny wspólne oraz jawnie rozdzielone zdarzenia równoległe; pokrycie wszystkich wydarzeń 140 rozdziałów nadal wymaga przeglądu."
   },
@@ -1921,6 +1921,183 @@
           "source_status": "canonical text edition confirmed by author",
           "account_mode": "FIRST_PERSON_HOSTEL_RESIDENT_AND_CAREGIVER",
           "account_summary": "Weronika opisuje swój dzień w hostelu i warsztacie Dawida.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2024-03-30-CHOCOLATE-HARE-DELIVERY",
+      "date": {
+        "value": "2024-03-30",
+        "precision": "DAY",
+        "exact_day": "EXPLICIT_IN_WERONIKA_SOURCE"
+      },
+      "location": {
+        "name": "Cieszyn — hostel „Być Razem”, pokój Weroniki i Zuzi oraz okienko podawcze",
+        "precision": "CITY_AND_NAMED_HOSTEL"
+      },
+      "classification": "SHARED_DELIVERY_EVENT_WITH_MEDIATED_PARENTAL_CONTACT",
+      "source_alignment": "Andrzej arranges delivery through Artur; Weronika directly receives the parcel and describes the child's reaction",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH23"
+          ],
+          "account_mode": "FIRST_PERSON_SENDER_AND_REMOTE_OBSERVER",
+          "summary": "W Wielką Sobotę Andrzej przygotowuje dla Zuzi czekoladowego zajączka. Z powodu zakazu zbliżania i ryzyka kolejnej konfrontacji prosi Artura o dostarczenie paczki do hostelu „Być Razem”. Artur podejmuje próbę przekazania prezentu; Andrzej nie uczestniczy osobiście w spotkaniu z Weroniką i córką.",
+          "limitations": [
+            "Andrzej nie jest świadkiem reakcji Weroniki ani Zuzi; opisuje przygotowanie paczki i relację Artura/rezultat dostarczenia."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH23"
+          ],
+          "account_mode": "FIRST_PERSON_RECIPIENT_AND_MOTHER",
+          "summary": "30 marca 2024 Weronika i Zuzia przygotowują koszyczek w hostelu. Artur przywozi czekoladowego zająca od Andrzeja. Weronika początkowo odmawia przyjęcia paczki, ale po interwencji pracownicy hostelu prezent zostaje przekazany przez okienko. Zuzia rozpoznaje charakterystyczny upominek od ojca.",
+          "limitations": [
+            "Nie przedstawiać odmowy jako trwałego odrzucenia prezentu; paczka zostaje ostatecznie przyjęta."
+          ]
+        }
+      ],
+      "shared_core": [
+        "30 marca 2024 Artur przywozi do hostelu „Być Razem” czekoladowego zająca przygotowanego przez Andrzeja dla Zuzi.",
+        "Weronika początkowo odmawia przyjęcia paczki.",
+        "Pracownica hostelu interweniuje, a prezent zostaje przekazany przez okienko.",
+        "Zuzia rozpoznaje upominek od ojca."
+      ],
+      "differences": [
+        {
+          "topic": "Dostęp do przekazania",
+          "andrzej": "Zleca dostarczenie prezentu i nie uczestniczy osobiście w scenie w hostelu.",
+          "weronika": "Bezpośrednio odbiera wizytę Artura i opisuje przekazanie paczki.",
+          "assessment": "Nie przedstawiać Andrzeja jako obecnego przy okienku."
+        },
+        {
+          "topic": "Znaczenie odmowy",
+          "andrzej": "Opisuje początkową odmowę jako przeszkodę w kontakcie z córką.",
+          "weronika": "Opisuje własną odmowę, po której prezent zostaje przyjęty.",
+          "assessment": "Zachować pełną sekwencję: odmowa, interwencja pracownicy, przekazanie."
+        }
+      ],
+      "canonical_rule": "RECORD_MEDIATED_DELIVERY; PRESERVE_FINAL_ACCEPTANCE_AND_ASYMMETRIC_PRESENCE",
+      "unresolved_questions": [
+        "Nie ma bezpośredniego kontaktu Andrzeja z Zuzią podczas dostarczenia.",
+        "Nie należy dopisywać, że Artur przekazał prezent do rąk dziecka, jeśli źródło opisuje przekazanie przez okienko."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH23",
+          "source_pdf_pages": [
+            119,
+            122
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_SENDER_AND_REMOTE_OBSERVER",
+          "account_summary": "Andrzej opisuje przygotowanie zająca i prośbę do Artura o dostarczenie paczki.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH23",
+          "source_pdf_pages": [
+            226,
+            237
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_RECIPIENT_AND_MOTHER",
+          "account_summary": "Weronika opisuje wizytę Artura, początkową odmowę i ostateczne przyjęcie paczki.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2024-03-31-EASTER-NIGHT-PARALLEL",
+      "date": {
+        "value": "2024-03-31",
+        "precision": "DAY",
+        "exact_day": "EXPLICIT_IN_WERONIKA_SOURCE"
+      },
+      "location": {
+        "name": "Cieszyn — Fundacja „Anielski Młyn”, pokój Andrzeja; hostel „Być Razem”, pokój Weroniki i Zuzi",
+        "precision": "MULTIPLE_SITES_IN_CIESZYN"
+      },
+      "classification": "PARALLEL_EVENTS_SAME_DATE",
+      "source_alignment": "Both narrators describe separate Easter-night scenes at different locations; no direct contact is reported",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH24"
+          ],
+          "account_mode": "FIRST_PERSON_AT_FOUNDATION",
+          "summary": "W noc wielkanocną Andrzej pozostaje w pokoju Fundacji „Anielski Młyn”, pogrążony w apatii. Artur odwiedza go, zachęca do pisania i zostawia nowy zeszyt, proponując zapisywanie wspomnień i doświadczeń jako sposób na przetrwanie.",
+          "limitations": [
+            "Rozdział nie opisuje kontaktu z Weroniką ani Zuzią tej nocy."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH24"
+          ],
+          "account_mode": "FIRST_PERSON_AT_HOSTEL_WITH_CHILD",
+          "summary": "W noc wielkanocną 31 marca 2024 Weronika siedzi przy stole w pokoju hostelu „Być Razem” i sporządza listę spraw do załatwienia. Zuzia pyta, dlaczego na liście nie ma taty; Weronika rozważa mediację i własną decyzję o nieuczestniczeniu w spotkaniu.",
+          "limitations": [
+            "Weronika nie opisuje wiedzy o stanie Andrzeja ani o rozmowie z Arturem w fundacji."
+          ]
+        }
+      ],
+      "shared_core": [
+        "Oba rozdziały opisują noc wielkanocną 31 marca 2024 w Cieszynie.",
+        "Andrzej przebywa w Fundacji „Anielski Młyn”, a Weronika z Zuzią w hostelu „Być Razem”.",
+        "Nie ma w źródłach potwierdzenia bezpośredniego kontaktu ani wzajemnej wiedzy o tych dwóch scenach."
+      ],
+      "differences": [
+        {
+          "topic": "Miejsce i działanie",
+          "andrzej": "Otrzymuje od Artura zeszyt i zachętę do pisania.",
+          "weronika": "Sporządza listę spraw i rozmawia z Zuzią o nieobecności ojca.",
+          "assessment": "To zdarzenia równoległe, nie wspólna scena."
+        },
+        {
+          "topic": "Wzajemna wiedza",
+          "andrzej": "Nie wie, co Weronika zapisuje i mówi córce tej nocy.",
+          "weronika": "Nie wie o rozmowie Artura z Andrzejem w fundacji.",
+          "assessment": "Nie łączyć obu scen przyczynowo i nie przypisywać bohaterom wzajemnej wiedzy."
+        }
+      ],
+      "canonical_rule": "KEEP_PARALLEL_EVENTS_SEPARATE; DO_NOT_INFER_MUTUAL_KNOWLEDGE",
+      "unresolved_questions": [
+        "Nie podano dokładnych godzin obu scen.",
+        "Nie wiadomo, kiedy strony dowiedziały się o działaniach drugiej osoby."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH24",
+          "source_pdf_pages": [
+            123,
+            126
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_AT_FOUNDATION",
+          "account_summary": "Andrzej opisuje noc wielkanocną w fundacji i wizytę Artura.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH24",
+          "source_pdf_pages": [
+            238,
+            248
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_AT_HOSTEL_WITH_CHILD",
+          "account_summary": "Weronika opisuje noc wielkanocną w hostelu i rozmowę z Zuzią.",
           "limitations": []
         }
       ]
