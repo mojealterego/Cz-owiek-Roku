@@ -1,6 +1,6 @@
 # THE BETTER NARATIVE — MASTER ROADMAP
 
-**Wersja:** 1.3  
+**Wersja:** 1.4  
 **Data bazowa:** 2026-12-25  
 **Repozytorium:** mojealterego/Cz-owiek-Roku  
 **Gałąź wykonawcza:** main — jedyna dozwolona  
@@ -666,23 +666,22 @@ GOV-001 i GOV-002 są zamykane przez commit dodający ten plik i wskazanie go w 
 
 Bieżący punkt wykonawczy: **SRC-003 — dwugłosowa oś czasu wydarzeń i rejestr scen wspólnych/rozbieżnych.**
 
-SRC-002 został zamknięty po kontroli 140/140 rozdziałów głównych, weryfikacji granic źródeł i zgodności sześciu slotów bonusowych. Rejestr i raport walidacji zachowują 143 rekordy indeksu źródłowego oraz 146 grywalnych slotów (140 głównych + 6 post-game). Adaptacja bonusów pozostaje NOT_STARTED.
+SRC-002 pozostaje zamknięty po kontroli 140/140 rozdziałów głównych i sześciu osobnych slotów post-game. Indeks utrzymuje rozróżnienie: 143 rekordy źródłowe, 140 rozdziałów głównych i 146 grywalnych slotów.
 
 Postęp SRC-003:
-- 23 zarejestrowane zdarzenia z obu perspektyw; 56 referencji do rozdziałów i fizycznych zakresów PDF.
-- 1 sporny zarzut zachowany jako osobna pozycja niepotwierdzona, nie jako ustalony fakt.
+- 34 zdarzenia w `data/perspective_timeline.json`, obejmujące sceny wspólne, zdarzenia proceduralne i jawnie rozdzielone zdarzenia równoległe.
+- Każde zdarzenie ma osobne perspektywy, identyfikatory źródeł, fizyczne zakresy PDF, ograniczenia i regułę kanoniczną.
+- `data/perspective_timeline_coverage.json` zawiera 140 rekordów rozdziałowych oraz kandydatów datowych; dopasowanie dat nie łączy zdarzeń automatycznie.
 - Walidator: `reference/perspective_timeline.py`; testy regresyjne: `reference/test_perspective_timeline.py` (11 przypadków).
-- Weryfikacja strukturalna danych i 9 scenariuszy mutacyjnych: PASS. Testy `unittest` są dodane, ale ich uruchomienia na checkoutie Pythona nie oznaczono jako wykonane.
-- Status timeline pozostaje IN_PROGRESS; 23 zdarzenia nie są deklarowane jako kompletna oś wszystkich 140 rozdziałów.
+- Wcześniejsza kontrola strukturalna i 9 scenariuszy mutacyjnych: PASS. Testy `unittest` pozostają dodane, ale nie są oznaczone jako uruchomione.
+- Oś czasu nadal IN_PROGRESS; 34 zdarzenia nie są deklarowane jako kompletne pokrycie wydarzeń wszystkich 140 rozdziałów.
 
-Zakres SRC-003:
-1. wydzielić zdarzenia z obu perspektyw bez łączenia ich w jedną narrację;
-2. dla każdego zdarzenia zapisać osobne źródło i rozdział, datę albo jawny przedział/niepewność, lokalizację tylko w granicach potwierdzonych w źródle;
-3. powiązać relacje o tym samym zdarzeniu, zachowując zgodności, rozbieżności, milczenie i informacje z drugiej ręki;
-4. nie rozstrzygać konfliktów na podstawie tonu narratora, przypuszczeń ani pozornie precyzyjnej chronologii;
-5. zapisać regułę kanoniczną dla każdej rozbieżności: fakt wspólny, perspektywa A/B, nierozstrzygnięte albo wymaga decyzji autora;
-6. przygotować schemat i testy walidujące identyfikatory, referencje źródłowe i brak fałszywych połączeń zdarzeń;
-7. rozszerzyć oś do pełnego pokrycia istotnych zdarzeń obu kampanii i sporządzić raport pokrycia rozdział-po-rozdziale.
+Zakres bieżący:
+1. porównać nierozstrzygnięte kandydaty datowe bez automatycznego scalania;
+2. rozszerzyć oś o istotne sceny wspólne i wydarzenia równoległe z obu książek;
+3. uzupełnić mapowanie każdego z 140 rozdziałów, oznaczając zakres przeglądu i braki;
+4. dodać testy integralności mapowania zdarzeń i źródeł;
+5. zamknąć SRC-003 dopiero po pokryciu i przeglądzie wszystkich istotnych zdarzeń.
 
 P02 pozostaje zablokowane. P01 trwa do ukończenia SRC-003…SRC-008 oraz spełnienia całej bramki P01.
 
@@ -694,3 +693,4 @@ P02 pozostaje zablokowane. P01 trwa do ukończenia SRC-003…SRC-008 oraz spełn
 | 1.1 | Ujednolicenie liczby grywalnych rozdziałów i indeksu źródeł; doprecyzowanie kryteriów QA/release; aktualizacja postępu SRC-002 do 135/140 rozdziałów głównych po przeglądzie WER-CH36–65 |
 | 1.2 | Zamknięcie SRC-002 po przeglądzie 140/140 rozdziałów głównych; walidacja sześciu slotów post-game; aktywacja SRC-003 jako jedynego bieżącego punktu P01 |
 | 1.3 | Rozbudowa SRC-003 do 23 zdarzeń i 56 referencji źródłowych; dodanie walidatora oraz 11 testów regresyjnych; 9 scenariuszy mutacyjnych PASS; dalsza praca nad pełnym pokryciem obu kampanii |
+| 1.4 | Rozszerzenie SRC-003 do 34 zdarzeń i aktualizacja raportu mapowania 140 rozdziałów; rozdzielenie scen wspólnych i zdarzeń równoległych; daty kandydatów bez auto-scalania |
