@@ -18,7 +18,7 @@
   },
   "scope": {
     "main_chapter_count": 140,
-    "events_registered": 26,
+    "events_registered": 28,
     "completion_claimed": false,
     "note": "SRC-003 nadal IN_PROGRESS. Oś czasu zawiera potwierdzone wspólne i rozbieżne zdarzenia; pełne pokrycie wszystkich zdarzeń 140 rozdziałów nadal wymaga weryfikacji."
   },
@@ -289,6 +289,184 @@
           "source_status": "canonical text edition confirmed by author",
           "account_mode": "FIRST_PERSON_PRESENCE",
           "account_summary": "Weronika opisuje tę samą wizytę z mieszkania rodzinnego.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2024-02-24-ANDRZEJ-DAWID-PHONE-CALL",
+      "date": {
+        "value": "2024-02-24",
+        "precision": "DAY",
+        "exact_day": "STATED_IN_WERONIKA_SOURCE; CONSISTENT_WITH_ANDRZEJ_SEQUENCE"
+      },
+      "location": {
+        "name": "Cieszyn — mieszkanie rodzinne przy ul. Konopnickiej oraz nieustalone miejsce pobytu Dawida; połączenie telefoniczne",
+        "precision": "CALL_PARTICIPANTS_IN_DIFFERENT_LOCATIONS"
+      },
+      "classification": "SHARED_EVENT_WITH_REMOTE_LISTENER",
+      "source_alignment": "Andrzej makes the call; Weronika directly hears the call while with Dawid",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH09"
+          ],
+          "account_mode": "FIRST_PERSON_CALLER",
+          "summary": "Po nocy po Kiddy Parku Andrzej dzwoni do Dawida, żądając, by odsunął się od jego żony i rodziny. Dawid odpowiada drwiąco, że Weronika sama wybiera, z kim chce być. Andrzej opisuje własną złość i rozpacz; dalsze wiadomości od Ewy pojawiają się następnego dnia.",
+          "limitations": [
+            "Andrzej nie opisuje miejsca pobytu Dawida w chwili rozmowy.",
+            "Oceny motywów Dawida i Weroniki są interpretacją narratora."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH09"
+          ],
+          "account_mode": "FIRST_PERSON_REMOTE_LISTENER",
+          "summary": "Weronika opisuje, że 24 lutego 2024 była przy Dawidzie, gdy na jego ekranie pojawiło się nazwisko Andrzeja. Słyszała rozmowę przez głośnik: Andrzej żądał, by Dawid odsunął się od żony i rodziny; Dawid odpowiadał szyderczo i podkreślał, że Weronika wybrała jego. Weronika przyznaje, że nie była obok Andrzeja, kiedy wybierał numer, i nie znała jego myśli.",
+          "limitations": [
+            "Weronika słyszy tylko stronę rozmowy odtwarzaną przez telefon Dawida; nie wie, co Andrzej widział ani gdzie się znajdował."
+          ]
+        }
+      ],
+      "shared_core": [
+        "24 lutego 2024 Andrzej dzwoni do Dawida, a Weronika jest przy Dawidzie i słyszy jego stronę rozmowy przez głośnik.",
+        "Andrzej żąda, by Dawid odsunął się od Weroniki i rodziny.",
+        "Dawid odpowiada, że to Weronika wybiera, z kim chce być.",
+        "Obie perspektywy opisują rozmowę jako konfliktową; Weronika słyszy ją z drugiego końca połączenia."
+      ],
+      "differences": [
+        {
+          "topic": "Dostęp do rozmowy",
+          "andrzej": "Jest rozmówcą i opisuje własne wypowiedzi oraz odpowiedzi Dawida.",
+          "weronika": "Słyszy rozmowę przez głośnik, będąc obok Dawida; nie słyszy strony Andrzeja bezpośrednio poza tym połączeniem.",
+          "assessment": "Zachować różnicę między uczestnikiem a zdalnym słuchaczem; nie dopisywać tonu ani wypowiedzi spoza przytoczonego dialogu."
+        },
+        {
+          "topic": "Interpretacja wymiany",
+          "andrzej": "Opisuje odpowiedź Dawida jako szyderczą i prowokującą.",
+          "weronika": "Zwraca uwagę, że obaj mężczyźni mówią o niej jak o przedmiocie sporu.",
+          "assessment": "Wspólny przebieg dialogu, odmienne znaczenie przypisane rozmowie."
+        }
+      ],
+      "canonical_rule": "PRESERVE_CALL_CONTENT_AND_ASYMMETRIC_ACCESS",
+      "unresolved_questions": [
+        "Dokładne miejsce Dawida w chwili połączenia nie jest podane.",
+        "Nie rekonstruować niewypowiedzianych intencji rozmówców."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH09",
+          "source_pdf_pages": [
+            50,
+            54
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_CALLER",
+          "account_summary": "Andrzej opisuje telefon do Dawida po wydarzeniach w Kiddy Parku.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH09",
+          "source_pdf_pages": [
+            93,
+            99
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "FIRST_PERSON_REMOTE_LISTENER",
+          "account_summary": "Weronika opisuje, że słyszała rozmowę przez głośnik, będąc przy Dawidzie.",
+          "limitations": []
+        }
+      ]
+    },
+    {
+      "id": "EVT-2024-02-25-DAWID-POLICE-CALL",
+      "date": {
+        "value": "2024-02-25",
+        "precision": "DAY",
+        "exact_day": "STATED_IN_WERONIKA_SOURCE; CONSISTENT_WITH_ANDRZEJ_SEQUENCE"
+      },
+      "location": {
+        "name": "Cieszyn — połączenie Dawida z policją; dokładna jednostka i miejsce wykonania połączenia niepodane",
+        "precision": "CITY_ONLY_AND_PHONE_COMMUNICATION"
+      },
+      "classification": "SHARED_PROCEDURAL_EVENT_WITH_ASYMMETRIC_REPORTING",
+      "source_alignment": "Both narratives report a police contact by Dawid, but neither supplies a primary call log",
+      "perspectives": [
+        {
+          "campaign_id": "andrzej",
+          "source_chapters": [
+            "AND-CH09"
+          ],
+          "account_mode": "LATER_REPORT_OF_POLICE_CONTACT",
+          "summary": "Andrzej twierdzi, że 25 lutego, po jego telefonie do Dawida, Dawid zadzwonił na policję i wezwał patrol pod dom, przedstawiając sprawę jako obawę o bezpieczeństwo Weroniki. Andrzej opisuje to jako próbę przedstawienia go w roli zagrożenia.",
+          "limitations": [
+            "Narracja nie przedstawia rejestru połączenia ani protokołu; szczegół o wezwaniu patrolu i jego skierowaniu pod dom pozostaje relacją Andrzeja."
+          ]
+        },
+        {
+          "campaign_id": "weronika",
+          "source_chapters": [
+            "WER-CH09"
+          ],
+          "account_mode": "SECONDHAND_KNOWLEDGE_OF_PARTNER_CALL",
+          "summary": "Weronika pisze, że następnego dnia Dawid kontaktował się z policją, przedstawiając sytuację jako obawę o jej bezpieczeństwo. Zaznacza, że nie była przy nim przez każdą minutę rozmowy i nie zna dokładnego brzmienia wszystkiego, co powiedział.",
+          "limitations": [
+            "Weronika nie potwierdza pełnej treści rozmowy ani szczegółów dyspozycji patrolu."
+          ]
+        }
+      ],
+      "shared_core": [
+        "25 lutego 2024 Dawid kontaktował się z policją, przedstawiając sytuację jako obawę o bezpieczeństwo Weroniki.",
+        "Obie narracje opisują kontakt policji jako następujący po telefonicznej konfrontacji Andrzeja i Dawida z 24 lutego.",
+        "Brak w obu narracjach bezpośredniego rejestru połączenia z policją."
+      ],
+      "differences": [
+        {
+          "topic": "Szczegóły wezwania i patrolu",
+          "andrzej": "Twierdzi, że Dawid wezwał patrol pod jego dom.",
+          "weronika": "Potwierdza kontakt z policją w sprawie obawy o jej bezpieczeństwo, ale nie zna dokładnego brzmienia rozmowy i nie potwierdza szczegółów patrolu.",
+          "assessment": "Wspólny rdzeń to kontakt z policją; szczegół o patrolu pozostaje przypisany Andrzejowi."
+        },
+        {
+          "topic": "Dostęp do rozmowy",
+          "andrzej": "Nie przedstawia nagrania ani dokumentu potwierdzającego przebieg kontaktu.",
+          "weronika": "Nie była obecna przy całej rozmowie.",
+          "assessment": "Nie rekonstruować dokładnej treści zgłoszenia i nie traktować jej jako protokołu policyjnego."
+        }
+      ],
+      "canonical_rule": "ATTRIBUTE_POLICE_CONTACT; DO_NOT_INFER_CALL_CONTENT_OR_PATROL_DISPATCH",
+      "unresolved_questions": [
+        "Brak rejestru połączenia, notatki urzędowej i potwierdzenia dyspozycji patrolu.",
+        "Oddzielić kontakt Dawida z policją 25 lutego od formalnego zawiadomienia Weroniki 29 lutego."
+      ],
+      "source_refs": [
+        {
+          "campaign_id": "andrzej",
+          "chapter_id": "AND-CH09",
+          "source_pdf_pages": [
+            50,
+            54
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "LATER_REPORT_OF_POLICE_CONTACT",
+          "account_summary": "Andrzej opisuje wezwanie patrolu przez Dawida jako zdarzenie poprzedzające późniejsze formalne zawiadomienie.",
+          "limitations": []
+        },
+        {
+          "campaign_id": "weronika",
+          "chapter_id": "WER-CH09",
+          "source_pdf_pages": [
+            93,
+            99
+          ],
+          "source_status": "canonical text edition confirmed by author",
+          "account_mode": "SECONDHAND_KNOWLEDGE_OF_PARTNER_CALL",
+          "account_summary": "Weronika potwierdza, że Dawid kontaktował się z policją, ale nie zna pełnej treści rozmowy.",
           "limitations": []
         }
       ]
